@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:47:15",
+  "generatedAt": "2026-11-29T02:07:19",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1678,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 1,
+      "booked": 2,
       "released": 3
     }
   ],
@@ -203,7 +203,7 @@
     },
     {
       "name": "DWLS/DWLR III",
-      "count": 56,
+      "count": 57,
       "pct": 2.1
     },
     {
@@ -266,13 +266,13 @@
     {
       "name": "WA DOC",
       "count": 725,
-      "pct": 43.7,
+      "pct": 43.6,
       "label": "WA DOC"
     },
     {
       "name": "OLYMPIA PD",
-      "count": 283,
-      "pct": 17,
+      "count": 284,
+      "pct": 17.1,
       "label": "OLYMPIA PD"
     },
     {
@@ -302,7 +302,7 @@
     {
       "name": "TUMWATER PD",
       "count": 44,
-      "pct": 2.7,
+      "pct": 2.6,
       "label": "TUMWATER PD"
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 844,
+      "count": 845,
       "pct": 36.9,
       "label": "Gross Misdemeanor"
     },
@@ -369,7 +369,7 @@
     },
     {
       "name": "M",
-      "count": 654,
+      "count": 655,
       "pct": 28.6,
       "label": "Misdemeanor"
     },
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 241.1
   },
   "bond": {
-    "withBond": 106,
-    "noBond": 194,
+    "withBond": 107,
+    "noBond": 193,
     "medianBond": 1500,
     "maxBond": 60000,
-    "totalBond": 490151
+    "totalBond": 491651
   },
   "chargesPerBooking": 1.6
 }
