@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T02:07:19",
+  "generatedAt": "2026-11-29T02:27:13",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1678,
-    "bookingsObserved": 1414,
-    "releasesObserved": 1378,
+    "bookingsTracked": 1679,
+    "bookingsObserved": 1415,
+    "releasesObserved": 1379,
     "inCustody": 300,
-    "uniquePeople": 1496
+    "uniquePeople": 1497
   },
   "bookingsByDay": [
     {
@@ -156,19 +156,19 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 2,
-      "released": 3
+      "booked": 3,
+      "released": 4
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 767,
+      "count": 768,
       "pct": 28.5
     },
     {
       "name": "THEFT III",
-      "count": 247,
+      "count": 248,
       "pct": 9.2
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 725,
-      "pct": 43.6,
+      "count": 726,
+      "pct": 43.7,
       "label": "WA DOC"
     },
     {
@@ -357,13 +357,13 @@
   "levels": [
     {
       "name": "GM",
-      "count": 845,
-      "pct": 36.9,
+      "count": 846,
+      "pct": 37,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
-      "count": 763,
+      "count": 764,
       "pct": 33.4,
       "label": "Felony"
     },
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1075,
+      "count": 1076,
       "pct": 66
     },
     {
@@ -444,13 +444,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1312,
-      "pct": 78.9
+      "count": 1313,
+      "pct": 79
     },
     {
       "name": "Female",
       "count": 350,
-      "pct": 21.1
+      "pct": 21
     }
   ],
   "ages": {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 488
+        "count": 489
       },
       {
         "label": "35–44",
@@ -479,13 +479,13 @@
     ]
   },
   "releaseSources": {
-    "observed": 1265,
+    "observed": 1266,
     "officialDate": 113,
     "releaseListOnly": 104
   },
   "stay": {
-    "releasedCount": 1272,
-    "medianDays": 3.6,
+    "releasedCount": 1273,
+    "medianDays": 3.7,
     "meanDays": 10.8,
     "buckets": [
       {
@@ -502,7 +502,7 @@
       },
       {
         "label": "1–4 weeks",
-        "count": 472
+        "count": 473
       },
       {
         "label": "1–3 months",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 241.1
   },
   "bond": {
-    "withBond": 107,
-    "noBond": 193,
+    "withBond": 108,
+    "noBond": 192,
     "medianBond": 1500,
     "maxBond": 60000,
-    "totalBond": 491651
+    "totalBond": 492651
   },
   "chargesPerBooking": 1.6
 }
