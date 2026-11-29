@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-28T22:07:19",
+  "generatedAt": "2026-11-28T22:27:12",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1671,
-    "bookingsObserved": 1407,
-    "releasesObserved": 1371,
+    "bookingsTracked": 1672,
+    "bookingsObserved": 1408,
+    "releasesObserved": 1372,
     "inCustody": 300,
     "uniquePeople": 1491
   },
@@ -157,14 +157,14 @@
     {
       "date": "2026-11-28",
       "booked": 17,
-      "released": 10
+      "released": 11
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
       "count": 766,
-      "pct": 28.7
+      "pct": 28.6
     },
     {
       "name": "THEFT III",
@@ -218,7 +218,7 @@
     },
     {
       "name": "VIOLATION OF A PROTECTION ORDER (DV)",
-      "count": 43,
+      "count": 44,
       "pct": 1.6
     },
     {
@@ -271,7 +271,7 @@
     },
     {
       "name": "OLYMPIA PD",
-      "count": 281,
+      "count": 282,
       "pct": 17,
       "label": "OLYMPIA PD"
     },
@@ -369,7 +369,7 @@
     },
     {
       "name": "M",
-      "count": 649,
+      "count": 650,
       "pct": 28.6,
       "label": "Misdemeanor"
     },
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1070,
+      "count": 1071,
       "pct": 65.9
     },
     {
@@ -428,7 +428,7 @@
     {
       "name": "Asian",
       "count": 56,
-      "pct": 3.5
+      "pct": 3.4
     },
     {
       "name": "I",
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1306,
+      "count": 1307,
       "pct": 78.9
     },
     {
@@ -466,7 +466,7 @@
       },
       {
         "label": "35–44",
-        "count": 575
+        "count": 576
       },
       {
         "label": "45–54",
@@ -479,18 +479,18 @@
     ]
   },
   "releaseSources": {
-    "observed": 1258,
+    "observed": 1259,
     "officialDate": 113,
     "releaseListOnly": 104
   },
   "stay": {
-    "releasedCount": 1265,
-    "medianDays": 3.6,
+    "releasedCount": 1266,
+    "medianDays": 3.5,
     "meanDays": 10.8,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 218
+        "count": 219
       },
       {
         "label": "1–3 days",
