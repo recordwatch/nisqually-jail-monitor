@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T02:47:12",
+  "generatedAt": "2026-11-29T03:07:12",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1680,
@@ -357,14 +357,14 @@
   "levels": [
     {
       "name": "GM",
-      "count": 847,
+      "count": 848,
       "pct": 37,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
       "count": 764,
-      "pct": 33.4,
+      "pct": 33.3,
       "label": "Felony"
     },
     {
