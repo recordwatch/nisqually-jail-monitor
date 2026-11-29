@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T11:47:13",
+  "generatedAt": "2026-11-29T11:56:09",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1681,
@@ -173,8 +173,8 @@
     },
     {
       "name": "ASSAULT IV -DV",
-      "count": 134,
-      "pct": 5
+      "count": 133,
+      "pct": 4.9
     },
     {
       "name": "DUI",
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 849,
+      "count": 848,
       "pct": 37,
       "label": "Gross Misdemeanor"
     },
@@ -369,7 +369,7 @@
     },
     {
       "name": "M",
-      "count": 655,
+      "count": 656,
       "pct": 28.6,
       "label": "Misdemeanor"
     },
