@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:47:13",
+  "generatedAt": "2026-11-28T18:07:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1667,
@@ -173,7 +173,7 @@
     },
     {
       "name": "ASSAULT IV -DV",
-      "count": 131,
+      "count": 132,
       "pct": 4.9
     },
     {
@@ -266,12 +266,12 @@
     {
       "name": "WA DOC",
       "count": 724,
-      "pct": 43.9,
+      "pct": 43.8,
       "label": "WA DOC"
     },
     {
       "name": "OLYMPIA PD",
-      "count": 279,
+      "count": 280,
       "pct": 16.9,
       "label": "OLYMPIA PD"
     },
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 832,
+      "count": 833,
       "pct": 36.7,
       "label": "Gross Misdemeanor"
     },
@@ -462,11 +462,11 @@
       },
       {
         "label": "25–34",
-        "count": 482
+        "count": 481
       },
       {
         "label": "35–44",
-        "count": 574
+        "count": 575
       },
       {
         "label": "45–54",
@@ -514,14 +514,14 @@
       }
     ],
     "currentMedianDaysHeld": 10.2,
-    "currentLongestDaysHeld": 240.7
+    "currentLongestDaysHeld": 240.8
   },
   "bond": {
-    "withBond": 102,
-    "noBond": 198,
-    "medianBond": 1875,
+    "withBond": 101,
+    "noBond": 199,
+    "medianBond": 1750,
     "maxBond": 60000,
-    "totalBond": 495151
+    "totalBond": 492651
   },
   "chargesPerBooking": 1.6
 }
