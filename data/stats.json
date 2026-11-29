@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T11:56:09",
+  "generatedAt": "2026-11-29T12:07:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1681,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 768,
+      "count": 769,
       "pct": 28.5
     },
     {
@@ -357,13 +357,13 @@
   "levels": [
     {
       "name": "GM",
-      "count": 848,
+      "count": 849,
       "pct": 37,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
-      "count": 764,
+      "count": 765,
       "pct": 33.3,
       "label": "Felony"
     },
@@ -521,7 +521,7 @@
     "noBond": 192,
     "medianBond": 1500,
     "maxBond": 60000,
-    "totalBond": 491151
+    "totalBond": 501151
   },
   "chargesPerBooking": 1.6
 }
