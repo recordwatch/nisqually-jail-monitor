@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T23:27:12",
+  "generatedAt": "2026-11-28T23:47:13",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1673,
-    "bookingsObserved": 1409,
-    "releasesObserved": 1373,
+    "bookingsTracked": 1675,
+    "bookingsObserved": 1411,
+    "releasesObserved": 1375,
     "inCustody": 300,
-    "uniquePeople": 1492
+    "uniquePeople": 1494
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-11-28",
-      "booked": 19,
-      "released": 12
+      "booked": 20,
+      "released": 14
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
       "count": 766,
-      "pct": 28.6
+      "pct": 28.5
     },
     {
       "name": "THEFT III",
@@ -173,8 +173,8 @@
     },
     {
       "name": "ASSAULT IV -DV",
-      "count": 132,
-      "pct": 4.9
+      "count": 133,
+      "pct": 5
     },
     {
       "name": "DUI",
@@ -193,7 +193,7 @@
     },
     {
       "name": "CRIMINAL TRESPASS-2",
-      "count": 61,
+      "count": 62,
       "pct": 2.3
     },
     {
@@ -218,8 +218,8 @@
     },
     {
       "name": "VIOLATION OF A PROTECTION ORDER (DV)",
-      "count": 44,
-      "pct": 1.6
+      "count": 45,
+      "pct": 1.7
     },
     {
       "name": "RESISTING ARREST",
@@ -357,20 +357,20 @@
   "levels": [
     {
       "name": "GM",
-      "count": 842,
-      "pct": 37,
+      "count": 843,
+      "pct": 36.9,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
       "count": 762,
-      "pct": 33.5,
+      "pct": 33.4,
       "label": "Felony"
     },
     {
       "name": "M",
-      "count": 650,
-      "pct": 28.5,
+      "count": 653,
+      "pct": 28.6,
       "label": "Misdemeanor"
     },
     {
@@ -407,13 +407,13 @@
   "race": [
     {
       "name": "White",
-      "count": 1071,
+      "count": 1073,
       "pct": 65.9
     },
     {
       "name": "Black",
       "count": 305,
-      "pct": 18.8
+      "pct": 18.7
     },
     {
       "name": "Unknown",
@@ -423,7 +423,7 @@
     {
       "name": "N",
       "count": 61,
-      "pct": 3.8
+      "pct": 3.7
     },
     {
       "name": "Asian",
@@ -444,13 +444,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1308,
-      "pct": 78.9
+      "count": 1310,
+      "pct": 79
     },
     {
       "name": "Female",
       "count": 349,
-      "pct": 21.1
+      "pct": 21
     }
   ],
   "ages": {
@@ -462,11 +462,11 @@
       },
       {
         "label": "25–34",
-        "count": 485
+        "count": 486
       },
       {
         "label": "35–44",
-        "count": 576
+        "count": 577
       },
       {
         "label": "45–54",
@@ -479,12 +479,12 @@
     ]
   },
   "releaseSources": {
-    "observed": 1260,
+    "observed": 1262,
     "officialDate": 113,
     "releaseListOnly": 104
   },
   "stay": {
-    "releasedCount": 1267,
+    "releasedCount": 1269,
     "medianDays": 3.6,
     "meanDays": 10.8,
     "buckets": [
@@ -502,7 +502,7 @@
       },
       {
         "label": "1–4 weeks",
-        "count": 467
+        "count": 469
       },
       {
         "label": "1–3 months",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 241
   },
   "bond": {
-    "withBond": 104,
-    "noBond": 196,
-    "medianBond": 1625,
+    "withBond": 105,
+    "noBond": 195,
+    "medianBond": 1500,
     "maxBond": 60000,
-    "totalBond": 497151
+    "totalBond": 498151
   },
   "chargesPerBooking": 1.6
 }
