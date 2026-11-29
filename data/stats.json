@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-28T18:07:14",
+  "generatedAt": "2026-11-28T18:27:12",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1667,
-    "bookingsObserved": 1403,
-    "releasesObserved": 1367,
+    "bookingsTracked": 1668,
+    "bookingsObserved": 1404,
+    "releasesObserved": 1368,
     "inCustody": 300,
     "uniquePeople": 1488
   },
@@ -157,7 +157,7 @@
     {
       "date": "2026-11-28",
       "booked": 13,
-      "released": 6
+      "released": 7
     }
   ],
   "topCharges": [
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1067,
+      "count": 1068,
       "pct": 65.9
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1303,
+      "count": 1304,
       "pct": 78.9
     },
     {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 481
+        "count": 482
       },
       {
         "label": "35–44",
@@ -479,12 +479,12 @@
     ]
   },
   "releaseSources": {
-    "observed": 1254,
+    "observed": 1255,
     "officialDate": 113,
     "releaseListOnly": 104
   },
   "stay": {
-    "releasedCount": 1261,
+    "releasedCount": 1262,
     "medianDays": 3.6,
     "meanDays": 10.8,
     "buckets": [
@@ -502,7 +502,7 @@
       },
       {
         "label": "1–4 weeks",
-        "count": 465
+        "count": 466
       },
       {
         "label": "1–3 months",
