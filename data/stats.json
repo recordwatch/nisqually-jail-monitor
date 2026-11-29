@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T02:27:13",
+  "generatedAt": "2026-11-29T02:47:12",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1679,
-    "bookingsObserved": 1415,
-    "releasesObserved": 1379,
+    "bookingsTracked": 1680,
+    "bookingsObserved": 1416,
+    "releasesObserved": 1380,
     "inCustody": 300,
-    "uniquePeople": 1497
+    "uniquePeople": 1498
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 3,
-      "released": 4
+      "booked": 4,
+      "released": 5
     }
   ],
   "topCharges": [
@@ -242,14 +242,14 @@
       "pct": 1.2
     },
     {
-      "name": "VIOLATION NO CONTACT ORDER",
+      "name": "SIMPLE ASSAULT-DV",
       "count": 29,
       "pct": 1.1
     },
     {
-      "name": "SIMPLE ASSAULT-DV",
-      "count": 28,
-      "pct": 1
+      "name": "VIOLATION NO CONTACT ORDER",
+      "count": 29,
+      "pct": 1.1
     },
     {
       "name": "DISORDERLY CONDUCT",
@@ -277,8 +277,8 @@
     },
     {
       "name": "LACEY PD",
-      "count": 183,
-      "pct": 11,
+      "count": 184,
+      "pct": 11.1,
       "label": "LACEY PD"
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 846,
+      "count": 847,
       "pct": 37,
       "label": "Gross Misdemeanor"
     },
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1076,
+      "count": 1077,
       "pct": 66
     },
     {
@@ -445,12 +445,12 @@
     {
       "name": "Male",
       "count": 1313,
-      "pct": 79
+      "pct": 78.9
     },
     {
       "name": "Female",
-      "count": 350,
-      "pct": 21
+      "count": 351,
+      "pct": 21.1
     }
   ],
   "ages": {
@@ -470,7 +470,7 @@
       },
       {
         "label": "45–54",
-        "count": 292
+        "count": 293
       },
       {
         "label": "55+",
@@ -479,12 +479,12 @@
     ]
   },
   "releaseSources": {
-    "observed": 1266,
+    "observed": 1267,
     "officialDate": 113,
     "releaseListOnly": 104
   },
   "stay": {
-    "releasedCount": 1273,
+    "releasedCount": 1274,
     "medianDays": 3.7,
     "meanDays": 10.8,
     "buckets": [
@@ -498,7 +498,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 114
+        "count": 115
       },
       {
         "label": "1–4 weeks",
