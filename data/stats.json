@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T22:27:11",
+  "generatedAt": "2026-11-29T22:47:13",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1684,
-    "bookingsObserved": 1420,
-    "releasesObserved": 1384,
+    "bookingsTracked": 1685,
+    "bookingsObserved": 1421,
+    "releasesObserved": 1385,
     "inCustody": 300,
-    "uniquePeople": 1502
+    "uniquePeople": 1503
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 8,
-      "released": 9
+      "booked": 9,
+      "released": 10
     }
   ],
   "topCharges": [
@@ -243,7 +243,7 @@
     },
     {
       "name": "SIMPLE ASSAULT-DV",
-      "count": 29,
+      "count": 30,
       "pct": 1.1
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "LACEY PD",
-      "count": 186,
-      "pct": 11.1,
+      "count": 187,
+      "pct": 11.2,
       "label": "LACEY PD"
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 853,
+      "count": 854,
       "pct": 37.1,
       "label": "Gross Misdemeanor"
     },
@@ -412,7 +412,7 @@
     },
     {
       "name": "Black",
-      "count": 307,
+      "count": 308,
       "pct": 18.8
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1316,
+      "count": 1317,
       "pct": 78.9
     },
     {
@@ -466,7 +466,7 @@
       },
       {
         "label": "35–44",
-        "count": 578
+        "count": 579
       },
       {
         "label": "45–54",
@@ -479,18 +479,18 @@
     ]
   },
   "releaseSources": {
-    "observed": 1271,
+    "observed": 1272,
     "officialDate": 113,
     "releaseListOnly": 104
   },
   "stay": {
-    "releasedCount": 1278,
+    "releasedCount": 1279,
     "medianDays": 3.6,
-    "meanDays": 10.8,
+    "meanDays": 10.7,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 221
+        "count": 222
       },
       {
         "label": "1–3 days",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 241.9
   },
   "bond": {
-    "withBond": 108,
-    "noBond": 192,
+    "withBond": 107,
+    "noBond": 193,
     "medianBond": 1500,
     "maxBond": 60000,
-    "totalBond": 500651
+    "totalBond": 498651
   },
   "chargesPerBooking": 1.6
 }
