@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:27:13",
+  "generatedAt": "2026-11-29T19:47:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1682,
@@ -168,7 +168,7 @@
     },
     {
       "name": "THEFT III",
-      "count": 248,
+      "count": 249,
       "pct": 9.2
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 850,
+      "count": 851,
       "pct": 37,
       "label": "Gross Misdemeanor"
     },
@@ -521,7 +521,7 @@
     "noBond": 192,
     "medianBond": 1500,
     "maxBond": 60000,
-    "totalBond": 501651
+    "totalBond": 502651
   },
   "chargesPerBooking": 1.6
 }
