@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:47:12",
+  "generatedAt": "2026-11-30T13:07:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1695,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 774,
+      "count": 775,
       "pct": 28.5
     },
     {
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 731,
-      "pct": 43.5,
+      "count": 732,
+      "pct": 43.6,
       "label": "WA DOC"
     },
     {
       "name": "OLYMPIA PD",
       "count": 288,
-      "pct": 17.2,
+      "pct": 17.1,
       "label": "OLYMPIA PD"
     },
     {
@@ -363,7 +363,7 @@
     },
     {
       "name": "F",
-      "count": 770,
+      "count": 771,
       "pct": 33.3,
       "label": "Felony"
     },
