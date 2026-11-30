@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T03:47:14",
+  "generatedAt": "2026-11-30T04:07:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1688,
-    "bookingsObserved": 1424,
-    "releasesObserved": 1388,
+    "bookingsTracked": 1689,
+    "bookingsObserved": 1425,
+    "releasesObserved": 1389,
     "inCustody": 300,
-    "uniquePeople": 1506
+    "uniquePeople": 1507
   },
   "bookingsByDay": [
     {
@@ -157,7 +157,7 @@
     {
       "date": "2026-11-30",
       "booked": 1,
-      "released": 1
+      "released": 2
     }
   ],
   "topCharges": [
@@ -257,7 +257,7 @@
       "pct": 1
     },
     {
-      "name": "ASSAULT 4",
+      "name": "MALICIOUS MISCHIEF 3",
       "count": 23,
       "pct": 0.8
     }
@@ -271,7 +271,7 @@
     },
     {
       "name": "OLYMPIA PD",
-      "count": 287,
+      "count": 288,
       "pct": 17.2,
       "label": "OLYMPIA PD"
     },
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 855,
+      "count": 857,
       "pct": 37.1,
       "label": "Gross Misdemeanor"
     },
@@ -437,20 +437,20 @@
     },
     {
       "name": "P",
-      "count": 16,
+      "count": 17,
       "pct": 1
     }
   ],
   "sex": [
     {
       "name": "Male",
-      "count": 1320,
-      "pct": 78.9
+      "count": 1321,
+      "pct": 79
     },
     {
       "name": "Female",
       "count": 352,
-      "pct": 21.1
+      "pct": 21
     }
   ],
   "ages": {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 492
+        "count": 493
       },
       {
         "label": "35–44",
@@ -479,14 +479,14 @@
     ]
   },
   "releaseSources": {
-    "observed": 1275,
+    "observed": 1276,
     "officialDate": 113,
     "releaseListOnly": 104
   },
   "stay": {
-    "releasedCount": 1282,
+    "releasedCount": 1283,
     "medianDays": 3.7,
-    "meanDays": 10.8,
+    "meanDays": 10.7,
     "buckets": [
       {
         "label": "< 1 day",
@@ -498,7 +498,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 116
+        "count": 117
       },
       {
         "label": "1–4 weeks",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 242.2
   },
   "bond": {
-    "withBond": 106,
-    "noBond": 194,
+    "withBond": 105,
+    "noBond": 195,
     "medianBond": 1500,
     "maxBond": 60000,
-    "totalBond": 497651
+    "totalBond": 495651
   },
   "chargesPerBooking": 1.6
 }
