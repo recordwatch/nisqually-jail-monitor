@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T11:27:15",
+  "generatedAt": "2026-11-30T11:47:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1691,
-    "bookingsObserved": 1427,
+    "bookingsTracked": 1694,
+    "bookingsObserved": 1430,
     "releasesObserved": 1399,
-    "inCustody": 292,
-    "uniquePeople": 1509
+    "inCustody": 295,
+    "uniquePeople": 1512
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-11-30",
-      "booked": 4,
+      "booked": 6,
       "released": 27
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 771,
+      "count": 773,
       "pct": 28.4
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 728,
-      "pct": 43.4,
+      "count": 730,
+      "pct": 43.5,
       "label": "WA DOC"
     },
     {
@@ -278,7 +278,7 @@
     {
       "name": "LACEY PD",
       "count": 187,
-      "pct": 11.2,
+      "pct": 11.1,
       "label": "LACEY PD"
     },
     {
@@ -363,8 +363,8 @@
     },
     {
       "name": "F",
-      "count": 767,
-      "pct": 33.2,
+      "count": 769,
+      "pct": 33.3,
       "label": "Felony"
     },
     {
@@ -407,13 +407,13 @@
   "race": [
     {
       "name": "White",
-      "count": 1082,
-      "pct": 65.9
+      "count": 1083,
+      "pct": 65.8
     },
     {
       "name": "Black",
-      "count": 308,
-      "pct": 18.7
+      "count": 309,
+      "pct": 18.8
     },
     {
       "name": "Unknown",
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1323,
+      "count": 1325,
       "pct": 79
     },
     {
@@ -462,15 +462,15 @@
       },
       {
         "label": "25–34",
-        "count": 493
+        "count": 494
       },
       {
         "label": "35–44",
-        "count": 580
+        "count": 581
       },
       {
         "label": "45–54",
-        "count": 294
+        "count": 295
       },
       {
         "label": "55+",
@@ -513,12 +513,12 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 10.8,
+    "currentMedianDaysHeld": 10.9,
     "currentLongestDaysHeld": 242.5
   },
   "bond": {
     "withBond": 107,
-    "noBond": 185,
+    "noBond": 188,
     "medianBond": 1500,
     "maxBond": 60000,
     "totalBond": 493651
