@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:07:16",
+  "generatedAt": "2026-11-30T00:27:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1687,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 769,
+      "count": 770,
       "pct": 28.4
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 726,
-      "pct": 43.4,
+      "count": 727,
+      "pct": 43.5,
       "label": "WA DOC"
     },
     {
@@ -363,7 +363,7 @@
     },
     {
       "name": "F",
-      "count": 765,
+      "count": 766,
       "pct": 33.2,
       "label": "Felony"
     },
