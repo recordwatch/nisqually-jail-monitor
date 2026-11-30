@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T16:47:16",
+  "generatedAt": "2026-11-29T17:07:13",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1681,
-    "bookingsObserved": 1417,
-    "releasesObserved": 1381,
+    "bookingsTracked": 1682,
+    "bookingsObserved": 1418,
+    "releasesObserved": 1382,
     "inCustody": 300,
-    "uniquePeople": 1499
+    "uniquePeople": 1500
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 5,
-      "released": 6
+      "booked": 6,
+      "released": 7
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
       "count": 769,
-      "pct": 28.5
+      "pct": 28.4
     },
     {
       "name": "THEFT III",
@@ -208,13 +208,13 @@
     },
     {
       "name": "THEFT",
-      "count": 54,
+      "count": 55,
       "pct": 2
     },
     {
       "name": "CRIMINAL TRESPASS-1",
       "count": 50,
-      "pct": 1.9
+      "pct": 1.8
     },
     {
       "name": "VIOLATION OF A PROTECTION ORDER (DV)",
@@ -277,8 +277,8 @@
     },
     {
       "name": "LACEY PD",
-      "count": 185,
-      "pct": 11.1,
+      "count": 186,
+      "pct": 11.2,
       "label": "LACEY PD"
     },
     {
@@ -369,7 +369,7 @@
     },
     {
       "name": "M",
-      "count": 657,
+      "count": 658,
       "pct": 28.6,
       "label": "Misdemeanor"
     },
@@ -408,12 +408,12 @@
     {
       "name": "White",
       "count": 1077,
-      "pct": 66
+      "pct": 65.9
     },
     {
       "name": "Black",
-      "count": 306,
-      "pct": 18.7
+      "count": 307,
+      "pct": 18.8
     },
     {
       "name": "Unknown",
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1313,
+      "count": 1314,
       "pct": 78.9
     },
     {
@@ -474,17 +474,17 @@
       },
       {
         "label": "55+",
-        "count": 182
+        "count": 183
       }
     ]
   },
   "releaseSources": {
-    "observed": 1268,
+    "observed": 1269,
     "officialDate": 113,
     "releaseListOnly": 104
   },
   "stay": {
-    "releasedCount": 1275,
+    "releasedCount": 1276,
     "medianDays": 3.6,
     "meanDays": 10.8,
     "buckets": [
@@ -498,7 +498,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 114
+        "count": 115
       },
       {
         "label": "1–4 weeks",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 241.7
   },
   "bond": {
-    "withBond": 108,
-    "noBond": 192,
+    "withBond": 109,
+    "noBond": 191,
     "medianBond": 1500,
     "maxBond": 60000,
-    "totalBond": 501651
+    "totalBond": 502651
   },
   "chargesPerBooking": 1.6
 }
