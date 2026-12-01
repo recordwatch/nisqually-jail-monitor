@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T01:07:21",
+  "generatedAt": "2026-12-01T01:27:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1711,
-    "bookingsObserved": 1447,
-    "releasesObserved": 1443,
+    "bookingsTracked": 1712,
+    "bookingsObserved": 1448,
+    "releasesObserved": 1444,
     "inCustody": 268,
-    "uniquePeople": 1525
+    "uniquePeople": 1526
   },
   "bookingsByDay": [
     {
@@ -151,20 +151,20 @@
     },
     {
       "date": "2026-11-30",
-      "booked": 21,
+      "booked": 22,
       "released": 58
     },
     {
       "date": "2026-12-01",
       "booked": 1,
-      "released": 13
+      "released": 14
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
       "count": 784,
-      "pct": 28.5
+      "pct": 28.4
     },
     {
       "name": "THEFT III",
@@ -178,7 +178,7 @@
     },
     {
       "name": "DUI",
-      "count": 116,
+      "count": 117,
       "pct": 4.2
     },
     {
@@ -277,14 +277,14 @@
     },
     {
       "name": "LACEY PD",
-      "count": 187,
-      "pct": 11,
+      "count": 188,
+      "pct": 11.1,
       "label": "LACEY PD"
     },
     {
       "name": "LAKEWOOD PD",
       "count": 150,
-      "pct": 8.9,
+      "pct": 8.8,
       "label": "LAKEWOOD PD"
     },
     {
@@ -357,20 +357,20 @@
   "levels": [
     {
       "name": "GM",
-      "count": 869,
+      "count": 870,
       "pct": 37.1,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
       "count": 780,
-      "pct": 33.3,
+      "pct": 33.2,
       "label": "Felony"
     },
     {
       "name": "M",
       "count": 672,
-      "pct": 28.7,
+      "pct": 28.6,
       "label": "Misdemeanor"
     },
     {
@@ -417,7 +417,7 @@
     },
     {
       "name": "Unknown",
-      "count": 96,
+      "count": 97,
       "pct": 5.8
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1335,
+      "count": 1336,
       "pct": 78.9
     },
     {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 500
+        "count": 501
       },
       {
         "label": "35–44",
@@ -479,18 +479,18 @@
     ]
   },
   "releaseSources": {
-    "observed": 1330,
+    "observed": 1331,
     "officialDate": 113,
     "releaseListOnly": 104
   },
   "stay": {
-    "releasedCount": 1337,
+    "releasedCount": 1338,
     "medianDays": 3.8,
     "meanDays": 10.7,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 222
+        "count": 223
       },
       {
         "label": "1–3 days",
@@ -514,7 +514,7 @@
       }
     ],
     "currentMedianDaysHeld": 12.3,
-    "currentLongestDaysHeld": 243
+    "currentLongestDaysHeld": 243.1
   },
   "bond": {
     "withBond": 93,
