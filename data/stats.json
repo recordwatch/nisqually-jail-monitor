@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T04:07:18",
+  "generatedAt": "2026-12-01T04:27:23",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1715,
@@ -183,8 +183,8 @@
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSESS",
-      "count": 106,
-      "pct": 3.8
+      "count": 107,
+      "pct": 3.9
     },
     {
       "name": "CRIMINAL TRESPASS",
@@ -357,8 +357,8 @@
   "levels": [
     {
       "name": "GM",
-      "count": 874,
-      "pct": 37.1,
+      "count": 875,
+      "pct": 37.2,
       "label": "Gross Misdemeanor"
     },
     {
