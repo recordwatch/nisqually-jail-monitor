@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T19:47:15",
+  "generatedAt": "2026-11-30T20:07:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1704,
     "bookingsObserved": 1440,
-    "releasesObserved": 1413,
-    "inCustody": 291,
+    "releasesObserved": 1416,
+    "inCustody": 288,
     "uniquePeople": 1518
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-11-30",
       "booked": 17,
-      "released": 41
+      "released": 44
     }
   ],
   "topCharges": [
@@ -188,7 +188,7 @@
     },
     {
       "name": "CRIMINAL TRESPASS",
-      "count": 82,
+      "count": 83,
       "pct": 3
     },
     {
@@ -479,12 +479,12 @@
     ]
   },
   "releaseSources": {
-    "observed": 1300,
+    "observed": 1303,
     "officialDate": 113,
     "releaseListOnly": 104
   },
   "stay": {
-    "releasedCount": 1307,
+    "releasedCount": 1310,
     "medianDays": 3.8,
     "meanDays": 10.8,
     "buckets": [
@@ -494,11 +494,11 @@
       },
       {
         "label": "1–3 days",
-        "count": 386
+        "count": 387
       },
       {
         "label": "3–7 days",
-        "count": 123
+        "count": 125
       },
       {
         "label": "1–4 weeks",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 242.8
   },
   "bond": {
-    "withBond": 108,
-    "noBond": 183,
+    "withBond": 106,
+    "noBond": 182,
     "medianBond": 1500,
     "maxBond": 60000,
-    "totalBond": 546449
+    "totalBond": 543449
   },
   "chargesPerBooking": 1.6
 }
