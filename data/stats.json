@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T22:47:15",
+  "generatedAt": "2026-11-30T23:07:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1707,
-    "bookingsObserved": 1443,
-    "releasesObserved": 1429,
+    "bookingsTracked": 1708,
+    "bookingsObserved": 1444,
+    "releasesObserved": 1430,
     "inCustody": 278,
-    "uniquePeople": 1521
+    "uniquePeople": 1522
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-11-30",
-      "booked": 18,
-      "released": 57
+      "booked": 19,
+      "released": 58
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
       "count": 784,
-      "pct": 28.6
+      "pct": 28.5
     },
     {
       "name": "THEFT III",
@@ -173,8 +173,8 @@
     },
     {
       "name": "ASSAULT IV -DV",
-      "count": 135,
-      "pct": 4.9
+      "count": 136,
+      "pct": 5
     },
     {
       "name": "DUI",
@@ -283,8 +283,8 @@
     },
     {
       "name": "LAKEWOOD PD",
-      "count": 149,
-      "pct": 8.8,
+      "count": 150,
+      "pct": 8.9,
       "label": "LAKEWOOD PD"
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 866,
+      "count": 867,
       "pct": 37.1,
       "label": "Gross Misdemeanor"
     },
@@ -412,7 +412,7 @@
     },
     {
       "name": "Black",
-      "count": 314,
+      "count": 315,
       "pct": 19
     },
     {
@@ -445,12 +445,12 @@
     {
       "name": "Male",
       "count": 1333,
-      "pct": 79
+      "pct": 78.9
     },
     {
       "name": "Female",
-      "count": 355,
-      "pct": 21
+      "count": 356,
+      "pct": 21.1
     }
   ],
   "ages": {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 498
+        "count": 499
       },
       {
         "label": "35–44",
@@ -479,18 +479,18 @@
     ]
   },
   "releaseSources": {
-    "observed": 1316,
+    "observed": 1317,
     "officialDate": 113,
     "releaseListOnly": 104
   },
   "stay": {
-    "releasedCount": 1323,
+    "releasedCount": 1324,
     "medianDays": 3.8,
     "meanDays": 10.7,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 221
+        "count": 222
       },
       {
         "label": "1–3 days",
@@ -514,7 +514,7 @@
       }
     ],
     "currentMedianDaysHeld": 11.7,
-    "currentLongestDaysHeld": 242.9
+    "currentLongestDaysHeld": 243
   },
   "bond": {
     "withBond": 101,
