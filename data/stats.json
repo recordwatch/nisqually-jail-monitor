@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T03:27:13",
+  "generatedAt": "2026-12-01T03:47:17",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1714,
-    "bookingsObserved": 1450,
+    "bookingsTracked": 1715,
+    "bookingsObserved": 1451,
     "releasesObserved": 1451,
-    "inCustody": 263,
-    "uniquePeople": 1528
+    "inCustody": 264,
+    "uniquePeople": 1529
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 3,
+      "booked": 5,
       "released": 21
     }
   ],
@@ -178,7 +178,7 @@
     },
     {
       "name": "DUI",
-      "count": 118,
+      "count": 119,
       "pct": 4.3
     },
     {
@@ -203,7 +203,7 @@
     },
     {
       "name": "DWLS/DWLR III",
-      "count": 57,
+      "count": 58,
       "pct": 2.1
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "FEDERAL WAY",
-      "count": 109,
-      "pct": 6.4,
+      "count": 110,
+      "pct": 6.5,
       "label": "FEDERAL WAY"
     },
     {
@@ -357,19 +357,19 @@
   "levels": [
     {
       "name": "GM",
-      "count": 873,
+      "count": 874,
       "pct": 37.1,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
       "count": 780,
-      "pct": 33.2,
+      "pct": 33.1,
       "label": "Felony"
     },
     {
       "name": "M",
-      "count": 673,
+      "count": 674,
       "pct": 28.6,
       "label": "Misdemeanor"
     },
@@ -407,8 +407,8 @@
   "race": [
     {
       "name": "White",
-      "count": 1091,
-      "pct": 65.6
+      "count": 1092,
+      "pct": 65.7
     },
     {
       "name": "Black",
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1337,
+      "count": 1338,
       "pct": 78.9
     },
     {
@@ -470,7 +470,7 @@
       },
       {
         "label": "45–54",
-        "count": 296
+        "count": 297
       },
       {
         "label": "55+",
@@ -514,11 +514,11 @@
       }
     ],
     "currentMedianDaysHeld": 12.4,
-    "currentLongestDaysHeld": 243.1
+    "currentLongestDaysHeld": 243.2
   },
   "bond": {
     "withBond": 91,
-    "noBond": 172,
+    "noBond": 173,
     "medianBond": 2000,
     "maxBond": 60000,
     "totalBond": 526949
