@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T01:27:14",
+  "generatedAt": "2026-12-01T01:47:17",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1712,
-    "bookingsObserved": 1448,
-    "releasesObserved": 1444,
+    "bookingsTracked": 1713,
+    "bookingsObserved": 1449,
+    "releasesObserved": 1445,
     "inCustody": 268,
-    "uniquePeople": 1526
+    "uniquePeople": 1527
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 1,
-      "released": 14
+      "booked": 3,
+      "released": 15
     }
   ],
   "topCharges": [
@@ -168,7 +168,7 @@
     },
     {
       "name": "THEFT III",
-      "count": 255,
+      "count": 256,
       "pct": 9.3
     },
     {
@@ -223,8 +223,8 @@
     },
     {
       "name": "RESISTING ARREST",
-      "count": 37,
-      "pct": 1.3
+      "count": 38,
+      "pct": 1.4
     },
     {
       "name": "ASSAULT 4TH DV",
@@ -266,7 +266,7 @@
     {
       "name": "WA DOC",
       "count": 740,
-      "pct": 43.7,
+      "pct": 43.6,
       "label": "WA DOC"
     },
     {
@@ -295,8 +295,8 @@
     },
     {
       "name": "TACOMA PD",
-      "count": 82,
-      "pct": 4.8,
+      "count": 83,
+      "pct": 4.9,
       "label": "TACOMA PD"
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 870,
+      "count": 872,
       "pct": 37.1,
       "label": "Gross Misdemeanor"
     },
@@ -369,13 +369,13 @@
     },
     {
       "name": "M",
-      "count": 672,
+      "count": 673,
       "pct": 28.6,
       "label": "Misdemeanor"
     },
     {
       "name": "FC",
-      "count": 11,
+      "count": 12,
       "pct": 0.5,
       "label": "FC"
     },
@@ -408,11 +408,11 @@
     {
       "name": "White",
       "count": 1090,
-      "pct": 65.7
+      "pct": 65.6
     },
     {
       "name": "Black",
-      "count": 315,
+      "count": 316,
       "pct": 19
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1336,
+      "count": 1337,
       "pct": 78.9
     },
     {
@@ -470,7 +470,7 @@
       },
       {
         "label": "45–54",
-        "count": 295
+        "count": 296
       },
       {
         "label": "55+",
@@ -479,13 +479,13 @@
     ]
   },
   "releaseSources": {
-    "observed": 1331,
+    "observed": 1332,
     "officialDate": 113,
     "releaseListOnly": 104
   },
   "stay": {
-    "releasedCount": 1338,
-    "medianDays": 3.8,
+    "releasedCount": 1339,
+    "medianDays": 3.7,
     "meanDays": 10.7,
     "buckets": [
       {
@@ -494,7 +494,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 397
+        "count": 398
       },
       {
         "label": "3–7 days",
@@ -521,7 +521,7 @@
     "noBond": 175,
     "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 527949
+    "totalBond": 528949
   },
   "chargesPerBooking": 1.6
 }
