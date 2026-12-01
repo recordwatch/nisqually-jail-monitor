@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:27:12",
+  "generatedAt": "2026-11-30T17:47:13",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1703,
@@ -168,8 +168,8 @@
     },
     {
       "name": "THEFT III",
-      "count": 250,
-      "pct": 9.2
+      "count": 254,
+      "pct": 9.3
     },
     {
       "name": "ASSAULT IV -DV",
@@ -193,7 +193,7 @@
     },
     {
       "name": "CRIMINAL TRESPASS-2",
-      "count": 62,
+      "count": 63,
       "pct": 2.3
     },
     {
@@ -213,8 +213,8 @@
     },
     {
       "name": "CRIMINAL TRESPASS-1",
-      "count": 50,
-      "pct": 1.8
+      "count": 53,
+      "pct": 1.9
     },
     {
       "name": "VIOLATION OF A PROTECTION ORDER (DV)",
@@ -313,8 +313,8 @@
     },
     {
       "name": "SHELTON PD",
-      "count": 9,
-      "pct": 0.5,
+      "count": 10,
+      "pct": 0.6,
       "label": "SHELTON PD"
     },
     {
@@ -357,20 +357,20 @@
   "levels": [
     {
       "name": "GM",
-      "count": 858,
-      "pct": 36.9,
+      "count": 865,
+      "pct": 37.1,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
       "count": 778,
-      "pct": 33.5,
+      "pct": 33.3,
       "label": "Felony"
     },
     {
       "name": "M",
-      "count": 665,
-      "pct": 28.6,
+      "count": 666,
+      "pct": 28.5,
       "label": "Misdemeanor"
     },
     {
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 242.7
   },
   "bond": {
-    "withBond": 106,
-    "noBond": 194,
+    "withBond": 108,
+    "noBond": 192,
     "medianBond": 1500,
     "maxBond": 60000,
-    "totalBond": 524449
+    "totalBond": 531949
   },
   "chargesPerBooking": 1.6
 }
