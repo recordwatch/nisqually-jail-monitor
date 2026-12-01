@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T13:27:19",
+  "generatedAt": "2026-12-01T13:47:18",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1728,
-    "bookingsObserved": 1464,
+    "bookingsTracked": 1732,
+    "bookingsObserved": 1468,
     "releasesObserved": 1461,
-    "inCustody": 267,
-    "uniquePeople": 1537
+    "inCustody": 271,
+    "uniquePeople": 1541
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 18,
+      "booked": 22,
       "released": 31
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 793,
+      "count": 797,
       "pct": 28.6
     },
     {
@@ -184,7 +184,7 @@
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSESS",
       "count": 107,
-      "pct": 3.9
+      "pct": 3.8
     },
     {
       "name": "CRIMINAL TRESPASS",
@@ -203,7 +203,7 @@
     },
     {
       "name": "DWLS/DWLR III",
-      "count": 58,
+      "count": 59,
       "pct": 2.1
     },
     {
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 749,
-      "pct": 43.8,
+      "count": 753,
+      "pct": 43.9,
       "label": "WA DOC"
     },
     {
       "name": "OLYMPIA PD",
       "count": 292,
-      "pct": 17.1,
+      "pct": 17,
       "label": "OLYMPIA PD"
     },
     {
@@ -358,18 +358,18 @@
     {
       "name": "GM",
       "count": 876,
-      "pct": 37,
+      "pct": 36.9,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
-      "count": 789,
-      "pct": 33.3,
+      "count": 793,
+      "pct": 33.4,
       "label": "Felony"
     },
     {
       "name": "M",
-      "count": 676,
+      "count": 677,
       "pct": 28.6,
       "label": "Misdemeanor"
     },
@@ -407,13 +407,13 @@
   "race": [
     {
       "name": "White",
-      "count": 1101,
+      "count": 1104,
       "pct": 65.7
     },
     {
       "name": "Black",
       "count": 318,
-      "pct": 19
+      "pct": 18.9
     },
     {
       "name": "Unknown",
@@ -422,8 +422,8 @@
     },
     {
       "name": "N",
-      "count": 61,
-      "pct": 3.6
+      "count": 62,
+      "pct": 3.7
     },
     {
       "name": "Asian",
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1350,
+      "count": 1354,
       "pct": 79
     },
     {
@@ -466,11 +466,11 @@
       },
       {
         "label": "35–44",
-        "count": 591
+        "count": 594
       },
       {
         "label": "45–54",
-        "count": 302
+        "count": 303
       },
       {
         "label": "55+",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 243.6
   },
   "bond": {
-    "withBond": 93,
-    "noBond": 174,
+    "withBond": 94,
+    "noBond": 177,
     "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 526249
+    "totalBond": 524349
   },
   "chargesPerBooking": 1.6
 }
