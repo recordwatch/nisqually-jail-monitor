@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T09:47:16",
+  "generatedAt": "2026-12-01T10:07:17",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1716,
-    "bookingsObserved": 1452,
+    "bookingsTracked": 1717,
+    "bookingsObserved": 1453,
     "releasesObserved": 1459,
-    "inCustody": 257,
-    "uniquePeople": 1529
+    "inCustody": 258,
+    "uniquePeople": 1530
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 6,
+      "booked": 7,
       "released": 29
     }
   ],
@@ -258,8 +258,8 @@
     },
     {
       "name": "MALICIOUS MISCHIEF 3",
-      "count": 23,
-      "pct": 0.8
+      "count": 24,
+      "pct": 0.9
     }
   ],
   "topAgencies": [
@@ -313,7 +313,7 @@
     },
     {
       "name": "SHELTON PD",
-      "count": 10,
+      "count": 11,
       "pct": 0.6,
       "label": "SHELTON PD"
     },
@@ -357,14 +357,14 @@
   "levels": [
     {
       "name": "GM",
-      "count": 875,
+      "count": 876,
       "pct": 37.2,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
       "count": 781,
-      "pct": 33.2,
+      "pct": 33.1,
       "label": "Felony"
     },
     {
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1093,
+      "count": 1094,
       "pct": 65.7
     },
     {
@@ -449,7 +449,7 @@
     },
     {
       "name": "Female",
-      "count": 358,
+      "count": 359,
       "pct": 21.1
     }
   ],
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 501
+        "count": 502
       },
       {
         "label": "35–44",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 243.4
   },
   "bond": {
-    "withBond": 91,
+    "withBond": 92,
     "noBond": 166,
     "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 526199
+    "totalBond": 526699
   },
   "chargesPerBooking": 1.6
 }
