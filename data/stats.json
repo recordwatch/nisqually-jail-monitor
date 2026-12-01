@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T15:07:15",
+  "generatedAt": "2026-12-01T15:27:13",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1733,
-    "bookingsObserved": 1469,
+    "bookingsTracked": 1740,
+    "bookingsObserved": 1476,
     "releasesObserved": 1465,
-    "inCustody": 268,
-    "uniquePeople": 1542
+    "inCustody": 275,
+    "uniquePeople": 1546
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 23,
+      "booked": 30,
       "released": 35
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 798,
-      "pct": 28.6
+      "count": 805,
+      "pct": 28.8
     },
     {
       "name": "THEFT III",
@@ -189,7 +189,7 @@
     {
       "name": "CRIMINAL TRESPASS",
       "count": 85,
-      "pct": 3.1
+      "pct": 3
     },
     {
       "name": "CRIMINAL TRESPASS-2",
@@ -199,7 +199,7 @@
     {
       "name": "ASSAULT-4",
       "count": 60,
-      "pct": 2.2
+      "pct": 2.1
     },
     {
       "name": "DWLS/DWLR III",
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 754,
-      "pct": 43.9,
+      "count": 761,
+      "pct": 44.2,
       "label": "WA DOC"
     },
     {
       "name": "OLYMPIA PD",
       "count": 292,
-      "pct": 17,
+      "pct": 16.9,
       "label": "OLYMPIA PD"
     },
     {
@@ -358,19 +358,19 @@
     {
       "name": "GM",
       "count": 877,
-      "pct": 37,
+      "pct": 36.8,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
-      "count": 794,
-      "pct": 33.5,
+      "count": 801,
+      "pct": 33.7,
       "label": "Felony"
     },
     {
       "name": "M",
       "count": 677,
-      "pct": 28.5,
+      "pct": 28.4,
       "label": "Misdemeanor"
     },
     {
@@ -407,18 +407,18 @@
   "race": [
     {
       "name": "White",
-      "count": 1105,
+      "count": 1109,
       "pct": 65.7
     },
     {
       "name": "Black",
-      "count": 318,
-      "pct": 18.9
+      "count": 320,
+      "pct": 19
     },
     {
       "name": "Unknown",
-      "count": 98,
-      "pct": 5.8
+      "count": 99,
+      "pct": 5.9
     },
     {
       "name": "N",
@@ -444,13 +444,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1355,
-      "pct": 79.1
+      "count": 1360,
+      "pct": 79
     },
     {
       "name": "Female",
-      "count": 359,
-      "pct": 20.9
+      "count": 361,
+      "pct": 21
     }
   ],
   "ages": {
@@ -462,11 +462,11 @@
       },
       {
         "label": "25–34",
-        "count": 505
+        "count": 508
       },
       {
         "label": "35–44",
-        "count": 595
+        "count": 597
       },
       {
         "label": "45–54",
@@ -474,7 +474,7 @@
       },
       {
         "label": "55+",
-        "count": 189
+        "count": 191
       }
     ]
   },
@@ -518,7 +518,7 @@
   },
   "bond": {
     "withBond": 92,
-    "noBond": 176,
+    "noBond": 183,
     "medianBond": 2000,
     "maxBond": 60000,
     "totalBond": 523799
