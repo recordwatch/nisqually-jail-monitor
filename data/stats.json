@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T05:47:17",
+  "generatedAt": "2026-12-01T06:07:19",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1715,
-    "bookingsObserved": 1451,
+    "bookingsTracked": 1716,
+    "bookingsObserved": 1452,
     "releasesObserved": 1451,
-    "inCustody": 264,
+    "inCustody": 265,
     "uniquePeople": 1529
   },
   "bookingsByDay": [
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 5,
+      "booked": 6,
       "released": 21
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 784,
+      "count": 785,
       "pct": 28.4
     },
     {
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 740,
+      "count": 741,
       "pct": 43.6,
       "label": "WA DOC"
     },
@@ -302,7 +302,7 @@
     {
       "name": "TUMWATER PD",
       "count": 45,
-      "pct": 2.7,
+      "pct": 2.6,
       "label": "TUMWATER PD"
     },
     {
@@ -363,8 +363,8 @@
     },
     {
       "name": "F",
-      "count": 780,
-      "pct": 33.1,
+      "count": 781,
+      "pct": 33.2,
       "label": "Felony"
     },
     {
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1092,
+      "count": 1093,
       "pct": 65.7
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1338,
+      "count": 1339,
       "pct": 78.9
     },
     {
@@ -466,7 +466,7 @@
       },
       {
         "label": "35–44",
-        "count": 589
+        "count": 590
       },
       {
         "label": "45–54",
@@ -514,11 +514,11 @@
       }
     ],
     "currentMedianDaysHeld": 12.5,
-    "currentLongestDaysHeld": 243.2
+    "currentLongestDaysHeld": 243.3
   },
   "bond": {
     "withBond": 91,
-    "noBond": 173,
+    "noBond": 174,
     "medianBond": 2000,
     "maxBond": 60000,
     "totalBond": 526949
