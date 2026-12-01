@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T13:47:18",
+  "generatedAt": "2026-12-01T14:07:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1732,
     "bookingsObserved": 1468,
-    "releasesObserved": 1461,
-    "inCustody": 271,
+    "releasesObserved": 1464,
+    "inCustody": 268,
     "uniquePeople": 1541
   },
   "bookingsByDay": [
@@ -157,14 +157,14 @@
     {
       "date": "2026-12-01",
       "booked": 22,
-      "released": 31
+      "released": 34
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 797,
-      "pct": 28.6
+      "count": 798,
+      "pct": 28.7
     },
     {
       "name": "THEFT III",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 753,
-      "pct": 43.9,
+      "count": 754,
+      "pct": 44,
       "label": "WA DOC"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "LAKEWOOD PD",
       "count": 150,
-      "pct": 8.8,
+      "pct": 8.7,
       "label": "LAKEWOOD PD"
     },
     {
@@ -332,7 +332,7 @@
     {
       "name": "DUPONT PD",
       "count": 6,
-      "pct": 0.4,
+      "pct": 0.3,
       "label": "DUPONT PD"
     },
     {
@@ -363,14 +363,14 @@
     },
     {
       "name": "F",
-      "count": 793,
-      "pct": 33.4,
+      "count": 794,
+      "pct": 33.5,
       "label": "Felony"
     },
     {
       "name": "M",
       "count": 677,
-      "pct": 28.6,
+      "pct": 28.5,
       "label": "Misdemeanor"
     },
     {
@@ -479,12 +479,12 @@
     ]
   },
   "releaseSources": {
-    "observed": 1348,
+    "observed": 1351,
     "officialDate": 113,
     "releaseListOnly": 104
   },
   "stay": {
-    "releasedCount": 1355,
+    "releasedCount": 1358,
     "medianDays": 3.8,
     "meanDays": 10.7,
     "buckets": [
@@ -502,7 +502,7 @@
       },
       {
         "label": "1–4 weeks",
-        "count": 505
+        "count": 508
       },
       {
         "label": "1–3 months",
@@ -513,15 +513,15 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 12,
+    "currentMedianDaysHeld": 11.7,
     "currentLongestDaysHeld": 243.6
   },
   "bond": {
-    "withBond": 94,
+    "withBond": 91,
     "noBond": 177,
     "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 524349
+    "totalBond": 521299
   },
   "chargesPerBooking": 1.6
 }
