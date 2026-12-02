@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T20:07:14",
+  "generatedAt": "2026-12-01T20:27:13",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1751,
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 768,
-      "pct": 44.3,
+      "count": 769,
+      "pct": 44.4,
       "label": "WA DOC"
     },
     {
       "name": "OLYMPIA PD",
       "count": 292,
-      "pct": 16.9,
+      "pct": 16.8,
       "label": "OLYMPIA PD"
     },
     {
@@ -364,7 +364,7 @@
     {
       "name": "F",
       "count": 808,
-      "pct": 33.9,
+      "pct": 33.8,
       "label": "Felony"
     },
     {
@@ -381,8 +381,8 @@
     },
     {
       "name": "AD",
-      "count": 3,
-      "pct": 0.1,
+      "count": 4,
+      "pct": 0.2,
       "label": "AD"
     },
     {
@@ -514,7 +514,7 @@
       }
     ],
     "currentMedianDaysHeld": 11.4,
-    "currentLongestDaysHeld": 243.8
+    "currentLongestDaysHeld": 243.9
   },
   "bond": {
     "withBond": 86,
