@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:07:22",
+  "generatedAt": "2026-12-02T14:27:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1776,
@@ -369,8 +369,8 @@
     },
     {
       "name": "M",
-      "count": 682,
-      "pct": 28.1,
+      "count": 683,
+      "pct": 28.2,
       "label": "Misdemeanor"
     },
     {
@@ -386,12 +386,6 @@
       "label": "IN"
     },
     {
-      "name": "FB",
-      "count": 3,
-      "pct": 0.1,
-      "label": "FB"
-    },
-    {
       "name": "AD",
       "count": 3,
       "pct": 0.1,
@@ -402,6 +396,12 @@
       "count": 2,
       "pct": 0.1,
       "label": "B"
+    },
+    {
+      "name": "FA",
+      "count": 2,
+      "pct": 0.1,
+      "label": "FA"
     }
   ],
   "race": [
@@ -513,7 +513,7 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 9,
+    "currentMedianDaysHeld": 9.1,
     "currentLongestDaysHeld": 244.6
   },
   "bond": {
