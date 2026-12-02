@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:07:16",
+  "generatedAt": "2026-12-02T09:27:20",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1763,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 814,
+      "count": 815,
       "pct": 28.9
     },
     {
@@ -363,7 +363,7 @@
     },
     {
       "name": "F",
-      "count": 810,
+      "count": 811,
       "pct": 33.7,
       "label": "Felony"
     },
@@ -380,12 +380,6 @@
       "label": "FC"
     },
     {
-      "name": "AD",
-      "count": 4,
-      "pct": 0.2,
-      "label": "AD"
-    },
-    {
       "name": "IN",
       "count": 3,
       "pct": 0.1,
@@ -396,6 +390,12 @@
       "count": 3,
       "pct": 0.1,
       "label": "FB"
+    },
+    {
+      "name": "AD",
+      "count": 3,
+      "pct": 0.1,
+      "label": "AD"
     },
     {
       "name": "B",
@@ -513,7 +513,7 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 11.3,
+    "currentMedianDaysHeld": 11.2,
     "currentLongestDaysHeld": 244.4
   },
   "bond": {
