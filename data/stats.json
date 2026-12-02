@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T11:47:16",
+  "generatedAt": "2026-12-02T12:07:16",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1770,
-    "bookingsObserved": 1506,
+    "bookingsTracked": 1772,
+    "bookingsObserved": 1508,
     "releasesObserved": 1490,
-    "inCustody": 280,
-    "uniquePeople": 1565
+    "inCustody": 282,
+    "uniquePeople": 1567
   },
   "bookingsByDay": [
     {
@@ -156,20 +156,20 @@
     },
     {
       "date": "2026-12-02",
-      "booked": 13,
+      "booked": 16,
       "released": 13
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 820,
+      "count": 822,
       "pct": 29
     },
     {
       "name": "THEFT III",
       "count": 262,
-      "pct": 9.3
+      "pct": 9.2
     },
     {
       "name": "ASSAULT IV -DV",
@@ -184,7 +184,7 @@
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSESS",
       "count": 109,
-      "pct": 3.9
+      "pct": 3.8
     },
     {
       "name": "CRIMINAL TRESPASS",
@@ -197,12 +197,12 @@
       "pct": 2.3
     },
     {
-      "name": "DWLS/DWLR III",
-      "count": 60,
-      "pct": 2.1
+      "name": "ASSAULT-4",
+      "count": 61,
+      "pct": 2.2
     },
     {
-      "name": "ASSAULT-4",
+      "name": "DWLS/DWLR III",
       "count": 60,
       "pct": 2.1
     },
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 776,
+      "count": 778,
       "pct": 44.4,
       "label": "WA DOC"
     },
     {
       "name": "OLYMPIA PD",
       "count": 295,
-      "pct": 16.9,
+      "pct": 16.8,
       "label": "OLYMPIA PD"
     },
     {
@@ -357,20 +357,20 @@
   "levels": [
     {
       "name": "GM",
-      "count": 890,
+      "count": 891,
       "pct": 36.9,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
-      "count": 816,
+      "count": 818,
       "pct": 33.8,
       "label": "Felony"
     },
     {
       "name": "M",
       "count": 680,
-      "pct": 28.2,
+      "pct": 28.1,
       "label": "Misdemeanor"
     },
     {
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1128,
+      "count": 1129,
       "pct": 65.7
     },
     {
@@ -437,14 +437,14 @@
     },
     {
       "name": "P",
-      "count": 17,
+      "count": 18,
       "pct": 1
     }
   ],
   "sex": [
     {
       "name": "Male",
-      "count": 1385,
+      "count": 1387,
       "pct": 79.1
     },
     {
@@ -466,7 +466,7 @@
       },
       {
         "label": "35–44",
-        "count": 607
+        "count": 608
       },
       {
         "label": "45–54",
@@ -474,7 +474,7 @@
       },
       {
         "label": "55+",
-        "count": 194
+        "count": 195
       }
     ]
   },
@@ -513,12 +513,12 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 10.2,
+    "currentMedianDaysHeld": 10.1,
     "currentLongestDaysHeld": 244.5
   },
   "bond": {
     "withBond": 90,
-    "noBond": 190,
+    "noBond": 192,
     "medianBond": 2000,
     "maxBond": 60000,
     "totalBond": 471801
