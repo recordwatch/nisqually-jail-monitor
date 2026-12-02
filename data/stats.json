@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:47:14",
+  "generatedAt": "2026-12-02T00:07:16",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1755,
@@ -9,11 +9,6 @@
     "uniquePeople": 1554
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-02",
-      "booked": 26,
-      "released": 56
-    },
     {
       "date": "2026-11-03",
       "booked": 38,
@@ -158,6 +153,11 @@
       "date": "2026-12-01",
       "booked": 44,
       "released": 47
+    },
+    {
+      "date": "2026-12-02",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -168,7 +168,7 @@
     },
     {
       "name": "THEFT III",
-      "count": 257,
+      "count": 258,
       "pct": 9.2
     },
     {
@@ -184,7 +184,7 @@
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSESS",
       "count": 108,
-      "pct": 3.9
+      "pct": 3.8
     },
     {
       "name": "CRIMINAL TRESPASS",
@@ -283,14 +283,14 @@
     },
     {
       "name": "LAKEWOOD PD",
-      "count": 150,
-      "pct": 8.6,
+      "count": 151,
+      "pct": 8.7,
       "label": "LAKEWOOD PD"
     },
     {
       "name": "FEDERAL WAY",
       "count": 112,
-      "pct": 6.5,
+      "pct": 6.4,
       "label": "FEDERAL WAY"
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 878,
+      "count": 879,
       "pct": 36.7,
       "label": "Gross Misdemeanor"
     },
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 244
   },
   "bond": {
-    "withBond": 85,
-    "noBond": 193,
+    "withBond": 86,
+    "noBond": 192,
     "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 460301
+    "totalBond": 461301
   },
   "chargesPerBooking": 1.6
 }
