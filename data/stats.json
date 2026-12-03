@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-02T17:27:17",
+  "generatedAt": "2026-12-02T17:47:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1777,
-    "bookingsObserved": 1513,
-    "releasesObserved": 1496,
+    "bookingsTracked": 1778,
+    "bookingsObserved": 1514,
+    "releasesObserved": 1497,
     "inCustody": 281,
     "uniquePeople": 1570
   },
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-02",
-      "booked": 21,
-      "released": 19
+      "booked": 22,
+      "released": 20
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 826,
+      "count": 827,
       "pct": 29
     },
     {
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 782,
+      "count": 783,
       "pct": 44.5,
       "label": "WA DOC"
     },
@@ -284,7 +284,7 @@
     {
       "name": "LAKEWOOD PD",
       "count": 152,
-      "pct": 8.7,
+      "pct": 8.6,
       "label": "LAKEWOOD PD"
     },
     {
@@ -363,8 +363,8 @@
     },
     {
       "name": "F",
-      "count": 822,
-      "pct": 33.8,
+      "count": 823,
+      "pct": 33.9,
       "label": "Felony"
     },
     {
@@ -427,7 +427,7 @@
     },
     {
       "name": "Asian",
-      "count": 60,
+      "count": 61,
       "pct": 3.5
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1391,
+      "count": 1392,
       "pct": 79.1
     },
     {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 521
+        "count": 522
       },
       {
         "label": "35–44",
@@ -479,14 +479,14 @@
     ]
   },
   "releaseSources": {
-    "observed": 1383,
+    "observed": 1384,
     "officialDate": 113,
     "releaseListOnly": 104
   },
   "stay": {
-    "releasedCount": 1390,
+    "releasedCount": 1391,
     "medianDays": 3.9,
-    "meanDays": 10.7,
+    "meanDays": 10.8,
     "buckets": [
       {
         "label": "< 1 day",
@@ -502,7 +502,7 @@
       },
       {
         "label": "1–4 weeks",
-        "count": 522
+        "count": 523
       },
       {
         "label": "1–3 months",
