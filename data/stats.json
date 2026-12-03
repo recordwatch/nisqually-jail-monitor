@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T01:27:21",
+  "generatedAt": "2026-12-03T02:07:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1782,
-    "bookingsObserved": 1518,
-    "releasesObserved": 1516,
+    "bookingsTracked": 1783,
+    "bookingsObserved": 1519,
+    "releasesObserved": 1517,
     "inCustody": 266,
-    "uniquePeople": 1572
+    "uniquePeople": 1573
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 2,
-      "released": 0
+      "booked": 3,
+      "released": 1
     }
   ],
   "topCharges": [
@@ -173,7 +173,7 @@
     },
     {
       "name": "ASSAULT IV -DV",
-      "count": 137,
+      "count": 138,
       "pct": 4.8
     },
     {
@@ -266,12 +266,12 @@
     {
       "name": "WA DOC",
       "count": 784,
-      "pct": 44.5,
+      "pct": 44.4,
       "label": "WA DOC"
     },
     {
       "name": "OLYMPIA PD",
-      "count": 296,
+      "count": 297,
       "pct": 16.8,
       "label": "OLYMPIA PD"
     },
@@ -357,8 +357,8 @@
   "levels": [
     {
       "name": "GM",
-      "count": 895,
-      "pct": 36.7,
+      "count": 896,
+      "pct": 36.8,
       "label": "Gross Misdemeanor"
     },
     {
@@ -370,7 +370,7 @@
     {
       "name": "M",
       "count": 691,
-      "pct": 28.4,
+      "pct": 28.3,
       "label": "Misdemeanor"
     },
     {
@@ -413,12 +413,12 @@
     {
       "name": "Black",
       "count": 326,
-      "pct": 18.9
+      "pct": 18.8
     },
     {
       "name": "Unknown",
-      "count": 104,
-      "pct": 6
+      "count": 105,
+      "pct": 6.1
     },
     {
       "name": "N",
@@ -449,7 +449,7 @@
     },
     {
       "name": "Female",
-      "count": 368,
+      "count": 369,
       "pct": 20.9
     }
   ],
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 524
+        "count": 525
       },
       {
         "label": "35–44",
@@ -480,8 +480,8 @@
   },
   "releaseSources": {
     "observed": 1403,
-    "officialDate": 113,
-    "releaseListOnly": 104
+    "officialDate": 114,
+    "releaseListOnly": 105
   },
   "stay": {
     "releasedCount": 1410,
@@ -513,7 +513,7 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 9.5,
+    "currentMedianDaysHeld": 9.6,
     "currentLongestDaysHeld": 245.1
   },
   "bond": {
