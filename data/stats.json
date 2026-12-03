@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T01:07:14",
+  "generatedAt": "2026-12-03T01:27:21",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1781,
-    "bookingsObserved": 1517,
+    "bookingsTracked": 1782,
+    "bookingsObserved": 1518,
     "releasesObserved": 1516,
-    "inCustody": 265,
-    "uniquePeople": 1571
+    "inCustody": 266,
+    "uniquePeople": 1572
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 1,
+      "booked": 2,
       "released": 0
     }
   ],
@@ -218,7 +218,7 @@
     },
     {
       "name": "VIOLATION OF A PROTECTION ORDER (DV)",
-      "count": 48,
+      "count": 49,
       "pct": 1.7
     },
     {
@@ -249,7 +249,7 @@
     {
       "name": "VIOLATION NO CONTACT ORDER",
       "count": 30,
-      "pct": 1.1
+      "pct": 1
     },
     {
       "name": "DISORDERLY CONDUCT",
@@ -277,8 +277,8 @@
     },
     {
       "name": "LACEY PD",
-      "count": 191,
-      "pct": 10.8,
+      "count": 193,
+      "pct": 10.9,
       "label": "LACEY PD"
     },
     {
@@ -358,7 +358,7 @@
     {
       "name": "GM",
       "count": 895,
-      "pct": 36.8,
+      "pct": 36.7,
       "label": "Gross Misdemeanor"
     },
     {
@@ -369,8 +369,8 @@
     },
     {
       "name": "M",
-      "count": 689,
-      "pct": 28.3,
+      "count": 691,
+      "pct": 28.4,
       "label": "Misdemeanor"
     },
     {
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1134,
+      "count": 1135,
       "pct": 65.6
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1394,
+      "count": 1395,
       "pct": 79.1
     },
     {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 523
+        "count": 524
       },
       {
         "label": "35–44",
@@ -514,14 +514,14 @@
       }
     ],
     "currentMedianDaysHeld": 9.5,
-    "currentLongestDaysHeld": 245
+    "currentLongestDaysHeld": 245.1
   },
   "bond": {
-    "withBond": 76,
+    "withBond": 77,
     "noBond": 189,
     "medianBond": 2500,
     "maxBond": 60000,
-    "totalBond": 445651
+    "totalBond": 447651
   },
   "chargesPerBooking": 1.6
 }
