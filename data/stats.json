@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:07:18",
+  "generatedAt": "2026-12-02T16:27:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1776,
@@ -164,7 +164,7 @@
     {
       "name": "DOC VIOLATION",
       "count": 826,
-      "pct": 29.1
+      "pct": 29
     },
     {
       "name": "THEFT III",
@@ -253,7 +253,7 @@
     },
     {
       "name": "DISORDERLY CONDUCT",
-      "count": 27,
+      "count": 28,
       "pct": 1
     },
     {
@@ -364,13 +364,13 @@
     {
       "name": "F",
       "count": 822,
-      "pct": 33.9,
+      "pct": 33.8,
       "label": "Felony"
     },
     {
       "name": "M",
-      "count": 684,
-      "pct": 28.2,
+      "count": 687,
+      "pct": 28.3,
       "label": "Misdemeanor"
     },
     {
