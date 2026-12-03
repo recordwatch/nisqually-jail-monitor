@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:47:15",
+  "generatedAt": "2026-12-02T17:07:18",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1777,
@@ -183,8 +183,8 @@
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSESS",
-      "count": 109,
-      "pct": 3.8
+      "count": 110,
+      "pct": 3.9
     },
     {
       "name": "CRIMINAL TRESPASS",
@@ -358,7 +358,7 @@
     {
       "name": "GM",
       "count": 893,
-      "pct": 36.8,
+      "pct": 36.7,
       "label": "Gross Misdemeanor"
     },
     {
@@ -369,7 +369,7 @@
     },
     {
       "name": "M",
-      "count": 687,
+      "count": 688,
       "pct": 28.3,
       "label": "Misdemeanor"
     },
@@ -519,9 +519,9 @@
   "bond": {
     "withBond": 90,
     "noBond": 191,
-    "medianBond": 2000,
+    "medianBond": 2250,
     "maxBond": 60000,
-    "totalBond": 473751
+    "totalBond": 475751
   },
   "chargesPerBooking": 1.6
 }
