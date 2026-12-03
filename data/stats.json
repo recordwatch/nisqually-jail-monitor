@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T14:27:16",
+  "generatedAt": "2026-12-03T14:47:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1794,
@@ -173,7 +173,7 @@
     },
     {
       "name": "ASSAULT IV -DV",
-      "count": 139,
+      "count": 138,
       "pct": 4.8
     },
     {
@@ -223,8 +223,8 @@
     },
     {
       "name": "RESISTING ARREST",
-      "count": 38,
-      "pct": 1.3
+      "count": 39,
+      "pct": 1.4
     },
     {
       "name": "ASSAULT 4TH DV",
@@ -238,7 +238,7 @@
     },
     {
       "name": "SIMPLE ASSAULT-DV",
-      "count": 31,
+      "count": 32,
       "pct": 1.1
     },
     {
@@ -369,7 +369,7 @@
     },
     {
       "name": "M",
-      "count": 693,
+      "count": 694,
       "pct": 28.3,
       "label": "Misdemeanor"
     },
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 245.6
   },
   "bond": {
-    "withBond": 74,
-    "noBond": 184,
+    "withBond": 75,
+    "noBond": 183,
     "medianBond": 2500,
     "maxBond": 60000,
-    "totalBond": 442351
+    "totalBond": 443351
   },
   "chargesPerBooking": 1.6
 }
