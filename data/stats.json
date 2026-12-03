@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-03T12:27:15",
+  "generatedAt": "2026-12-03T12:47:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1791,
-    "bookingsObserved": 1527,
+    "bookingsTracked": 1792,
+    "bookingsObserved": 1528,
     "releasesObserved": 1532,
-    "inCustody": 259,
+    "inCustody": 260,
     "uniquePeople": 1581
   },
   "bookingsByDay": [
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 11,
+      "booked": 12,
       "released": 16
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 834,
+      "count": 835,
       "pct": 29.1
     },
     {
@@ -179,7 +179,7 @@
     {
       "name": "DUI",
       "count": 122,
-      "pct": 4.3
+      "pct": 4.2
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSESS",
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 789,
+      "count": 790,
       "pct": 44.6,
       "label": "WA DOC"
     },
@@ -363,14 +363,14 @@
     },
     {
       "name": "F",
-      "count": 830,
+      "count": 831,
       "pct": 33.9,
       "label": "Felony"
     },
     {
       "name": "M",
       "count": 692,
-      "pct": 28.3,
+      "pct": 28.2,
       "label": "Misdemeanor"
     },
     {
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1138,
+      "count": 1139,
       "pct": 65.5
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1403,
+      "count": 1404,
       "pct": 79.2
     },
     {
@@ -458,7 +458,7 @@
     "groups": [
       {
         "label": "18–24",
-        "count": 144
+        "count": 145
       },
       {
         "label": "25–34",
@@ -518,7 +518,7 @@
   },
   "bond": {
     "withBond": 76,
-    "noBond": 183,
+    "noBond": 184,
     "medianBond": 2500,
     "maxBond": 60000,
     "totalBond": 445951
