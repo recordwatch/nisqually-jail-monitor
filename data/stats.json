@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T16:47:14",
+  "generatedAt": "2026-12-03T17:07:19",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1798,
-    "bookingsObserved": 1534,
+    "bookingsTracked": 1799,
+    "bookingsObserved": 1535,
     "releasesObserved": 1538,
-    "inCustody": 260,
-    "uniquePeople": 1585
+    "inCustody": 261,
+    "uniquePeople": 1586
   },
   "bookingsByDay": [
     {
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 838,
+      "count": 839,
       "pct": 29.1
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 793,
-      "pct": 44.6,
+      "count": 794,
+      "pct": 44.7,
       "label": "WA DOC"
     },
     {
@@ -320,7 +320,7 @@
     {
       "name": "SQUAXIN ISLAND PD",
       "count": 8,
-      "pct": 0.5,
+      "pct": 0.4,
       "label": "SQUAXIN ISLAND PD"
     },
     {
@@ -363,8 +363,8 @@
     },
     {
       "name": "F",
-      "count": 834,
-      "pct": 33.9,
+      "count": 835,
+      "pct": 34,
       "label": "Felony"
     },
     {
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1143,
+      "count": 1144,
       "pct": 65.5
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1409,
+      "count": 1410,
       "pct": 79.2
     },
     {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 528
+        "count": 529
       },
       {
         "label": "35–44",
@@ -518,7 +518,7 @@
   },
   "bond": {
     "withBond": 74,
-    "noBond": 186,
+    "noBond": 187,
     "medianBond": 2500,
     "maxBond": 60000,
     "totalBond": 437101
