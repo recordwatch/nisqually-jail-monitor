@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T11:07:15",
+  "generatedAt": "2026-12-04T11:27:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1808,
     "bookingsObserved": 1544,
-    "releasesObserved": 1574,
-    "inCustody": 234,
+    "releasesObserved": 1579,
+    "inCustody": 229,
     "uniquePeople": 1594
   },
   "bookingsByDay": [
@@ -157,19 +157,19 @@
     {
       "date": "2026-12-04",
       "booked": 8,
-      "released": 26
+      "released": 31
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 843,
+      "count": 844,
       "pct": 29.2
     },
     {
       "name": "THEFT III",
-      "count": 264,
-      "pct": 9.1
+      "count": 265,
+      "pct": 9.2
     },
     {
       "name": "ASSAULT IV -DV",
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 799,
+      "count": 800,
       "pct": 44.7,
       "label": "WA DOC"
     },
@@ -357,20 +357,20 @@
   "levels": [
     {
       "name": "GM",
-      "count": 903,
+      "count": 904,
       "pct": 36.6,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
-      "count": 839,
+      "count": 840,
       "pct": 34,
       "label": "Felony"
     },
     {
       "name": "M",
       "count": 697,
-      "pct": 28.3,
+      "pct": 28.2,
       "label": "Misdemeanor"
     },
     {
@@ -479,22 +479,22 @@
     ]
   },
   "releaseSources": {
-    "observed": 1460,
+    "observed": 1465,
     "officialDate": 114,
     "releaseListOnly": 105
   },
   "stay": {
-    "releasedCount": 1467,
+    "releasedCount": 1472,
     "medianDays": 4,
     "meanDays": 10.8,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 240
+        "count": 241
       },
       {
         "label": "1–3 days",
-        "count": 426
+        "count": 427
       },
       {
         "label": "3–7 days",
@@ -502,7 +502,7 @@
       },
       {
         "label": "1–4 weeks",
-        "count": 562
+        "count": 565
       },
       {
         "label": "1–3 months",
@@ -513,12 +513,12 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 9.8,
+    "currentMedianDaysHeld": 9.9,
     "currentLongestDaysHeld": 246.5
   },
   "bond": {
     "withBond": 71,
-    "noBond": 163,
+    "noBond": 158,
     "medianBond": 2000,
     "maxBond": 60000,
     "totalBond": 421401
