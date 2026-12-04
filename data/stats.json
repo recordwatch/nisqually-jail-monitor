@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:07:14",
+  "generatedAt": "2026-12-03T16:27:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1798,
@@ -364,12 +364,12 @@
     {
       "name": "F",
       "count": 834,
-      "pct": 34,
+      "pct": 33.9,
       "label": "Felony"
     },
     {
       "name": "M",
-      "count": 695,
+      "count": 696,
       "pct": 28.3,
       "label": "Misdemeanor"
     },
@@ -521,7 +521,7 @@
     "noBond": 186,
     "medianBond": 2500,
     "maxBond": 60000,
-    "totalBond": 436601
+    "totalBond": 437101
   },
   "chargesPerBooking": 1.6
 }
