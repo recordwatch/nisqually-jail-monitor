@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T09:47:15",
+  "generatedAt": "2026-12-04T10:07:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1805,
-    "bookingsObserved": 1541,
+    "bookingsTracked": 1806,
+    "bookingsObserved": 1542,
     "releasesObserved": 1573,
-    "inCustody": 232,
-    "uniquePeople": 1592
+    "inCustody": 233,
+    "uniquePeople": 1593
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-04",
-      "booked": 4,
+      "booked": 5,
       "released": 25
     }
   ],
@@ -271,7 +271,7 @@
     },
     {
       "name": "OLYMPIA PD",
-      "count": 299,
+      "count": 300,
       "pct": 16.8,
       "label": "OLYMPIA PD"
     },
@@ -369,7 +369,7 @@
     },
     {
       "name": "M",
-      "count": 696,
+      "count": 697,
       "pct": 28.3,
       "label": "Misdemeanor"
     },
@@ -408,17 +408,17 @@
     {
       "name": "White",
       "count": 1149,
-      "pct": 65.6
+      "pct": 65.5
     },
     {
       "name": "Black",
-      "count": 332,
-      "pct": 18.9
+      "count": 333,
+      "pct": 19
     },
     {
       "name": "Unknown",
       "count": 106,
-      "pct": 6.1
+      "pct": 6
     },
     {
       "name": "N",
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1413,
+      "count": 1414,
       "pct": 79.1
     },
     {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 531
+        "count": 532
       },
       {
         "label": "35–44",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 246.4
   },
   "bond": {
-    "withBond": 70,
+    "withBond": 71,
     "noBond": 162,
-    "medianBond": 2250,
+    "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 420901
+    "totalBond": 421401
   },
   "chargesPerBooking": 1.6
 }
