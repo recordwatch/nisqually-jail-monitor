@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T22:47:12",
+  "generatedAt": "2026-12-04T23:07:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1830,
-    "bookingsObserved": 1566,
+    "bookingsTracked": 1831,
+    "bookingsObserved": 1567,
     "releasesObserved": 1586,
-    "inCustody": 244,
-    "uniquePeople": 1608
+    "inCustody": 245,
+    "uniquePeople": 1609
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-04",
-      "booked": 30,
+      "booked": 31,
       "released": 38
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "name": "ASSAULT IV -DV",
-      "count": 140,
+      "count": 141,
       "pct": 4.8
     },
     {
@@ -289,7 +289,7 @@
     },
     {
       "name": "FEDERAL WAY",
-      "count": 114,
+      "count": 115,
       "pct": 6.3,
       "label": "FEDERAL WAY"
     },
@@ -302,7 +302,7 @@
     {
       "name": "TUMWATER PD",
       "count": 48,
-      "pct": 2.7,
+      "pct": 2.6,
       "label": "TUMWATER PD"
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 911,
+      "count": 912,
       "pct": 36.6,
       "label": "Gross Misdemeanor"
     },
@@ -417,7 +417,7 @@
     },
     {
       "name": "Unknown",
-      "count": 108,
+      "count": 109,
       "pct": 6.1
     },
     {
@@ -449,7 +449,7 @@
     },
     {
       "name": "Female",
-      "count": 374,
+      "count": 375,
       "pct": 20.7
     }
   ],
@@ -466,7 +466,7 @@
       },
       {
         "label": "35–44",
-        "count": 626
+        "count": 627
       },
       {
         "label": "45–54",
@@ -514,11 +514,11 @@
       }
     ],
     "currentMedianDaysHeld": 10,
-    "currentLongestDaysHeld": 246.9
+    "currentLongestDaysHeld": 247
   },
   "bond": {
     "withBond": 71,
-    "noBond": 173,
+    "noBond": 174,
     "medianBond": 2000,
     "maxBond": 60000,
     "totalBond": 417401
