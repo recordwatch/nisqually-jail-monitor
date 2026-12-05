@@ -1,0 +1,527 @@
+{
+  "generatedAt": "2026-12-05T04:07:14",
+  "monitoringSince": "2026-10-10T23:29:05",
+  "totals": {
+    "bookingsTracked": 1835,
+    "bookingsObserved": 1571,
+    "releasesObserved": 1586,
+    "inCustody": 249,
+    "uniquePeople": 1613
+  },
+  "bookingsByDay": [
+    {
+      "date": "2026-11-06",
+      "booked": 23,
+      "released": 43
+    },
+    {
+      "date": "2026-11-07",
+      "booked": 19,
+      "released": 5
+    },
+    {
+      "date": "2026-11-08",
+      "booked": 20,
+      "released": 11
+    },
+    {
+      "date": "2026-11-09",
+      "booked": 28,
+      "released": 59
+    },
+    {
+      "date": "2026-11-10",
+      "booked": 44,
+      "released": 22
+    },
+    {
+      "date": "2026-11-11",
+      "booked": 15,
+      "released": 3
+    },
+    {
+      "date": "2026-11-12",
+      "booked": 28,
+      "released": 31
+    },
+    {
+      "date": "2026-11-13",
+      "booked": 30,
+      "released": 41
+    },
+    {
+      "date": "2026-11-14",
+      "booked": 20,
+      "released": 4
+    },
+    {
+      "date": "2026-11-15",
+      "booked": 20,
+      "released": 5
+    },
+    {
+      "date": "2026-11-16",
+      "booked": 26,
+      "released": 44
+    },
+    {
+      "date": "2026-11-17",
+      "booked": 45,
+      "released": 29
+    },
+    {
+      "date": "2026-11-18",
+      "booked": 34,
+      "released": 36
+    },
+    {
+      "date": "2026-11-19",
+      "booked": 37,
+      "released": 46
+    },
+    {
+      "date": "2026-11-20",
+      "booked": 29,
+      "released": 50
+    },
+    {
+      "date": "2026-11-21",
+      "booked": 16,
+      "released": 13
+    },
+    {
+      "date": "2026-11-22",
+      "booked": 15,
+      "released": 11
+    },
+    {
+      "date": "2026-11-23",
+      "booked": 23,
+      "released": 40
+    },
+    {
+      "date": "2026-11-24",
+      "booked": 33,
+      "released": 26
+    },
+    {
+      "date": "2026-11-25",
+      "booked": 30,
+      "released": 30
+    },
+    {
+      "date": "2026-11-26",
+      "booked": 12,
+      "released": 7
+    },
+    {
+      "date": "2026-11-27",
+      "booked": 21,
+      "released": 11
+    },
+    {
+      "date": "2026-11-28",
+      "booked": 22,
+      "released": 7
+    },
+    {
+      "date": "2026-11-29",
+      "booked": 11,
+      "released": 4
+    },
+    {
+      "date": "2026-11-30",
+      "booked": 22,
+      "released": 58
+    },
+    {
+      "date": "2026-12-01",
+      "booked": 44,
+      "released": 47
+    },
+    {
+      "date": "2026-12-02",
+      "booked": 24,
+      "released": 39
+    },
+    {
+      "date": "2026-12-03",
+      "booked": 20,
+      "released": 32
+    },
+    {
+      "date": "2026-12-04",
+      "booked": 31,
+      "released": 38
+    },
+    {
+      "date": "2026-12-05",
+      "booked": 3,
+      "released": 0
+    }
+  ],
+  "topCharges": [
+    {
+      "name": "DOC VIOLATION",
+      "count": 859,
+      "pct": 29.4
+    },
+    {
+      "name": "THEFT III",
+      "count": 268,
+      "pct": 9.2
+    },
+    {
+      "name": "ASSAULT IV -DV",
+      "count": 143,
+      "pct": 4.9
+    },
+    {
+      "name": "DUI",
+      "count": 125,
+      "pct": 4.3
+    },
+    {
+      "name": "CONTROLLED SUBSTANCE KNOW POSSESS",
+      "count": 112,
+      "pct": 3.8
+    },
+    {
+      "name": "CRIMINAL TRESPASS",
+      "count": 86,
+      "pct": 2.9
+    },
+    {
+      "name": "CRIMINAL TRESPASS-2",
+      "count": 65,
+      "pct": 2.2
+    },
+    {
+      "name": "DWLS/DWLR III",
+      "count": 61,
+      "pct": 2.1
+    },
+    {
+      "name": "ASSAULT-4",
+      "count": 61,
+      "pct": 2.1
+    },
+    {
+      "name": "CRIMINAL TRESPASS-1",
+      "count": 58,
+      "pct": 2
+    },
+    {
+      "name": "THEFT",
+      "count": 55,
+      "pct": 1.9
+    },
+    {
+      "name": "VIOLATION OF A PROTECTION ORDER (DV)",
+      "count": 49,
+      "pct": 1.7
+    },
+    {
+      "name": "RESISTING ARREST",
+      "count": 40,
+      "pct": 1.4
+    },
+    {
+      "name": "ASSAULT 4TH DV",
+      "count": 37,
+      "pct": 1.3
+    },
+    {
+      "name": "HARASSMENT",
+      "count": 35,
+      "pct": 1.2
+    },
+    {
+      "name": "SIMPLE ASSAULT-DV",
+      "count": 32,
+      "pct": 1.1
+    },
+    {
+      "name": "OPERATE VEHICLE W/OUT IGNITION INTERLOCK",
+      "count": 31,
+      "pct": 1.1
+    },
+    {
+      "name": "VIOLATION NO CONTACT ORDER",
+      "count": 30,
+      "pct": 1
+    },
+    {
+      "name": "DISORDERLY CONDUCT",
+      "count": 29,
+      "pct": 1
+    },
+    {
+      "name": "MALICIOUS MISCHIEF 3",
+      "count": 25,
+      "pct": 0.9
+    }
+  ],
+  "topAgencies": [
+    {
+      "name": "WA DOC",
+      "count": 815,
+      "pct": 44.9,
+      "label": "WA DOC"
+    },
+    {
+      "name": "OLYMPIA PD",
+      "count": 304,
+      "pct": 16.7,
+      "label": "OLYMPIA PD"
+    },
+    {
+      "name": "LACEY PD",
+      "count": 194,
+      "pct": 10.7,
+      "label": "LACEY PD"
+    },
+    {
+      "name": "LAKEWOOD PD",
+      "count": 159,
+      "pct": 8.8,
+      "label": "LAKEWOOD PD"
+    },
+    {
+      "name": "FEDERAL WAY",
+      "count": 115,
+      "pct": 6.3,
+      "label": "FEDERAL WAY"
+    },
+    {
+      "name": "TACOMA PD",
+      "count": 84,
+      "pct": 4.6,
+      "label": "TACOMA PD"
+    },
+    {
+      "name": "TUMWATER PD",
+      "count": 48,
+      "pct": 2.6,
+      "label": "TUMWATER PD"
+    },
+    {
+      "name": "YELM PD",
+      "count": 40,
+      "pct": 2.2,
+      "label": "YELM PD"
+    },
+    {
+      "name": "SHELTON PD",
+      "count": 12,
+      "pct": 0.7,
+      "label": "SHELTON PD"
+    },
+    {
+      "name": "SQUAXIN ISLAND PD",
+      "count": 8,
+      "pct": 0.4,
+      "label": "SQUAXIN ISLAND PD"
+    },
+    {
+      "name": "DOC",
+      "count": 7,
+      "pct": 0.4,
+      "label": "DOC"
+    },
+    {
+      "name": "DUPONT PD",
+      "count": 6,
+      "pct": 0.3,
+      "label": "DUPONT PD"
+    },
+    {
+      "name": "STEILACOOM PD",
+      "count": 4,
+      "pct": 0.2,
+      "label": "STEILACOOM PD"
+    },
+    {
+      "name": "NISQUALLY PD",
+      "count": 3,
+      "pct": 0.2,
+      "label": "NISQUALLY PD"
+    },
+    {
+      "name": "NEZ PERCE TRIBE",
+      "count": 3,
+      "pct": 0.2,
+      "label": "NEZ PERCE TRIBE"
+    }
+  ],
+  "levels": [
+    {
+      "name": "GM",
+      "count": 915,
+      "pct": 36.6,
+      "label": "Gross Misdemeanor"
+    },
+    {
+      "name": "F",
+      "count": 855,
+      "pct": 34.2,
+      "label": "Felony"
+    },
+    {
+      "name": "M",
+      "count": 700,
+      "pct": 28,
+      "label": "Misdemeanor"
+    },
+    {
+      "name": "FC",
+      "count": 13,
+      "pct": 0.5,
+      "label": "FC"
+    },
+    {
+      "name": "IN",
+      "count": 3,
+      "pct": 0.1,
+      "label": "IN"
+    },
+    {
+      "name": "AD",
+      "count": 3,
+      "pct": 0.1,
+      "label": "AD"
+    },
+    {
+      "name": "B",
+      "count": 2,
+      "pct": 0.1,
+      "label": "B"
+    },
+    {
+      "name": "FA",
+      "count": 2,
+      "pct": 0.1,
+      "label": "FA"
+    }
+  ],
+  "race": [
+    {
+      "name": "White",
+      "count": 1167,
+      "pct": 65.5
+    },
+    {
+      "name": "Black",
+      "count": 337,
+      "pct": 18.9
+    },
+    {
+      "name": "Unknown",
+      "count": 110,
+      "pct": 6.2
+    },
+    {
+      "name": "N",
+      "count": 64,
+      "pct": 3.6
+    },
+    {
+      "name": "Asian",
+      "count": 62,
+      "pct": 3.5
+    },
+    {
+      "name": "I",
+      "count": 22,
+      "pct": 1.2
+    },
+    {
+      "name": "P",
+      "count": 19,
+      "pct": 1.1
+    }
+  ],
+  "sex": [
+    {
+      "name": "Male",
+      "count": 1439,
+      "pct": 79.3
+    },
+    {
+      "name": "Female",
+      "count": 376,
+      "pct": 20.7
+    }
+  ],
+  "ages": {
+    "median": 38,
+    "groups": [
+      {
+        "label": "18–24",
+        "count": 150
+      },
+      {
+        "label": "25–34",
+        "count": 540
+      },
+      {
+        "label": "35–44",
+        "count": 628
+      },
+      {
+        "label": "45–54",
+        "count": 317
+      },
+      {
+        "label": "55+",
+        "count": 200
+      }
+    ]
+  },
+  "releaseSources": {
+    "observed": 1472,
+    "officialDate": 114,
+    "releaseListOnly": 105
+  },
+  "stay": {
+    "releasedCount": 1479,
+    "medianDays": 4,
+    "meanDays": 10.8,
+    "buckets": [
+      {
+        "label": "< 1 day",
+        "count": 242
+      },
+      {
+        "label": "1–3 days",
+        "count": 430
+      },
+      {
+        "label": "3–7 days",
+        "count": 143
+      },
+      {
+        "label": "1–4 weeks",
+        "count": 568
+      },
+      {
+        "label": "1–3 months",
+        "count": 87
+      },
+      {
+        "label": "3+ months",
+        "count": 9
+      }
+    ],
+    "currentMedianDaysHeld": 9.9,
+    "currentLongestDaysHeld": 247.2
+  },
+  "bond": {
+    "withBond": 73,
+    "noBond": 176,
+    "medianBond": 2000,
+    "maxBond": 60000,
+    "totalBond": 420401
+  },
+  "chargesPerBooking": 1.6
+}
