@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T00:47:14",
+  "generatedAt": "2026-12-05T01:07:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1831,
-    "bookingsObserved": 1567,
+    "bookingsTracked": 1832,
+    "bookingsObserved": 1568,
     "releasesObserved": 1586,
-    "inCustody": 245,
-    "uniquePeople": 1609
+    "inCustody": 246,
+    "uniquePeople": 1610
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
@@ -283,8 +283,8 @@
     },
     {
       "name": "LAKEWOOD PD",
-      "count": 156,
-      "pct": 8.6,
+      "count": 157,
+      "pct": 8.7,
       "label": "LAKEWOOD PD"
     },
     {
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1164,
+      "count": 1165,
       "pct": 65.5
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1436,
+      "count": 1437,
       "pct": 79.3
     },
     {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 539
+        "count": 540
       },
       {
         "label": "35–44",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 247
   },
   "bond": {
-    "withBond": 71,
+    "withBond": 72,
     "noBond": 174,
     "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 417401
+    "totalBond": 419401
   },
   "chargesPerBooking": 1.6
 }
