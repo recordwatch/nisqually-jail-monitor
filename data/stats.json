@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T03:27:13",
+  "generatedAt": "2026-12-05T03:47:13",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1834,
@@ -173,8 +173,8 @@
     },
     {
       "name": "ASSAULT IV -DV",
-      "count": 141,
-      "pct": 4.8
+      "count": 142,
+      "pct": 4.9
     },
     {
       "name": "DUI",
@@ -272,7 +272,7 @@
     {
       "name": "OLYMPIA PD",
       "count": 304,
-      "pct": 16.8,
+      "pct": 16.7,
       "label": "OLYMPIA PD"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "LAKEWOOD PD",
-      "count": 158,
-      "pct": 8.7,
+      "count": 159,
+      "pct": 8.8,
       "label": "LAKEWOOD PD"
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 913,
+      "count": 914,
       "pct": 36.6,
       "label": "Gross Misdemeanor"
     },
@@ -370,7 +370,7 @@
     {
       "name": "M",
       "count": 700,
-      "pct": 28.1,
+      "pct": 28,
       "label": "Misdemeanor"
     },
     {
@@ -514,7 +514,7 @@
       }
     ],
     "currentMedianDaysHeld": 9.9,
-    "currentLongestDaysHeld": 247.1
+    "currentLongestDaysHeld": 247.2
   },
   "bond": {
     "withBond": 73,
