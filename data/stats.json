@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T03:47:13",
+  "generatedAt": "2026-12-05T04:07:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1834,
-    "bookingsObserved": 1570,
+    "bookingsTracked": 1835,
+    "bookingsObserved": 1571,
     "releasesObserved": 1586,
-    "inCustody": 248,
-    "uniquePeople": 1612
+    "inCustody": 249,
+    "uniquePeople": 1613
   },
   "bookingsByDay": [
     {
@@ -173,7 +173,7 @@
     },
     {
       "name": "ASSAULT IV -DV",
-      "count": 142,
+      "count": 143,
       "pct": 4.9
     },
     {
@@ -307,8 +307,8 @@
     },
     {
       "name": "YELM PD",
-      "count": 39,
-      "pct": 2.1,
+      "count": 40,
+      "pct": 2.2,
       "label": "YELM PD"
     },
     {
@@ -357,14 +357,14 @@
   "levels": [
     {
       "name": "GM",
-      "count": 914,
+      "count": 915,
       "pct": 36.6,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
       "count": 855,
-      "pct": 34.3,
+      "pct": 34.2,
       "label": "Felony"
     },
     {
@@ -408,7 +408,7 @@
     {
       "name": "White",
       "count": 1167,
-      "pct": 65.6
+      "pct": 65.5
     },
     {
       "name": "Black",
@@ -417,8 +417,8 @@
     },
     {
       "name": "Unknown",
-      "count": 109,
-      "pct": 6.1
+      "count": 110,
+      "pct": 6.2
     },
     {
       "name": "N",
@@ -449,7 +449,7 @@
     },
     {
       "name": "Female",
-      "count": 375,
+      "count": 376,
       "pct": 20.7
     }
   ],
@@ -466,7 +466,7 @@
       },
       {
         "label": "35–44",
-        "count": 627
+        "count": 628
       },
       {
         "label": "45–54",
@@ -518,7 +518,7 @@
   },
   "bond": {
     "withBond": 73,
-    "noBond": 175,
+    "noBond": 176,
     "medianBond": 2000,
     "maxBond": 60000,
     "totalBond": 420401
