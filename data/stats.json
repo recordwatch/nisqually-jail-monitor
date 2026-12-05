@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T01:47:12",
+  "generatedAt": "2026-12-05T02:07:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1832,
-    "bookingsObserved": 1568,
+    "bookingsTracked": 1833,
+    "bookingsObserved": 1569,
     "releasesObserved": 1586,
-    "inCustody": 246,
-    "uniquePeople": 1610
+    "inCustody": 247,
+    "uniquePeople": 1611
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 1,
+      "booked": 2,
       "released": 0
     }
   ],
@@ -178,8 +178,8 @@
     },
     {
       "name": "DUI",
-      "count": 124,
-      "pct": 4.2
+      "count": 125,
+      "pct": 4.3
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSESS",
@@ -197,13 +197,13 @@
       "pct": 2.2
     },
     {
-      "name": "ASSAULT-4",
+      "name": "DWLS/DWLR III",
       "count": 61,
       "pct": 2.1
     },
     {
-      "name": "DWLS/DWLR III",
-      "count": 60,
+      "name": "ASSAULT-4",
+      "count": 61,
       "pct": 2.1
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "WA DOC",
       "count": 815,
-      "pct": 45,
+      "pct": 44.9,
       "label": "WA DOC"
     },
     {
@@ -283,7 +283,7 @@
     },
     {
       "name": "LAKEWOOD PD",
-      "count": 157,
+      "count": 158,
       "pct": 8.7,
       "label": "LAKEWOOD PD"
     },
@@ -308,7 +308,7 @@
     {
       "name": "YELM PD",
       "count": 39,
-      "pct": 2.2,
+      "pct": 2.1,
       "label": "YELM PD"
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 912,
+      "count": 913,
       "pct": 36.6,
       "label": "Gross Misdemeanor"
     },
@@ -369,8 +369,8 @@
     },
     {
       "name": "M",
-      "count": 699,
-      "pct": 28,
+      "count": 700,
+      "pct": 28.1,
       "label": "Misdemeanor"
     },
     {
@@ -407,13 +407,13 @@
   "race": [
     {
       "name": "White",
-      "count": 1165,
+      "count": 1166,
       "pct": 65.5
     },
     {
       "name": "Black",
       "count": 337,
-      "pct": 19
+      "pct": 18.9
     },
     {
       "name": "Unknown",
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1437,
+      "count": 1438,
       "pct": 79.3
     },
     {
@@ -470,7 +470,7 @@
       },
       {
         "label": "45–54",
-        "count": 316
+        "count": 317
       },
       {
         "label": "55+",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 247.1
   },
   "bond": {
-    "withBond": 72,
+    "withBond": 73,
     "noBond": 174,
     "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 419401
+    "totalBond": 420401
   },
   "chargesPerBooking": 1.6
 }
