@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T07:07:14",
+  "generatedAt": "2026-12-05T07:27:17",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1835,
-    "bookingsObserved": 1571,
+    "bookingsTracked": 1836,
+    "bookingsObserved": 1572,
     "releasesObserved": 1590,
-    "inCustody": 245,
-    "uniquePeople": 1613
+    "inCustody": 246,
+    "uniquePeople": 1614
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 4,
+      "booked": 5,
       "released": 4
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "DOC VIOLATION",
       "count": 859,
-      "pct": 29.4
+      "pct": 29.3
     },
     {
       "name": "THEFT III",
@@ -178,7 +178,7 @@
     },
     {
       "name": "DUI",
-      "count": 125,
+      "count": 126,
       "pct": 4.3
     },
     {
@@ -277,7 +277,7 @@
     },
     {
       "name": "LACEY PD",
-      "count": 194,
+      "count": 195,
       "pct": 10.7,
       "label": "LACEY PD"
     },
@@ -357,8 +357,8 @@
   "levels": [
     {
       "name": "GM",
-      "count": 915,
-      "pct": 36.6,
+      "count": 916,
+      "pct": 36.7,
       "label": "Gross Misdemeanor"
     },
     {
@@ -427,7 +427,7 @@
     },
     {
       "name": "Asian",
-      "count": 62,
+      "count": 63,
       "pct": 3.5
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1439,
+      "count": 1440,
       "pct": 79.3
     },
     {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 540
+        "count": 541
       },
       {
         "label": "35–44",
@@ -518,7 +518,7 @@
   },
   "bond": {
     "withBond": 72,
-    "noBond": 173,
+    "noBond": 174,
     "medianBond": 2000,
     "maxBond": 60000,
     "totalBond": 418901
