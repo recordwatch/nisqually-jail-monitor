@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T15:47:13",
+  "generatedAt": "2026-12-04T16:07:16",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1822,
-    "bookingsObserved": 1558,
+    "bookingsTracked": 1823,
+    "bookingsObserved": 1559,
     "releasesObserved": 1582,
-    "inCustody": 240,
+    "inCustody": 241,
     "uniquePeople": 1602
   },
   "bookingsByDay": [
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-04",
-      "booked": 22,
+      "booked": 23,
       "released": 34
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 855,
-      "pct": 29.4
+      "count": 856,
+      "pct": 29.5
     },
     {
       "name": "THEFT III",
@@ -174,7 +174,7 @@
     {
       "name": "ASSAULT IV -DV",
       "count": 138,
-      "pct": 4.8
+      "pct": 4.7
     },
     {
       "name": "DUI",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 811,
-      "pct": 45,
+      "count": 812,
+      "pct": 45.1,
       "label": "WA DOC"
     },
     {
@@ -358,12 +358,12 @@
     {
       "name": "GM",
       "count": 904,
-      "pct": 36.5,
+      "pct": 36.4,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
-      "count": 851,
+      "count": 852,
       "pct": 34.3,
       "label": "Felony"
     },
@@ -408,17 +408,17 @@
     {
       "name": "White",
       "count": 1161,
-      "pct": 65.7
+      "pct": 65.6
     },
     {
       "name": "Black",
-      "count": 335,
-      "pct": 18.9
+      "count": 336,
+      "pct": 19
     },
     {
       "name": "Unknown",
       "count": 107,
-      "pct": 6.1
+      "pct": 6
     },
     {
       "name": "N",
@@ -444,13 +444,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1428,
-      "pct": 79.2
+      "count": 1429,
+      "pct": 79.3
     },
     {
       "name": "Female",
       "count": 374,
-      "pct": 20.8
+      "pct": 20.7
     }
   ],
   "ages": {
@@ -474,7 +474,7 @@
       },
       {
         "label": "55+",
-        "count": 197
+        "count": 198
       }
     ]
   },
@@ -518,7 +518,7 @@
   },
   "bond": {
     "withBond": 71,
-    "noBond": 169,
+    "noBond": 170,
     "medianBond": 2500,
     "maxBond": 60000,
     "totalBond": 424401
