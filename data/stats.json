@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T16:27:14",
+  "generatedAt": "2026-12-04T16:47:17",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1823,
-    "bookingsObserved": 1559,
+    "bookingsTracked": 1824,
+    "bookingsObserved": 1560,
     "releasesObserved": 1582,
-    "inCustody": 241,
-    "uniquePeople": 1602
+    "inCustody": 242,
+    "uniquePeople": 1603
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-04",
-      "booked": 23,
+      "booked": 24,
       "released": 34
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 856,
-      "pct": 29.4
+      "count": 857,
+      "pct": 29.5
     },
     {
       "name": "THEFT III",
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 812,
+      "count": 813,
       "pct": 45,
       "label": "WA DOC"
     },
@@ -278,7 +278,7 @@
     {
       "name": "LACEY PD",
       "count": 194,
-      "pct": 10.8,
+      "pct": 10.7,
       "label": "LACEY PD"
     },
     {
@@ -363,7 +363,7 @@
     },
     {
       "name": "F",
-      "count": 852,
+      "count": 853,
       "pct": 34.3,
       "label": "Felony"
     },
@@ -417,8 +417,8 @@
     },
     {
       "name": "Unknown",
-      "count": 107,
-      "pct": 6
+      "count": 108,
+      "pct": 6.1
     },
     {
       "name": "N",
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1429,
+      "count": 1430,
       "pct": 79.3
     },
     {
@@ -458,7 +458,7 @@
     "groups": [
       {
         "label": "18–24",
-        "count": 148
+        "count": 149
       },
       {
         "label": "25–34",
@@ -518,7 +518,7 @@
   },
   "bond": {
     "withBond": 72,
-    "noBond": 169,
+    "noBond": 170,
     "medianBond": 2250,
     "maxBond": 60000,
     "totalBond": 425401
