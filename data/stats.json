@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T14:07:14",
+  "generatedAt": "2026-12-05T14:27:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1837,
-    "bookingsObserved": 1573,
+    "bookingsTracked": 1838,
+    "bookingsObserved": 1574,
     "releasesObserved": 1594,
-    "inCustody": 243,
+    "inCustody": 244,
     "uniquePeople": 1614
   },
   "bookingsByDay": [
@@ -233,7 +233,7 @@
     },
     {
       "name": "HARASSMENT",
-      "count": 35,
+      "count": 36,
       "pct": 1.2
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "WA DOC",
       "count": 815,
-      "pct": 44.9,
+      "pct": 44.8,
       "label": "WA DOC"
     },
     {
@@ -284,13 +284,13 @@
     {
       "name": "LAKEWOOD PD",
       "count": 159,
-      "pct": 8.8,
+      "pct": 8.7,
       "label": "LAKEWOOD PD"
     },
     {
       "name": "FEDERAL WAY",
-      "count": 115,
-      "pct": 6.3,
+      "count": 116,
+      "pct": 6.4,
       "label": "FEDERAL WAY"
     },
     {
@@ -369,8 +369,8 @@
     },
     {
       "name": "M",
-      "count": 700,
-      "pct": 28,
+      "count": 701,
+      "pct": 28.1,
       "label": "Misdemeanor"
     },
     {
@@ -412,7 +412,7 @@
     },
     {
       "name": "Black",
-      "count": 337,
+      "count": 338,
       "pct": 18.9
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1441,
+      "count": 1442,
       "pct": 79.3
     },
     {
@@ -470,7 +470,7 @@
       },
       {
         "label": "45–54",
-        "count": 317
+        "count": 318
       },
       {
         "label": "55+",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 247.6
   },
   "bond": {
-    "withBond": 70,
+    "withBond": 71,
     "noBond": 173,
     "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 404401
+    "totalBond": 406401
   },
   "chargesPerBooking": 1.6
 }
