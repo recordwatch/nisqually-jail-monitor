@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:07:13",
+  "generatedAt": "2026-12-04T21:27:12",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1830,
@@ -164,11 +164,11 @@
     {
       "name": "DOC VIOLATION",
       "count": 859,
-      "pct": 29.5
+      "pct": 29.4
     },
     {
       "name": "THEFT III",
-      "count": 267,
+      "count": 268,
       "pct": 9.2
     },
     {
@@ -179,7 +179,7 @@
     {
       "name": "DUI",
       "count": 124,
-      "pct": 4.3
+      "pct": 4.2
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSESS",
@@ -223,8 +223,8 @@
     },
     {
       "name": "RESISTING ARREST",
-      "count": 39,
-      "pct": 1.3
+      "count": 40,
+      "pct": 1.4
     },
     {
       "name": "ASSAULT 4TH DV",
@@ -283,7 +283,7 @@
     },
     {
       "name": "LAKEWOOD PD",
-      "count": 155,
+      "count": 156,
       "pct": 8.6,
       "label": "LAKEWOOD PD"
     },
@@ -357,19 +357,19 @@
   "levels": [
     {
       "name": "GM",
-      "count": 909,
-      "pct": 36.5,
+      "count": 911,
+      "pct": 36.6,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
       "count": 855,
-      "pct": 34.4,
+      "pct": 34.3,
       "label": "Felony"
     },
     {
       "name": "M",
-      "count": 698,
+      "count": 699,
       "pct": 28,
       "label": "Misdemeanor"
     },
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 246.9
   },
   "bond": {
-    "withBond": 70,
-    "noBond": 174,
+    "withBond": 71,
+    "noBond": 173,
     "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 415401
+    "totalBond": 417401
   },
   "chargesPerBooking": 1.6
 }
