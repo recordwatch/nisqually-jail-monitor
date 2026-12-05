@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:07:12",
+  "generatedAt": "2026-12-05T15:27:13",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1838,
@@ -169,7 +169,7 @@
     {
       "name": "THEFT III",
       "count": 268,
-      "pct": 9.2
+      "pct": 9.1
     },
     {
       "name": "ASSAULT IV -DV",
@@ -188,8 +188,8 @@
     },
     {
       "name": "CRIMINAL TRESPASS",
-      "count": 86,
-      "pct": 2.9
+      "count": 87,
+      "pct": 3
     },
     {
       "name": "CRIMINAL TRESPASS-2",
@@ -271,8 +271,8 @@
     },
     {
       "name": "OLYMPIA PD",
-      "count": 304,
-      "pct": 16.7,
+      "count": 305,
+      "pct": 16.8,
       "label": "OLYMPIA PD"
     },
     {
@@ -358,7 +358,7 @@
     {
       "name": "GM",
       "count": 916,
-      "pct": 36.7,
+      "pct": 36.6,
       "label": "Gross Misdemeanor"
     },
     {
@@ -369,7 +369,7 @@
     },
     {
       "name": "M",
-      "count": 701,
+      "count": 702,
       "pct": 28.1,
       "label": "Misdemeanor"
     },
@@ -513,15 +513,15 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 10.1,
+    "currentMedianDaysHeld": 10.2,
     "currentLongestDaysHeld": 247.6
   },
   "bond": {
-    "withBond": 71,
-    "noBond": 173,
+    "withBond": 72,
+    "noBond": 172,
     "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 406401
+    "totalBond": 407401
   },
   "chargesPerBooking": 1.6
 }
