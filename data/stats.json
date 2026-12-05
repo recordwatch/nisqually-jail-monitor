@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:07:16",
+  "generatedAt": "2026-12-04T16:27:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1823,
@@ -164,17 +164,17 @@
     {
       "name": "DOC VIOLATION",
       "count": 856,
-      "pct": 29.5
+      "pct": 29.4
     },
     {
       "name": "THEFT III",
-      "count": 265,
+      "count": 266,
       "pct": 9.1
     },
     {
       "name": "ASSAULT IV -DV",
-      "count": 138,
-      "pct": 4.7
+      "count": 139,
+      "pct": 4.8
     },
     {
       "name": "DUI",
@@ -266,19 +266,19 @@
     {
       "name": "WA DOC",
       "count": 812,
-      "pct": 45.1,
+      "pct": 45,
       "label": "WA DOC"
     },
     {
       "name": "OLYMPIA PD",
-      "count": 301,
+      "count": 302,
       "pct": 16.7,
       "label": "OLYMPIA PD"
     },
     {
       "name": "LACEY PD",
-      "count": 193,
-      "pct": 10.7,
+      "count": 194,
+      "pct": 10.8,
       "label": "LACEY PD"
     },
     {
@@ -357,8 +357,8 @@
   "levels": [
     {
       "name": "GM",
-      "count": 904,
-      "pct": 36.4,
+      "count": 906,
+      "pct": 36.5,
       "label": "Gross Misdemeanor"
     },
     {
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 246.7
   },
   "bond": {
-    "withBond": 71,
-    "noBond": 170,
-    "medianBond": 2500,
+    "withBond": 72,
+    "noBond": 169,
+    "medianBond": 2250,
     "maxBond": 60000,
-    "totalBond": 424401
+    "totalBond": 425401
   },
   "chargesPerBooking": 1.6
 }
