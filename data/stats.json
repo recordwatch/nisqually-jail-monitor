@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T19:47:14",
+  "generatedAt": "2026-12-04T20:07:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1827,
-    "bookingsObserved": 1563,
+    "bookingsTracked": 1829,
+    "bookingsObserved": 1565,
     "releasesObserved": 1585,
-    "inCustody": 242,
-    "uniquePeople": 1605
+    "inCustody": 244,
+    "uniquePeople": 1607
   },
   "bookingsByDay": [
     {
@@ -163,8 +163,8 @@
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 858,
-      "pct": 29.4
+      "count": 859,
+      "pct": 29.5
     },
     {
       "name": "THEFT III",
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 814,
-      "pct": 45,
+      "count": 815,
+      "pct": 45.1,
       "label": "WA DOC"
     },
     {
       "name": "OLYMPIA PD",
       "count": 303,
-      "pct": 16.8,
+      "pct": 16.7,
       "label": "OLYMPIA PD"
     },
     {
@@ -363,8 +363,8 @@
     },
     {
       "name": "F",
-      "count": 854,
-      "pct": 34.3,
+      "count": 855,
+      "pct": 34.4,
       "label": "Felony"
     },
     {
@@ -407,12 +407,12 @@
   "race": [
     {
       "name": "White",
-      "count": 1163,
+      "count": 1164,
       "pct": 65.6
     },
     {
       "name": "Black",
-      "count": 336,
+      "count": 337,
       "pct": 19
     },
     {
@@ -423,7 +423,7 @@
     {
       "name": "N",
       "count": 63,
-      "pct": 3.6
+      "pct": 3.5
     },
     {
       "name": "Asian",
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1433,
+      "count": 1435,
       "pct": 79.3
     },
     {
@@ -470,11 +470,11 @@
       },
       {
         "label": "45–54",
-        "count": 314
+        "count": 315
       },
       {
         "label": "55+",
-        "count": 199
+        "count": 200
       }
     ]
   },
@@ -518,7 +518,7 @@
   },
   "bond": {
     "withBond": 70,
-    "noBond": 172,
+    "noBond": 174,
     "medianBond": 2000,
     "maxBond": 60000,
     "totalBond": 415401
