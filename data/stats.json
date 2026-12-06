@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T01:47:13",
+  "generatedAt": "2026-12-06T02:07:13",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1847,
-    "bookingsObserved": 1583,
+    "bookingsTracked": 1848,
+    "bookingsObserved": 1584,
     "releasesObserved": 1597,
-    "inCustody": 250,
-    "uniquePeople": 1623
+    "inCustody": 251,
+    "uniquePeople": 1624
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-06",
-      "booked": 5,
+      "booked": 6,
       "released": 2
     }
   ],
@@ -178,8 +178,8 @@
     },
     {
       "name": "DUI",
-      "count": 127,
-      "pct": 4.3
+      "count": 128,
+      "pct": 4.4
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSESS",
@@ -277,7 +277,7 @@
     },
     {
       "name": "LACEY PD",
-      "count": 197,
+      "count": 198,
       "pct": 10.8,
       "label": "LACEY PD"
     },
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 924,
+      "count": 925,
       "pct": 36.8,
       "label": "Gross Misdemeanor"
     },
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1172,
+      "count": 1173,
       "pct": 65.4
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1448,
+      "count": 1449,
       "pct": 79.3
     },
     {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 544
+        "count": 545
       },
       {
         "label": "35–44",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 248.1
   },
   "bond": {
-    "withBond": 73,
+    "withBond": 74,
     "noBond": 177,
     "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 408901
+    "totalBond": 409901
   },
   "chargesPerBooking": 1.6
 }
