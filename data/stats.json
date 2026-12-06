@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T00:07:15",
+  "generatedAt": "2026-12-06T00:27:13",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1842,
-    "bookingsObserved": 1578,
+    "bookingsTracked": 1845,
+    "bookingsObserved": 1581,
     "releasesObserved": 1595,
-    "inCustody": 247,
-    "uniquePeople": 1618
+    "inCustody": 250,
+    "uniquePeople": 1621
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-06",
-      "booked": 0,
+      "booked": 2,
       "released": 0
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "name": "ASSAULT IV -DV",
-      "count": 144,
+      "count": 145,
       "pct": 4.9
     },
     {
@@ -258,7 +258,7 @@
     },
     {
       "name": "MALICIOUS MISCHIEF 3",
-      "count": 25,
+      "count": 26,
       "pct": 0.9
     }
   ],
@@ -271,8 +271,8 @@
     },
     {
       "name": "OLYMPIA PD",
-      "count": 305,
-      "pct": 16.7,
+      "count": 306,
+      "pct": 16.8,
       "label": "OLYMPIA PD"
     },
     {
@@ -357,20 +357,20 @@
   "levels": [
     {
       "name": "GM",
-      "count": 919,
+      "count": 921,
       "pct": 36.7,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
       "count": 856,
-      "pct": 34.2,
+      "pct": 34.1,
       "label": "Felony"
     },
     {
       "name": "M",
       "count": 703,
-      "pct": 28.1,
+      "pct": 28,
       "label": "Misdemeanor"
     },
     {
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1169,
+      "count": 1171,
       "pct": 65.4
     },
     {
@@ -444,12 +444,12 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1445,
+      "count": 1446,
       "pct": 79.3
     },
     {
       "name": "Female",
-      "count": 377,
+      "count": 378,
       "pct": 20.7
     }
   ],
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 542
+        "count": 543
       },
       {
         "label": "35–44",
@@ -470,11 +470,11 @@
       },
       {
         "label": "45–54",
-        "count": 319
+        "count": 320
       },
       {
         "label": "55+",
-        "count": 200
+        "count": 201
       }
     ]
   },
@@ -518,7 +518,7 @@
   },
   "bond": {
     "withBond": 72,
-    "noBond": 175,
+    "noBond": 178,
     "medianBond": 2000,
     "maxBond": 60000,
     "totalBond": 407901
