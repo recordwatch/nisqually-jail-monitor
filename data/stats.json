@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T23:07:14",
+  "generatedAt": "2026-12-05T23:27:13",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1840,
-    "bookingsObserved": 1576,
+    "bookingsTracked": 1841,
+    "bookingsObserved": 1577,
     "releasesObserved": 1595,
-    "inCustody": 245,
-    "uniquePeople": 1616
+    "inCustody": 246,
+    "uniquePeople": 1617
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 9,
+      "booked": 10,
       "released": 9
     }
   ],
@@ -266,7 +266,7 @@
     {
       "name": "WA DOC",
       "count": 815,
-      "pct": 44.8,
+      "pct": 44.7,
       "label": "WA DOC"
     },
     {
@@ -283,7 +283,7 @@
     },
     {
       "name": "LAKEWOOD PD",
-      "count": 160,
+      "count": 161,
       "pct": 8.8,
       "label": "LAKEWOOD PD"
     },
@@ -369,8 +369,8 @@
     },
     {
       "name": "M",
-      "count": 702,
-      "pct": 28,
+      "count": 703,
+      "pct": 28.1,
       "label": "Misdemeanor"
     },
     {
@@ -417,7 +417,7 @@
     },
     {
       "name": "Unknown",
-      "count": 110,
+      "count": 111,
       "pct": 6.2
     },
     {
@@ -444,13 +444,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1444,
-      "pct": 79.3
+      "count": 1445,
+      "pct": 79.4
     },
     {
       "name": "Female",
       "count": 376,
-      "pct": 20.7
+      "pct": 20.6
     }
   ],
   "ages": {
@@ -466,7 +466,7 @@
       },
       {
         "label": "35–44",
-        "count": 629
+        "count": 630
       },
       {
         "label": "45–54",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 248
   },
   "bond": {
-    "withBond": 71,
+    "withBond": 72,
     "noBond": 174,
     "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 406901
+    "totalBond": 407901
   },
   "chargesPerBooking": 1.6
 }
