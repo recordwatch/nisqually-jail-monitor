@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T02:07:13",
+  "generatedAt": "2026-12-06T02:27:12",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1848,
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 815,
+      "count": 816,
       "pct": 44.6,
       "label": "WA DOC"
     },
