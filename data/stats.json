@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:27:13",
+  "generatedAt": "2026-12-05T21:47:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1840,
@@ -238,8 +238,8 @@
     },
     {
       "name": "SIMPLE ASSAULT-DV",
-      "count": 32,
-      "pct": 1.1
+      "count": 34,
+      "pct": 1.2
     },
     {
       "name": "OPERATE VEHICLE W/OUT IGNITION INTERLOCK",
@@ -272,13 +272,13 @@
     {
       "name": "OLYMPIA PD",
       "count": 305,
-      "pct": 16.8,
+      "pct": 16.7,
       "label": "OLYMPIA PD"
     },
     {
       "name": "LACEY PD",
-      "count": 195,
-      "pct": 10.7,
+      "count": 196,
+      "pct": 10.8,
       "label": "LACEY PD"
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 917,
+      "count": 919,
       "pct": 36.7,
       "label": "Gross Misdemeanor"
     },
@@ -370,7 +370,7 @@
     {
       "name": "M",
       "count": 702,
-      "pct": 28.1,
+      "pct": 28,
       "label": "Misdemeanor"
     },
     {
