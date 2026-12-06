@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T03:27:12",
+  "generatedAt": "2026-12-06T03:47:19",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1848,
-    "bookingsObserved": 1584,
+    "bookingsTracked": 1850,
+    "bookingsObserved": 1586,
     "releasesObserved": 1597,
-    "inCustody": 251,
-    "uniquePeople": 1624
+    "inCustody": 253,
+    "uniquePeople": 1626
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-06",
-      "booked": 6,
+      "booked": 7,
       "released": 2
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "DOC VIOLATION",
       "count": 861,
-      "pct": 29.3
+      "pct": 29.2
     },
     {
       "name": "THEFT III",
@@ -178,7 +178,7 @@
     },
     {
       "name": "DUI",
-      "count": 128,
+      "count": 130,
       "pct": 4.4
     },
     {
@@ -271,8 +271,8 @@
     },
     {
       "name": "OLYMPIA PD",
-      "count": 306,
-      "pct": 16.7,
+      "count": 307,
+      "pct": 16.8,
       "label": "OLYMPIA PD"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "LAKEWOOD PD",
-      "count": 161,
-      "pct": 8.8,
+      "count": 162,
+      "pct": 8.9,
       "label": "LAKEWOOD PD"
     },
     {
@@ -357,8 +357,8 @@
   "levels": [
     {
       "name": "GM",
-      "count": 925,
-      "pct": 36.8,
+      "count": 927,
+      "pct": 36.9,
       "label": "Gross Misdemeanor"
     },
     {
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1173,
+      "count": 1174,
       "pct": 65.4
     },
     {
@@ -444,12 +444,12 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1449,
+      "count": 1450,
       "pct": 79.3
     },
     {
       "name": "Female",
-      "count": 378,
+      "count": 379,
       "pct": 20.7
     }
   ],
@@ -458,7 +458,7 @@
     "groups": [
       {
         "label": "18–24",
-        "count": 151
+        "count": 152
       },
       {
         "label": "25–34",
@@ -466,7 +466,7 @@
       },
       {
         "label": "35–44",
-        "count": 630
+        "count": 631
       },
       {
         "label": "45–54",
@@ -514,14 +514,14 @@
       }
     ],
     "currentMedianDaysHeld": 10.5,
-    "currentLongestDaysHeld": 248.1
+    "currentLongestDaysHeld": 248.2
   },
   "bond": {
-    "withBond": 74,
+    "withBond": 76,
     "noBond": 177,
-    "medianBond": 2000,
+    "medianBond": 1800,
     "maxBond": 60000,
-    "totalBond": 409901
+    "totalBond": 411901
   },
   "chargesPerBooking": 1.6
 }
