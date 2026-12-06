@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T00:47:14",
+  "generatedAt": "2026-12-06T01:07:16",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1845,
-    "bookingsObserved": 1581,
+    "bookingsTracked": 1846,
+    "bookingsObserved": 1582,
     "releasesObserved": 1596,
-    "inCustody": 249,
-    "uniquePeople": 1621
+    "inCustody": 250,
+    "uniquePeople": 1622
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-06",
-      "booked": 3,
+      "booked": 4,
       "released": 1
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 860,
+      "count": 861,
       "pct": 29.3
     },
     {
@@ -258,7 +258,7 @@
     },
     {
       "name": "MALICIOUS MISCHIEF 3",
-      "count": 26,
+      "count": 27,
       "pct": 0.9
     }
   ],
@@ -278,7 +278,7 @@
     {
       "name": "LACEY PD",
       "count": 196,
-      "pct": 10.8,
+      "pct": 10.7,
       "label": "LACEY PD"
     },
     {
@@ -307,7 +307,7 @@
     },
     {
       "name": "YELM PD",
-      "count": 40,
+      "count": 41,
       "pct": 2.2,
       "label": "YELM PD"
     },
@@ -357,14 +357,14 @@
   "levels": [
     {
       "name": "GM",
-      "count": 921,
+      "count": 922,
       "pct": 36.7,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
-      "count": 856,
-      "pct": 34.1,
+      "count": 857,
+      "pct": 34.2,
       "label": "Felony"
     },
     {
@@ -412,7 +412,7 @@
     },
     {
       "name": "Black",
-      "count": 340,
+      "count": 341,
       "pct": 19
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1446,
+      "count": 1447,
       "pct": 79.3
     },
     {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 543
+        "count": 544
       },
       {
         "label": "35–44",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 248
   },
   "bond": {
-    "withBond": 72,
+    "withBond": 73,
     "noBond": 177,
     "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 407901
+    "totalBond": 408901
   },
   "chargesPerBooking": 1.6
 }
