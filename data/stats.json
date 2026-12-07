@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T16:27:13",
+  "generatedAt": "2026-12-06T16:47:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1853,
-    "bookingsObserved": 1589,
+    "bookingsTracked": 1854,
+    "bookingsObserved": 1590,
     "releasesObserved": 1607,
-    "inCustody": 246,
-    "uniquePeople": 1629
+    "inCustody": 247,
+    "uniquePeople": 1630
   },
   "bookingsByDay": [
     {
@@ -168,7 +168,7 @@
     },
     {
       "name": "THEFT III",
-      "count": 268,
+      "count": 269,
       "pct": 9.1
     },
     {
@@ -271,14 +271,14 @@
     },
     {
       "name": "OLYMPIA PD",
-      "count": 309,
+      "count": 310,
       "pct": 16.9,
       "label": "OLYMPIA PD"
     },
     {
       "name": "LACEY PD",
-      "count": 198,
-      "pct": 10.8,
+      "count": 199,
+      "pct": 10.9,
       "label": "LACEY PD"
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 929,
+      "count": 930,
       "pct": 36.9,
       "label": "Gross Misdemeanor"
     },
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1175,
+      "count": 1176,
       "pct": 65.4
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1453,
+      "count": 1454,
       "pct": 79.3
     },
     {
@@ -458,7 +458,7 @@
     "groups": [
       {
         "label": "18–24",
-        "count": 153
+        "count": 154
       },
       {
         "label": "25–34",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 248.7
   },
   "bond": {
-    "withBond": 72,
+    "withBond": 73,
     "noBond": 174,
     "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 403900
+    "totalBond": 404900
   },
   "chargesPerBooking": 1.6
 }
