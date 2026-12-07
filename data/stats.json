@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:47:13",
+  "generatedAt": "2026-12-06T20:07:12",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1858,
@@ -244,12 +244,12 @@
     {
       "name": "VIOLATION NO CONTACT ORDER",
       "count": 31,
-      "pct": 1.1
+      "pct": 1
     },
     {
       "name": "OPERATE VEHICLE W/OUT IGNITION INTERLOCK",
       "count": 31,
-      "pct": 1.1
+      "pct": 1
     },
     {
       "name": "DISORDERLY CONDUCT",
@@ -277,7 +277,7 @@
     },
     {
       "name": "LACEY PD",
-      "count": 200,
+      "count": 201,
       "pct": 10.9,
       "label": "LACEY PD"
     },
@@ -369,8 +369,8 @@
     },
     {
       "name": "M",
-      "count": 704,
-      "pct": 27.9,
+      "count": 705,
+      "pct": 28,
       "label": "Misdemeanor"
     },
     {
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 248.8
   },
   "bond": {
-    "withBond": 75,
-    "noBond": 174,
-    "medianBond": 1600,
+    "withBond": 76,
+    "noBond": 173,
+    "medianBond": 1550,
     "maxBond": 60000,
-    "totalBond": 406900
+    "totalBond": 407900
   },
   "chargesPerBooking": 1.6
 }
