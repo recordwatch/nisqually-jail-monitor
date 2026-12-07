@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:47:13",
+  "generatedAt": "2026-12-06T23:07:16",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1862,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-06",
-      "booked": 19,
+      "booked": 20,
       "released": 14
     }
   ],
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 816,
-      "pct": 44.3,
+      "count": 817,
+      "pct": 44.4,
       "label": "WA DOC"
     },
     {
       "name": "OLYMPIA PD",
-      "count": 313,
-      "pct": 17,
+      "count": 312,
+      "pct": 16.9,
       "label": "OLYMPIA PD"
     },
     {
@@ -514,7 +514,7 @@
       }
     ],
     "currentMedianDaysHeld": 11.3,
-    "currentLongestDaysHeld": 248.9
+    "currentLongestDaysHeld": 249
   },
   "bond": {
     "withBond": 78,
