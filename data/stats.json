@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T11:47:14",
+  "generatedAt": "2026-12-07T12:07:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1876,
-    "bookingsObserved": 1612,
+    "bookingsTracked": 1877,
+    "bookingsObserved": 1613,
     "releasesObserved": 1636,
-    "inCustody": 240,
+    "inCustody": 241,
     "uniquePeople": 1646
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-07",
-      "booked": 12,
+      "booked": 13,
       "released": 27
     }
   ],
@@ -213,8 +213,8 @@
     },
     {
       "name": "THEFT",
-      "count": 55,
-      "pct": 1.8
+      "count": 56,
+      "pct": 1.9
     },
     {
       "name": "VIOLATION OF A PROTECTION ORDER (DV)",
@@ -277,8 +277,8 @@
     },
     {
       "name": "LACEY PD",
-      "count": 203,
-      "pct": 10.9,
+      "count": 204,
+      "pct": 11,
       "label": "LACEY PD"
     },
     {
@@ -369,8 +369,8 @@
     },
     {
       "name": "M",
-      "count": 710,
-      "pct": 27.9,
+      "count": 711,
+      "pct": 28,
       "label": "Misdemeanor"
     },
     {
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1189,
+      "count": 1190,
       "pct": 65.5
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1468,
+      "count": 1469,
       "pct": 79.3
     },
     {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 550
+        "count": 551
       },
       {
         "label": "35–44",
@@ -513,15 +513,15 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 9.2,
+    "currentMedianDaysHeld": 9.3,
     "currentLongestDaysHeld": 249.5
   },
   "bond": {
-    "withBond": 81,
+    "withBond": 82,
     "noBond": 159,
-    "medianBond": 1500,
+    "medianBond": 1375,
     "maxBond": 60000,
-    "totalBond": 358100
+    "totalBond": 359100
   },
   "chargesPerBooking": 1.6
 }
