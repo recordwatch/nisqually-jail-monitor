@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T16:47:15",
+  "generatedAt": "2026-12-06T17:07:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1854,
-    "bookingsObserved": 1590,
-    "releasesObserved": 1607,
-    "inCustody": 247,
-    "uniquePeople": 1630
+    "bookingsTracked": 1856,
+    "bookingsObserved": 1592,
+    "releasesObserved": 1608,
+    "inCustody": 248,
+    "uniquePeople": 1632
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-06",
-      "booked": 11,
-      "released": 12
+      "booked": 14,
+      "released": 13
     }
   ],
   "topCharges": [
@@ -168,13 +168,13 @@
     },
     {
       "name": "THEFT III",
-      "count": 269,
-      "pct": 9.1
+      "count": 271,
+      "pct": 9.2
     },
     {
       "name": "ASSAULT IV -DV",
       "count": 146,
-      "pct": 5
+      "pct": 4.9
     },
     {
       "name": "DUI",
@@ -189,7 +189,7 @@
     {
       "name": "CRIMINAL TRESPASS",
       "count": 87,
-      "pct": 3
+      "pct": 2.9
     },
     {
       "name": "CRIMINAL TRESPASS-2",
@@ -266,19 +266,19 @@
     {
       "name": "WA DOC",
       "count": 816,
-      "pct": 44.5,
+      "pct": 44.4,
       "label": "WA DOC"
     },
     {
       "name": "OLYMPIA PD",
-      "count": 310,
-      "pct": 16.9,
+      "count": 312,
+      "pct": 17,
       "label": "OLYMPIA PD"
     },
     {
       "name": "LACEY PD",
       "count": 199,
-      "pct": 10.9,
+      "pct": 10.8,
       "label": "LACEY PD"
     },
     {
@@ -357,8 +357,8 @@
   "levels": [
     {
       "name": "GM",
-      "count": 930,
-      "pct": 36.9,
+      "count": 932,
+      "pct": 37,
       "label": "Gross Misdemeanor"
     },
     {
@@ -370,7 +370,7 @@
     {
       "name": "M",
       "count": 704,
-      "pct": 28,
+      "pct": 27.9,
       "label": "Misdemeanor"
     },
     {
@@ -407,13 +407,13 @@
   "race": [
     {
       "name": "White",
-      "count": 1176,
+      "count": 1177,
       "pct": 65.4
     },
     {
       "name": "Black",
-      "count": 342,
-      "pct": 19
+      "count": 343,
+      "pct": 19.1
     },
     {
       "name": "Unknown",
@@ -444,12 +444,12 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1454,
+      "count": 1455,
       "pct": 79.3
     },
     {
       "name": "Female",
-      "count": 379,
+      "count": 380,
       "pct": 20.7
     }
   ],
@@ -458,7 +458,7 @@
     "groups": [
       {
         "label": "18–24",
-        "count": 154
+        "count": 156
       },
       {
         "label": "25–34",
@@ -479,18 +479,18 @@
     ]
   },
   "releaseSources": {
-    "observed": 1493,
+    "observed": 1494,
     "officialDate": 114,
     "releaseListOnly": 105
   },
   "stay": {
-    "releasedCount": 1500,
+    "releasedCount": 1501,
     "medianDays": 3.9,
     "meanDays": 10.8,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 248
+        "count": 249
       },
       {
         "label": "1–3 days",
@@ -513,15 +513,15 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 11.1,
+    "currentMedianDaysHeld": 11.2,
     "currentLongestDaysHeld": 248.7
   },
   "bond": {
-    "withBond": 73,
-    "noBond": 174,
-    "medianBond": 2000,
+    "withBond": 75,
+    "noBond": 173,
+    "medianBond": 1600,
     "maxBond": 60000,
-    "totalBond": 404900
+    "totalBond": 406900
   },
   "chargesPerBooking": 1.6
 }
