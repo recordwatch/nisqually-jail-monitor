@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T15:27:17",
+  "generatedAt": "2026-12-07T15:47:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1880,
-    "bookingsObserved": 1616,
+    "bookingsTracked": 1881,
+    "bookingsObserved": 1617,
     "releasesObserved": 1637,
-    "inCustody": 243,
-    "uniquePeople": 1648
+    "inCustody": 244,
+    "uniquePeople": 1649
   },
   "bookingsByDay": [
     {
@@ -164,7 +164,7 @@
     {
       "name": "DOC VIOLATION",
       "count": 865,
-      "pct": 29
+      "pct": 28.9
     },
     {
       "name": "THEFT III",
@@ -173,7 +173,7 @@
     },
     {
       "name": "ASSAULT IV -DV",
-      "count": 148,
+      "count": 149,
       "pct": 5
     },
     {
@@ -188,7 +188,7 @@
     },
     {
       "name": "CRIMINAL TRESPASS",
-      "count": 92,
+      "count": 94,
       "pct": 3.1
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "FEDERAL WAY",
-      "count": 118,
-      "pct": 6.3,
+      "count": 119,
+      "pct": 6.4,
       "label": "FEDERAL WAY"
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 946,
+      "count": 947,
       "pct": 37.2,
       "label": "Gross Misdemeanor"
     },
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1192,
+      "count": 1193,
       "pct": 65.5
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1470,
+      "count": 1471,
       "pct": 79.2
     },
     {
@@ -466,7 +466,7 @@
       },
       {
         "label": "35–44",
-        "count": 645
+        "count": 646
       },
       {
         "label": "45–54",
@@ -513,15 +513,15 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 9,
-    "currentLongestDaysHeld": 249.6
+    "currentMedianDaysHeld": 8.7,
+    "currentLongestDaysHeld": 249.7
   },
   "bond": {
-    "withBond": 84,
+    "withBond": 85,
     "noBond": 159,
-    "medianBond": 1375,
+    "medianBond": 1500,
     "maxBond": 60000,
-    "totalBond": 374650
+    "totalBond": 397650
   },
   "chargesPerBooking": 1.6
 }
