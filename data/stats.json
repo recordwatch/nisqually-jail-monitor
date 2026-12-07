@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T03:27:14",
+  "generatedAt": "2026-12-07T03:47:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1870,
-    "bookingsObserved": 1606,
+    "bookingsTracked": 1871,
+    "bookingsObserved": 1607,
     "releasesObserved": 1611,
-    "inCustody": 259,
-    "uniquePeople": 1642
+    "inCustody": 260,
+    "uniquePeople": 1643
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-07",
-      "booked": 7,
+      "booked": 8,
       "released": 2
     }
   ],
@@ -173,8 +173,8 @@
     },
     {
       "name": "ASSAULT IV -DV",
-      "count": 147,
-      "pct": 4.9
+      "count": 148,
+      "pct": 5
     },
     {
       "name": "DUI",
@@ -272,7 +272,7 @@
     {
       "name": "OLYMPIA PD",
       "count": 317,
-      "pct": 17.2,
+      "pct": 17.1,
       "label": "OLYMPIA PD"
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "FEDERAL WAY",
-      "count": 117,
-      "pct": 6.3,
+      "count": 118,
+      "pct": 6.4,
       "label": "FEDERAL WAY"
     },
     {
@@ -357,8 +357,8 @@
   "levels": [
     {
       "name": "GM",
-      "count": 942,
-      "pct": 37.1,
+      "count": 943,
+      "pct": 37.2,
       "label": "Gross Misdemeanor"
     },
     {
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1187,
+      "count": 1188,
       "pct": 65.5
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1464,
+      "count": 1465,
       "pct": 79.2
     },
     {
@@ -462,11 +462,11 @@
       },
       {
         "label": "25–34",
-        "count": 551
+        "count": 550
       },
       {
         "label": "35–44",
-        "count": 639
+        "count": 641
       },
       {
         "label": "45–54",
@@ -514,11 +514,11 @@
       }
     ],
     "currentMedianDaysHeld": 11.5,
-    "currentLongestDaysHeld": 249.1
+    "currentLongestDaysHeld": 249.2
   },
   "bond": {
     "withBond": 80,
-    "noBond": 179,
+    "noBond": 180,
     "medianBond": 1500,
     "maxBond": 60000,
     "totalBond": 412100
