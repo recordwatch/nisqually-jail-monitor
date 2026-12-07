@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T02:27:15",
+  "generatedAt": "2026-12-07T02:47:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1870,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-07",
-      "booked": 6,
+      "booked": 7,
       "released": 1
     }
   ],
@@ -283,7 +283,7 @@
     },
     {
       "name": "LAKEWOOD PD",
-      "count": 162,
+      "count": 163,
       "pct": 8.8,
       "label": "LAKEWOOD PD"
     },
@@ -358,7 +358,7 @@
     {
       "name": "GM",
       "count": 942,
-      "pct": 37.2,
+      "pct": 37.1,
       "label": "Gross Misdemeanor"
     },
     {
@@ -369,8 +369,8 @@
     },
     {
       "name": "M",
-      "count": 708,
-      "pct": 27.9,
+      "count": 709,
+      "pct": 28,
       "label": "Misdemeanor"
     },
     {
@@ -513,7 +513,7 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 11.4,
+    "currentMedianDaysHeld": 11.5,
     "currentLongestDaysHeld": 249.1
   },
   "bond": {
