@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:27:12",
+  "generatedAt": "2026-12-07T12:30:08",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1877,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-07",
-      "booked": 13,
+      "booked": 14,
       "released": 27
     }
   ],
@@ -336,16 +336,16 @@
       "label": "DUPONT PD"
     },
     {
+      "name": "NISQUALLY PD",
+      "count": 4,
+      "pct": 0.2,
+      "label": "NISQUALLY PD"
+    },
+    {
       "name": "STEILACOOM PD",
       "count": 4,
       "pct": 0.2,
       "label": "STEILACOOM PD"
-    },
-    {
-      "name": "NISQUALLY PD",
-      "count": 3,
-      "pct": 0.2,
-      "label": "NISQUALLY PD"
     },
     {
       "name": "NEZ PERCE TRIBE",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 249.5
   },
   "bond": {
-    "withBond": 82,
-    "noBond": 159,
-    "medianBond": 1375,
+    "withBond": 83,
+    "noBond": 158,
+    "medianBond": 1500,
     "maxBond": 60000,
-    "totalBond": 359100
+    "totalBond": 361100
   },
   "chargesPerBooking": 1.6
 }
