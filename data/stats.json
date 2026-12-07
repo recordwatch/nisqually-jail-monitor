@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T19:27:13",
+  "generatedAt": "2026-12-06T19:47:13",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1857,
-    "bookingsObserved": 1593,
+    "bookingsTracked": 1858,
+    "bookingsObserved": 1594,
     "releasesObserved": 1609,
-    "inCustody": 248,
-    "uniquePeople": 1632
+    "inCustody": 249,
+    "uniquePeople": 1633
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-06",
-      "booked": 15,
+      "booked": 16,
       "released": 14
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "name": "THEFT III",
-      "count": 271,
+      "count": 272,
       "pct": 9.2
     },
     {
@@ -271,14 +271,14 @@
     },
     {
       "name": "OLYMPIA PD",
-      "count": 312,
-      "pct": 17,
+      "count": 311,
+      "pct": 16.9,
       "label": "OLYMPIA PD"
     },
     {
       "name": "LACEY PD",
-      "count": 199,
-      "pct": 10.8,
+      "count": 200,
+      "pct": 10.9,
       "label": "LACEY PD"
     },
     {
@@ -301,8 +301,8 @@
     },
     {
       "name": "TUMWATER PD",
-      "count": 48,
-      "pct": 2.6,
+      "count": 49,
+      "pct": 2.7,
       "label": "TUMWATER PD"
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 932,
+      "count": 933,
       "pct": 37,
       "label": "Gross Misdemeanor"
     },
@@ -407,13 +407,13 @@
   "race": [
     {
       "name": "White",
-      "count": 1178,
-      "pct": 65.4
+      "count": 1179,
+      "pct": 65.5
     },
     {
       "name": "Black",
       "count": 343,
-      "pct": 19.1
+      "pct": 19
     },
     {
       "name": "Unknown",
@@ -449,7 +449,7 @@
     },
     {
       "name": "Female",
-      "count": 380,
+      "count": 381,
       "pct": 20.7
     }
   ],
@@ -474,7 +474,7 @@
       },
       {
         "label": "55+",
-        "count": 201
+        "count": 202
       }
     ]
   },
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 248.8
   },
   "bond": {
-    "withBond": 74,
+    "withBond": 75,
     "noBond": 174,
-    "medianBond": 1800,
+    "medianBond": 1600,
     "maxBond": 60000,
-    "totalBond": 405900
+    "totalBond": 406900
   },
   "chargesPerBooking": 1.6
 }
