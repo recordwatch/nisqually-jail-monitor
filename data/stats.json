@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T05:27:15",
+  "generatedAt": "2026-12-07T05:47:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1871,
-    "bookingsObserved": 1607,
+    "bookingsTracked": 1872,
+    "bookingsObserved": 1608,
     "releasesObserved": 1612,
-    "inCustody": 259,
+    "inCustody": 260,
     "uniquePeople": 1643
   },
   "bookingsByDay": [
@@ -199,16 +199,16 @@
     {
       "name": "DWLS/DWLR III",
       "count": 61,
-      "pct": 2.1
+      "pct": 2
     },
     {
       "name": "ASSAULT-4",
       "count": 61,
-      "pct": 2.1
+      "pct": 2
     },
     {
       "name": "CRIMINAL TRESPASS-1",
-      "count": 59,
+      "count": 60,
       "pct": 2
     },
     {
@@ -266,12 +266,12 @@
     {
       "name": "WA DOC",
       "count": 817,
-      "pct": 44.2,
+      "pct": 44.1,
       "label": "WA DOC"
     },
     {
       "name": "OLYMPIA PD",
-      "count": 318,
+      "count": 319,
       "pct": 17.2,
       "label": "OLYMPIA PD"
     },
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 944,
+      "count": 945,
       "pct": 37.2,
       "label": "Gross Misdemeanor"
     },
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1188,
+      "count": 1189,
       "pct": 65.5
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1465,
+      "count": 1466,
       "pct": 79.2
     },
     {
@@ -470,7 +470,7 @@
       },
       {
         "label": "45–54",
-        "count": 321
+        "count": 322
       },
       {
         "label": "55+",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 249.2
   },
   "bond": {
-    "withBond": 80,
+    "withBond": 81,
     "noBond": 179,
     "medianBond": 1500,
     "maxBond": 60000,
-    "totalBond": 412100
+    "totalBond": 413100
   },
   "chargesPerBooking": 1.6
 }
