@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T04:47:14",
+  "generatedAt": "2026-12-07T05:07:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1871,
@@ -178,7 +178,7 @@
     },
     {
       "name": "DUI",
-      "count": 133,
+      "count": 134,
       "pct": 4.5
     },
     {
@@ -271,8 +271,8 @@
     },
     {
       "name": "OLYMPIA PD",
-      "count": 317,
-      "pct": 17.1,
+      "count": 318,
+      "pct": 17.2,
       "label": "OLYMPIA PD"
     },
     {
@@ -302,7 +302,7 @@
     {
       "name": "TUMWATER PD",
       "count": 49,
-      "pct": 2.7,
+      "pct": 2.6,
       "label": "TUMWATER PD"
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 943,
+      "count": 944,
       "pct": 37.2,
       "label": "Gross Misdemeanor"
     },
@@ -513,7 +513,7 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 11.5,
+    "currentMedianDaysHeld": 11.6,
     "currentLongestDaysHeld": 249.2
   },
   "bond": {
