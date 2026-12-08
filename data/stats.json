@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T14:47:14",
+  "generatedAt": "2026-12-08T15:07:20",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1922,
-    "bookingsObserved": 1658,
+    "bookingsTracked": 1923,
+    "bookingsObserved": 1659,
     "releasesObserved": 1672,
-    "inCustody": 250,
-    "uniquePeople": 1679
+    "inCustody": 251,
+    "uniquePeople": 1680
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 22,
+      "booked": 24,
       "released": 7
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 882,
+      "count": 883,
       "pct": 28.9
     },
     {
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 837,
+      "count": 838,
       "pct": 44.1,
       "label": "WA DOC"
     },
@@ -363,7 +363,7 @@
     },
     {
       "name": "F",
-      "count": 878,
+      "count": 879,
       "pct": 33.8,
       "label": "Felony"
     },
@@ -412,8 +412,8 @@
     },
     {
       "name": "Black",
-      "count": 360,
-      "pct": 19.3
+      "count": 361,
+      "pct": 19.4
     },
     {
       "name": "Unknown",
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1504,
+      "count": 1505,
       "pct": 79.3
     },
     {
@@ -470,7 +470,7 @@
       },
       {
         "label": "45–54",
-        "count": 333
+        "count": 334
       },
       {
         "label": "55+",
@@ -513,12 +513,12 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 8.4,
+    "currentMedianDaysHeld": 8.1,
     "currentLongestDaysHeld": 250.6
   },
   "bond": {
     "withBond": 86,
-    "noBond": 164,
+    "noBond": 165,
     "medianBond": 1800,
     "maxBond": 60000,
     "totalBond": 425650
