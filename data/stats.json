@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T12:27:21",
+  "generatedAt": "2026-12-08T12:47:16",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1914,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 14,
+      "booked": 15,
       "released": 6
     }
   ],
@@ -271,7 +271,7 @@
     },
     {
       "name": "OLYMPIA PD",
-      "count": 330,
+      "count": 329,
       "pct": 17.4,
       "label": "OLYMPIA PD"
     },
@@ -301,7 +301,7 @@
     },
     {
       "name": "TUMWATER PD",
-      "count": 49,
+      "count": 50,
       "pct": 2.6,
       "label": "TUMWATER PD"
     },
@@ -513,7 +513,7 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 9.3,
+    "currentMedianDaysHeld": 8.8,
     "currentLongestDaysHeld": 250.5
   },
   "bond": {
