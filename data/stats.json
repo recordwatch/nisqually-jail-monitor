@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T11:27:16",
+  "generatedAt": "2026-12-08T11:47:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1910,
-    "bookingsObserved": 1646,
+    "bookingsTracked": 1912,
+    "bookingsObserved": 1648,
     "releasesObserved": 1671,
-    "inCustody": 239,
-    "uniquePeople": 1671
+    "inCustody": 241,
+    "uniquePeople": 1673
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 11,
+      "booked": 13,
       "released": 6
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 875,
+      "count": 877,
       "pct": 28.8
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 830,
-      "pct": 43.9,
+      "count": 832,
+      "pct": 44,
       "label": "WA DOC"
     },
     {
@@ -296,7 +296,7 @@
     {
       "name": "TACOMA PD",
       "count": 86,
-      "pct": 4.6,
+      "pct": 4.5,
       "label": "TACOMA PD"
     },
     {
@@ -358,12 +358,12 @@
     {
       "name": "GM",
       "count": 967,
-      "pct": 37.4,
+      "pct": 37.3,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
-      "count": 871,
+      "count": 873,
       "pct": 33.7,
       "label": "Felony"
     },
@@ -407,8 +407,8 @@
   "race": [
     {
       "name": "White",
-      "count": 1206,
-      "pct": 65.2
+      "count": 1208,
+      "pct": 65.3
     },
     {
       "name": "Black",
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1494,
+      "count": 1496,
       "pct": 79.3
     },
     {
@@ -466,7 +466,7 @@
       },
       {
         "label": "35–44",
-        "count": 654
+        "count": 655
       },
       {
         "label": "45–54",
@@ -474,7 +474,7 @@
       },
       {
         "label": "55+",
-        "count": 205
+        "count": 206
       }
     ]
   },
@@ -518,7 +518,7 @@
   },
   "bond": {
     "withBond": 83,
-    "noBond": 156,
+    "noBond": 158,
     "medianBond": 2000,
     "maxBond": 60000,
     "totalBond": 421650
