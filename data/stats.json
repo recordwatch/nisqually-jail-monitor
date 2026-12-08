@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:27:12",
+  "generatedAt": "2026-12-07T16:47:13",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1883,
@@ -164,11 +164,11 @@
     {
       "name": "DOC VIOLATION",
       "count": 867,
-      "pct": 29
+      "pct": 28.9
     },
     {
       "name": "THEFT III",
-      "count": 276,
+      "count": 277,
       "pct": 9.2
     },
     {
@@ -188,8 +188,8 @@
     },
     {
       "name": "CRIMINAL TRESPASS",
-      "count": 94,
-      "pct": 3.1
+      "count": 95,
+      "pct": 3.2
     },
     {
       "name": "CRIMINAL TRESPASS-2",
@@ -357,8 +357,8 @@
   "levels": [
     {
       "name": "GM",
-      "count": 947,
-      "pct": 37.1,
+      "count": 948,
+      "pct": 37.2,
       "label": "Gross Misdemeanor"
     },
     {
@@ -370,7 +370,7 @@
     {
       "name": "M",
       "count": 713,
-      "pct": 28,
+      "pct": 27.9,
       "label": "Misdemeanor"
     },
     {
@@ -513,7 +513,7 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 8.6,
+    "currentMedianDaysHeld": 8.7,
     "currentLongestDaysHeld": 249.7
   },
   "bond": {
@@ -521,7 +521,7 @@
     "noBond": 160,
     "medianBond": 1500,
     "maxBond": 60000,
-    "totalBond": 398650
+    "totalBond": 402650
   },
   "chargesPerBooking": 1.6
 }
