@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T03:07:16",
+  "generatedAt": "2026-12-08T03:27:17",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1903,
-    "bookingsObserved": 1639,
+    "bookingsTracked": 1904,
+    "bookingsObserved": 1640,
     "releasesObserved": 1666,
-    "inCustody": 237,
-    "uniquePeople": 1666
+    "inCustody": 238,
+    "uniquePeople": 1667
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 4,
+      "booked": 5,
       "released": 1
     }
   ],
@@ -164,11 +164,11 @@
     {
       "name": "DOC VIOLATION",
       "count": 874,
-      "pct": 28.9
+      "pct": 28.8
     },
     {
       "name": "THEFT III",
-      "count": 278,
+      "count": 279,
       "pct": 9.2
     },
     {
@@ -307,7 +307,7 @@
     },
     {
       "name": "YELM PD",
-      "count": 41,
+      "count": 42,
       "pct": 2.2,
       "label": "YELM PD"
     },
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 963,
+      "count": 964,
       "pct": 37.4,
       "label": "Gross Misdemeanor"
     },
@@ -370,7 +370,7 @@
     {
       "name": "M",
       "count": 718,
-      "pct": 27.9,
+      "pct": 27.8,
       "label": "Misdemeanor"
     },
     {
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1201,
+      "count": 1202,
       "pct": 65.2
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1489,
+      "count": 1490,
       "pct": 79.3
     },
     {
@@ -470,7 +470,7 @@
       },
       {
         "label": "45–54",
-        "count": 330
+        "count": 331
       },
       {
         "label": "55+",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 250.1
   },
   "bond": {
-    "withBond": 78,
+    "withBond": 79,
     "noBond": 159,
     "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 416650
+    "totalBond": 417650
   },
   "chargesPerBooking": 1.6
 }
