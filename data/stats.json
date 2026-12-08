@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T17:27:16",
+  "generatedAt": "2026-12-07T17:47:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1889,
-    "bookingsObserved": 1625,
+    "bookingsTracked": 1890,
+    "bookingsObserved": 1626,
     "releasesObserved": 1637,
-    "inCustody": 252,
+    "inCustody": 253,
     "uniquePeople": 1654
   },
   "bookingsByDay": [
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-07",
-      "booked": 26,
+      "booked": 27,
       "released": 28
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 873,
+      "count": 874,
       "pct": 29.1
     },
     {
@@ -188,8 +188,8 @@
     },
     {
       "name": "CRIMINAL TRESPASS",
-      "count": 95,
-      "pct": 3.2
+      "count": 94,
+      "pct": 3.1
     },
     {
       "name": "CRIMINAL TRESPASS-2",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 828,
-      "pct": 44.3,
+      "count": 829,
+      "pct": 44.4,
       "label": "WA DOC"
     },
     {
@@ -363,7 +363,7 @@
     },
     {
       "name": "F",
-      "count": 869,
+      "count": 870,
       "pct": 34,
       "label": "Felony"
     },
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1196,
+      "count": 1197,
       "pct": 65.4
     },
     {
@@ -444,13 +444,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1478,
-      "pct": 79.2
+      "count": 1479,
+      "pct": 79.3
     },
     {
       "name": "Female",
       "count": 387,
-      "pct": 20.8
+      "pct": 20.7
     }
   ],
   "ages": {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 555
+        "count": 556
       },
       {
         "label": "35–44",
@@ -513,15 +513,15 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 8.5,
+    "currentMedianDaysHeld": 7.9,
     "currentLongestDaysHeld": 249.7
   },
   "bond": {
     "withBond": 86,
-    "noBond": 166,
+    "noBond": 167,
     "medianBond": 1500,
     "maxBond": 60000,
-    "totalBond": 402650
+    "totalBond": 402150
   },
   "chargesPerBooking": 1.6
 }
