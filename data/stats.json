@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T14:07:20",
+  "generatedAt": "2026-12-08T14:27:17",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1919,
-    "bookingsObserved": 1655,
+    "bookingsTracked": 1920,
+    "bookingsObserved": 1656,
     "releasesObserved": 1672,
-    "inCustody": 247,
+    "inCustody": 248,
     "uniquePeople": 1677
   },
   "bookingsByDay": [
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 19,
+      "booked": 21,
       "released": 7
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 879,
-      "pct": 28.8
+      "count": 881,
+      "pct": 28.9
     },
     {
       "name": "THEFT III",
@@ -174,7 +174,7 @@
     {
       "name": "ASSAULT IV -DV",
       "count": 151,
-      "pct": 5
+      "pct": 4.9
     },
     {
       "name": "DUI",
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 834,
+      "count": 836,
       "pct": 44,
       "label": "WA DOC"
     },
@@ -284,7 +284,7 @@
     {
       "name": "LAKEWOOD PD",
       "count": 166,
-      "pct": 8.8,
+      "pct": 8.7,
       "label": "LAKEWOOD PD"
     },
     {
@@ -357,14 +357,14 @@
   "levels": [
     {
       "name": "GM",
-      "count": 968,
+      "count": 969,
       "pct": 37.3,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
-      "count": 875,
-      "pct": 33.7,
+      "count": 877,
+      "pct": 33.8,
       "label": "Felony"
     },
     {
@@ -422,8 +422,8 @@
     },
     {
       "name": "N",
-      "count": 67,
-      "pct": 3.6
+      "count": 68,
+      "pct": 3.7
     },
     {
       "name": "Asian",
@@ -444,13 +444,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1502,
-      "pct": 79.3
+      "count": 1503,
+      "pct": 79.4
     },
     {
       "name": "Female",
       "count": 391,
-      "pct": 20.7
+      "pct": 20.6
     }
   ],
   "ages": {
@@ -462,15 +462,15 @@
       },
       {
         "label": "25–34",
-        "count": 567
+        "count": 566
       },
       {
         "label": "35–44",
-        "count": 657
+        "count": 658
       },
       {
         "label": "45–54",
-        "count": 332
+        "count": 333
       },
       {
         "label": "55+",
@@ -518,10 +518,10 @@
   },
   "bond": {
     "withBond": 86,
-    "noBond": 161,
+    "noBond": 162,
     "medianBond": 1800,
     "maxBond": 60000,
-    "totalBond": 425150
+    "totalBond": 425650
   },
   "chargesPerBooking": 1.6
 }
