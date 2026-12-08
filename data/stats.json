@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T13:27:17",
+  "generatedAt": "2026-12-08T13:47:17",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1916,
-    "bookingsObserved": 1652,
+    "bookingsTracked": 1918,
+    "bookingsObserved": 1654,
     "releasesObserved": 1672,
-    "inCustody": 244,
+    "inCustody": 246,
     "uniquePeople": 1677
   },
   "bookingsByDay": [
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 16,
+      "booked": 18,
       "released": 7
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 877,
+      "count": 878,
       "pct": 28.8
     },
     {
@@ -244,7 +244,7 @@
     {
       "name": "OPERATE VEHICLE W/OUT IGNITION INTERLOCK",
       "count": 32,
-      "pct": 1.1
+      "pct": 1
     },
     {
       "name": "VIOLATION NO CONTACT ORDER",
@@ -253,7 +253,7 @@
     },
     {
       "name": "DISORDERLY CONDUCT",
-      "count": 29,
+      "count": 30,
       "pct": 1
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 832,
-      "pct": 44,
+      "count": 833,
+      "pct": 43.9,
       "label": "WA DOC"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "LAKEWOOD PD",
-      "count": 165,
-      "pct": 8.7,
+      "count": 166,
+      "pct": 8.8,
       "label": "LAKEWOOD PD"
     },
     {
@@ -307,7 +307,7 @@
     },
     {
       "name": "YELM PD",
-      "count": 43,
+      "count": 44,
       "pct": 2.3,
       "label": "YELM PD"
     },
@@ -363,7 +363,7 @@
     },
     {
       "name": "F",
-      "count": 873,
+      "count": 874,
       "pct": 33.7,
       "label": "Felony"
     },
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1211,
+      "count": 1213,
       "pct": 65.3
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1499,
+      "count": 1501,
       "pct": 79.3
     },
     {
@@ -466,11 +466,11 @@
       },
       {
         "label": "35–44",
-        "count": 656
+        "count": 657
       },
       {
         "label": "45–54",
-        "count": 331
+        "count": 332
       },
       {
         "label": "55+",
@@ -513,15 +513,15 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 8.8,
+    "currentMedianDaysHeld": 8.7,
     "currentLongestDaysHeld": 250.6
   },
   "bond": {
-    "withBond": 84,
+    "withBond": 86,
     "noBond": 160,
-    "medianBond": 2000,
+    "medianBond": 1800,
     "maxBond": 60000,
-    "totalBond": 423650
+    "totalBond": 425150
   },
   "chargesPerBooking": 1.6
 }
