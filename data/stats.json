@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T13:07:16",
+  "generatedAt": "2026-12-08T13:27:17",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1915,
-    "bookingsObserved": 1651,
-    "releasesObserved": 1671,
+    "bookingsTracked": 1916,
+    "bookingsObserved": 1652,
+    "releasesObserved": 1672,
     "inCustody": 244,
-    "uniquePeople": 1676
+    "uniquePeople": 1677
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 15,
-      "released": 6
+      "booked": 16,
+      "released": 7
     }
   ],
   "topCharges": [
@@ -178,8 +178,8 @@
     },
     {
       "name": "DUI",
-      "count": 138,
-      "pct": 4.5
+      "count": 139,
+      "pct": 4.6
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSESS",
@@ -301,8 +301,8 @@
     },
     {
       "name": "TUMWATER PD",
-      "count": 50,
-      "pct": 2.6,
+      "count": 51,
+      "pct": 2.7,
       "label": "TUMWATER PD"
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 967,
+      "count": 968,
       "pct": 37.3,
       "label": "Gross Misdemeanor"
     },
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1210,
+      "count": 1211,
       "pct": 65.3
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1498,
+      "count": 1499,
       "pct": 79.3
     },
     {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 566
+        "count": 567
       },
       {
         "label": "35–44",
@@ -479,18 +479,18 @@
     ]
   },
   "releaseSources": {
-    "observed": 1557,
+    "observed": 1558,
     "officialDate": 114,
     "releaseListOnly": 105
   },
   "stay": {
-    "releasedCount": 1564,
+    "releasedCount": 1565,
     "medianDays": 3.9,
     "meanDays": 10.7,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 262
+        "count": 263
       },
       {
         "label": "1–3 days",
@@ -514,7 +514,7 @@
       }
     ],
     "currentMedianDaysHeld": 8.8,
-    "currentLongestDaysHeld": 250.5
+    "currentLongestDaysHeld": 250.6
   },
   "bond": {
     "withBond": 84,
