@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:47:16",
+  "generatedAt": "2026-12-08T05:07:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1906,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 6,
+      "booked": 7,
       "released": 1
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "name": "THEFT III",
-      "count": 279,
+      "count": 280,
       "pct": 9.2
     },
     {
@@ -272,7 +272,7 @@
     {
       "name": "OLYMPIA PD",
       "count": 327,
-      "pct": 17.4,
+      "pct": 17.3,
       "label": "OLYMPIA PD"
     },
     {
@@ -307,8 +307,8 @@
     },
     {
       "name": "YELM PD",
-      "count": 42,
-      "pct": 2.2,
+      "count": 43,
+      "pct": 2.3,
       "label": "YELM PD"
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 965,
+      "count": 966,
       "pct": 37.4,
       "label": "Gross Misdemeanor"
     },
@@ -369,7 +369,7 @@
     },
     {
       "name": "M",
-      "count": 720,
+      "count": 722,
       "pct": 27.9,
       "label": "Misdemeanor"
     },
@@ -513,15 +513,15 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 10.1,
+    "currentMedianDaysHeld": 10,
     "currentLongestDaysHeld": 250.2
   },
   "bond": {
-    "withBond": 80,
-    "noBond": 160,
+    "withBond": 81,
+    "noBond": 159,
     "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 420150
+    "totalBond": 421650
   },
   "chargesPerBooking": 1.6
 }
