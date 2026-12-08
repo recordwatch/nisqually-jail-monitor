@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:47:15",
+  "generatedAt": "2026-12-08T00:07:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1898,
@@ -9,11 +9,6 @@
     "uniquePeople": 1661
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-08",
-      "booked": 20,
-      "released": 11
-    },
     {
       "date": "2026-11-09",
       "booked": 28,
@@ -158,6 +153,11 @@
       "date": "2026-12-07",
       "booked": 35,
       "released": 56
+    },
+    {
+      "date": "2026-12-08",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -295,8 +295,8 @@
     },
     {
       "name": "TACOMA PD",
-      "count": 85,
-      "pct": 4.5,
+      "count": 86,
+      "pct": 4.6,
       "label": "TACOMA PD"
     },
     {
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 250
   },
   "bond": {
-    "withBond": 74,
-    "noBond": 159,
+    "withBond": 75,
+    "noBond": 158,
     "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 406150
+    "totalBond": 406650
   },
   "chargesPerBooking": 1.6
 }
