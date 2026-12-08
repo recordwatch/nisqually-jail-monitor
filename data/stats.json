@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:27:14",
+  "generatedAt": "2026-12-08T01:47:16",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1901,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 1,
+      "booked": 2,
       "released": 1
     }
   ],
@@ -188,8 +188,8 @@
     },
     {
       "name": "CRIMINAL TRESPASS",
-      "count": 95,
-      "pct": 3.1
+      "count": 96,
+      "pct": 3.2
     },
     {
       "name": "CRIMINAL TRESPASS-2",
@@ -358,7 +358,7 @@
     {
       "name": "GM",
       "count": 958,
-      "pct": 37.3,
+      "pct": 37.2,
       "label": "Gross Misdemeanor"
     },
     {
@@ -369,8 +369,8 @@
     },
     {
       "name": "M",
-      "count": 716,
-      "pct": 27.8,
+      "count": 718,
+      "pct": 27.9,
       "label": "Misdemeanor"
     },
     {
@@ -513,7 +513,7 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 10.9,
+    "currentMedianDaysHeld": 10.8,
     "currentLongestDaysHeld": 250.1
   },
   "bond": {
