@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T13:47:17",
+  "generatedAt": "2026-12-08T14:07:20",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1918,
-    "bookingsObserved": 1654,
+    "bookingsTracked": 1919,
+    "bookingsObserved": 1655,
     "releasesObserved": 1672,
-    "inCustody": 246,
+    "inCustody": 247,
     "uniquePeople": 1677
   },
   "bookingsByDay": [
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 18,
+      "booked": 19,
       "released": 7
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 878,
+      "count": 879,
       "pct": 28.8
     },
     {
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 833,
-      "pct": 43.9,
+      "count": 834,
+      "pct": 44,
       "label": "WA DOC"
     },
     {
       "name": "OLYMPIA PD",
       "count": 329,
-      "pct": 17.4,
+      "pct": 17.3,
       "label": "OLYMPIA PD"
     },
     {
@@ -363,7 +363,7 @@
     },
     {
       "name": "F",
-      "count": 874,
+      "count": 875,
       "pct": 33.7,
       "label": "Felony"
     },
@@ -412,7 +412,7 @@
     },
     {
       "name": "Black",
-      "count": 358,
+      "count": 359,
       "pct": 19.3
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1501,
+      "count": 1502,
       "pct": 79.3
     },
     {
@@ -458,7 +458,7 @@
     "groups": [
       {
         "label": "18–24",
-        "count": 156
+        "count": 157
       },
       {
         "label": "25–34",
@@ -513,12 +513,12 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 8.7,
+    "currentMedianDaysHeld": 8.6,
     "currentLongestDaysHeld": 250.6
   },
   "bond": {
     "withBond": 86,
-    "noBond": 160,
+    "noBond": 161,
     "medianBond": 1800,
     "maxBond": 60000,
     "totalBond": 425150
