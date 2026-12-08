@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T05:47:16",
+  "generatedAt": "2026-12-08T06:07:16",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1906,
-    "bookingsObserved": 1642,
+    "bookingsTracked": 1907,
+    "bookingsObserved": 1643,
     "releasesObserved": 1666,
-    "inCustody": 240,
-    "uniquePeople": 1669
+    "inCustody": 241,
+    "uniquePeople": 1670
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 7,
+      "booked": 8,
       "released": 1
     }
   ],
@@ -228,8 +228,8 @@
     },
     {
       "name": "HARASSMENT",
-      "count": 37,
-      "pct": 1.2
+      "count": 38,
+      "pct": 1.3
     },
     {
       "name": "ASSAULT 4TH DV",
@@ -271,8 +271,8 @@
     },
     {
       "name": "OLYMPIA PD",
-      "count": 327,
-      "pct": 17.3,
+      "count": 328,
+      "pct": 17.4,
       "label": "OLYMPIA PD"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "LAKEWOOD PD",
       "count": 165,
-      "pct": 8.8,
+      "pct": 8.7,
       "label": "LAKEWOOD PD"
     },
     {
@@ -357,14 +357,14 @@
   "levels": [
     {
       "name": "GM",
-      "count": 966,
+      "count": 967,
       "pct": 37.4,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
       "count": 870,
-      "pct": 33.7,
+      "pct": 33.6,
       "label": "Felony"
     },
     {
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1203,
+      "count": 1204,
       "pct": 65.2
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1490,
+      "count": 1491,
       "pct": 79.3
     },
     {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 562
+        "count": 563
       },
       {
         "label": "35–44",
@@ -514,14 +514,14 @@
       }
     ],
     "currentMedianDaysHeld": 10,
-    "currentLongestDaysHeld": 250.2
+    "currentLongestDaysHeld": 250.3
   },
   "bond": {
-    "withBond": 81,
+    "withBond": 82,
     "noBond": 159,
     "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 421650
+    "totalBond": 422650
   },
   "chargesPerBooking": 1.6
 }
