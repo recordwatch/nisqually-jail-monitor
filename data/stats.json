@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T20:47:13",
+  "generatedAt": "2026-12-07T21:07:16",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1890,
-    "bookingsObserved": 1626,
+    "bookingsTracked": 1891,
+    "bookingsObserved": 1627,
     "releasesObserved": 1658,
-    "inCustody": 232,
-    "uniquePeople": 1654
+    "inCustody": 233,
+    "uniquePeople": 1655
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-07",
-      "booked": 27,
+      "booked": 28,
       "released": 49
     }
   ],
@@ -178,7 +178,7 @@
     },
     {
       "name": "DUI",
-      "count": 134,
+      "count": 135,
       "pct": 4.5
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "WA DOC",
       "count": 829,
-      "pct": 44.4,
+      "pct": 44.3,
       "label": "WA DOC"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "LAKEWOOD PD",
-      "count": 163,
-      "pct": 8.7,
+      "count": 164,
+      "pct": 8.8,
       "label": "LAKEWOOD PD"
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 948,
+      "count": 949,
       "pct": 37.1,
       "label": "Gross Misdemeanor"
     },
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1197,
+      "count": 1198,
       "pct": 65.4
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1479,
+      "count": 1480,
       "pct": 79.3
     },
     {
@@ -466,7 +466,7 @@
       },
       {
         "label": "35–44",
-        "count": 647
+        "count": 648
       },
       {
         "label": "45–54",
@@ -518,7 +518,7 @@
   },
   "bond": {
     "withBond": 74,
-    "noBond": 158,
+    "noBond": 159,
     "medianBond": 1550,
     "maxBond": 60000,
     "totalBond": 385150
