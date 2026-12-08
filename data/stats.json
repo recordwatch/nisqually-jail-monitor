@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T00:27:15",
+  "generatedAt": "2026-12-08T00:47:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1898,
-    "bookingsObserved": 1634,
+    "bookingsTracked": 1899,
+    "bookingsObserved": 1635,
     "releasesObserved": 1665,
-    "inCustody": 233,
-    "uniquePeople": 1661
+    "inCustody": 234,
+    "uniquePeople": 1662
   },
   "bookingsByDay": [
     {
@@ -168,7 +168,7 @@
     },
     {
       "name": "THEFT III",
-      "count": 277,
+      "count": 278,
       "pct": 9.2
     },
     {
@@ -266,13 +266,13 @@
     {
       "name": "WA DOC",
       "count": 829,
-      "pct": 44.2,
+      "pct": 44.1,
       "label": "WA DOC"
     },
     {
       "name": "OLYMPIA PD",
-      "count": 323,
-      "pct": 17.2,
+      "count": 324,
+      "pct": 17.3,
       "label": "OLYMPIA PD"
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 957,
+      "count": 958,
       "pct": 37.3,
       "label": "Gross Misdemeanor"
     },
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1200,
+      "count": 1201,
       "pct": 65.3
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1486,
+      "count": 1487,
       "pct": 79.3
     },
     {
@@ -470,7 +470,7 @@
       },
       {
         "label": "45–54",
-        "count": 328
+        "count": 329
       },
       {
         "label": "55+",
@@ -518,7 +518,7 @@
   },
   "bond": {
     "withBond": 75,
-    "noBond": 158,
+    "noBond": 159,
     "medianBond": 2000,
     "maxBond": 60000,
     "totalBond": 406650
