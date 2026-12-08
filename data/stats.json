@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T04:27:18",
+  "generatedAt": "2026-12-08T04:47:16",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1905,
-    "bookingsObserved": 1641,
+    "bookingsTracked": 1906,
+    "bookingsObserved": 1642,
     "releasesObserved": 1666,
-    "inCustody": 239,
-    "uniquePeople": 1668
+    "inCustody": 240,
+    "uniquePeople": 1669
   },
   "bookingsByDay": [
     {
@@ -178,12 +178,12 @@
     },
     {
       "name": "DUI",
-      "count": 137,
+      "count": 138,
       "pct": 4.5
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSESS",
-      "count": 115,
+      "count": 116,
       "pct": 3.8
     },
     {
@@ -203,7 +203,7 @@
     },
     {
       "name": "DWLS/DWLR III",
-      "count": 61,
+      "count": 62,
       "pct": 2
     },
     {
@@ -289,7 +289,7 @@
     },
     {
       "name": "FEDERAL WAY",
-      "count": 120,
+      "count": 121,
       "pct": 6.4,
       "label": "FEDERAL WAY"
     },
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 964,
+      "count": 965,
       "pct": 37.4,
       "label": "Gross Misdemeanor"
     },
@@ -369,8 +369,8 @@
     },
     {
       "name": "M",
-      "count": 718,
-      "pct": 27.8,
+      "count": 720,
+      "pct": 27.9,
       "label": "Misdemeanor"
     },
     {
@@ -412,7 +412,7 @@
     },
     {
       "name": "Black",
-      "count": 355,
+      "count": 356,
       "pct": 19.3
     },
     {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 561
+        "count": 562
       },
       {
         "label": "35–44",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 250.2
   },
   "bond": {
-    "withBond": 79,
+    "withBond": 80,
     "noBond": 160,
     "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 417650
+    "totalBond": 420150
   },
   "chargesPerBooking": 1.6
 }
