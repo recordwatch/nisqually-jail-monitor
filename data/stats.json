@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T15:07:20",
+  "generatedAt": "2026-12-08T15:27:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1923,
-    "bookingsObserved": 1659,
-    "releasesObserved": 1672,
-    "inCustody": 251,
-    "uniquePeople": 1680
+    "bookingsTracked": 1926,
+    "bookingsObserved": 1662,
+    "releasesObserved": 1673,
+    "inCustody": 253,
+    "uniquePeople": 1683
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 24,
-      "released": 7
+      "booked": 27,
+      "released": 8
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 883,
+      "count": 885,
       "pct": 28.9
     },
     {
@@ -173,13 +173,13 @@
     },
     {
       "name": "ASSAULT IV -DV",
-      "count": 151,
-      "pct": 4.9
+      "count": 152,
+      "pct": 5
     },
     {
       "name": "DUI",
       "count": 139,
-      "pct": 4.6
+      "pct": 4.5
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSESS",
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 838,
+      "count": 840,
       "pct": 44.1,
       "label": "WA DOC"
     },
@@ -283,8 +283,8 @@
     },
     {
       "name": "LAKEWOOD PD",
-      "count": 166,
-      "pct": 8.7,
+      "count": 167,
+      "pct": 8.8,
       "label": "LAKEWOOD PD"
     },
     {
@@ -357,20 +357,20 @@
   "levels": [
     {
       "name": "GM",
-      "count": 969,
+      "count": 970,
       "pct": 37.3,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
-      "count": 879,
-      "pct": 33.8,
+      "count": 881,
+      "pct": 33.9,
       "label": "Felony"
     },
     {
       "name": "M",
       "count": 724,
-      "pct": 27.9,
+      "pct": 27.8,
       "label": "Misdemeanor"
     },
     {
@@ -407,23 +407,23 @@
   "race": [
     {
       "name": "White",
-      "count": 1214,
-      "pct": 65.2
+      "count": 1215,
+      "pct": 65.1
     },
     {
       "name": "Black",
-      "count": 361,
+      "count": 362,
       "pct": 19.4
     },
     {
       "name": "Unknown",
-      "count": 111,
+      "count": 112,
       "pct": 6
     },
     {
       "name": "N",
       "count": 68,
-      "pct": 3.7
+      "pct": 3.6
     },
     {
       "name": "Asian",
@@ -444,12 +444,12 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1505,
+      "count": 1507,
       "pct": 79.3
     },
     {
       "name": "Female",
-      "count": 392,
+      "count": 393,
       "pct": 20.7
     }
   ],
@@ -458,11 +458,11 @@
     "groups": [
       {
         "label": "18–24",
-        "count": 158
+        "count": 159
       },
       {
         "label": "25–34",
-        "count": 566
+        "count": 567
       },
       {
         "label": "35–44",
@@ -474,23 +474,23 @@
       },
       {
         "label": "55+",
-        "count": 206
+        "count": 207
       }
     ]
   },
   "releaseSources": {
-    "observed": 1558,
+    "observed": 1559,
     "officialDate": 114,
     "releaseListOnly": 105
   },
   "stay": {
-    "releasedCount": 1565,
+    "releasedCount": 1566,
     "medianDays": 3.9,
     "meanDays": 10.7,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 263
+        "count": 264
       },
       {
         "label": "1–3 days",
@@ -513,15 +513,15 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 8.1,
+    "currentMedianDaysHeld": 8.2,
     "currentLongestDaysHeld": 250.6
   },
   "bond": {
-    "withBond": 86,
-    "noBond": 165,
-    "medianBond": 1800,
+    "withBond": 87,
+    "noBond": 166,
+    "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 425650
+    "totalBond": 435650
   },
   "chargesPerBooking": 1.6
 }
