@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T01:07:17",
+  "generatedAt": "2026-12-08T01:27:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1900,
-    "bookingsObserved": 1636,
-    "releasesObserved": 1665,
+    "bookingsTracked": 1901,
+    "bookingsObserved": 1637,
+    "releasesObserved": 1666,
     "inCustody": 235,
-    "uniquePeople": 1663
+    "uniquePeople": 1664
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 0,
-      "released": 0
+      "booked": 1,
+      "released": 1
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
       "count": 874,
-      "pct": 29
+      "pct": 28.9
     },
     {
       "name": "THEFT III",
@@ -271,7 +271,7 @@
     },
     {
       "name": "OLYMPIA PD",
-      "count": 324,
+      "count": 325,
       "pct": 17.3,
       "label": "OLYMPIA PD"
     },
@@ -364,12 +364,12 @@
     {
       "name": "F",
       "count": 870,
-      "pct": 33.9,
+      "pct": 33.8,
       "label": "Felony"
     },
     {
       "name": "M",
-      "count": 715,
+      "count": 716,
       "pct": 27.8,
       "label": "Misdemeanor"
     },
@@ -427,8 +427,8 @@
     },
     {
       "name": "Asian",
-      "count": 65,
-      "pct": 3.5
+      "count": 66,
+      "pct": 3.6
     },
     {
       "name": "I",
@@ -449,7 +449,7 @@
     },
     {
       "name": "Female",
-      "count": 388,
+      "count": 389,
       "pct": 20.7
     }
   ],
@@ -458,7 +458,7 @@
     "groups": [
       {
         "label": "18–24",
-        "count": 156
+        "count": 157
       },
       {
         "label": "25–34",
@@ -479,18 +479,18 @@
     ]
   },
   "releaseSources": {
-    "observed": 1551,
+    "observed": 1552,
     "officialDate": 114,
     "releaseListOnly": 105
   },
   "stay": {
-    "releasedCount": 1558,
+    "releasedCount": 1559,
     "medianDays": 3.9,
     "meanDays": 10.7,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 261
+        "count": 262
       },
       {
         "label": "1–3 days",
@@ -513,8 +513,8 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 10.8,
-    "currentLongestDaysHeld": 250
+    "currentMedianDaysHeld": 10.9,
+    "currentLongestDaysHeld": 250.1
   },
   "bond": {
     "withBond": 75,
