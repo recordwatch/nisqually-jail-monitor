@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T14:07:23",
+  "generatedAt": "2026-12-09T14:27:16",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1954,
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 20,
+      "booked": 21,
       "released": 21
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 900,
+      "count": 901,
       "pct": 29
     },
     {
@@ -242,17 +242,17 @@
       "pct": 1.1
     },
     {
+      "name": "VIOLATION NO CONTACT ORDER",
+      "count": 32,
+      "pct": 1
+    },
+    {
       "name": "OPERATE VEHICLE W/OUT IGNITION INTERLOCK",
       "count": 32,
       "pct": 1
     },
     {
       "name": "DISORDERLY CONDUCT",
-      "count": 31,
-      "pct": 1
-    },
-    {
-      "name": "VIOLATION NO CONTACT ORDER",
       "count": 31,
       "pct": 1
     },
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 855,
+      "count": 856,
       "pct": 44.3,
       "label": "WA DOC"
     },
     {
       "name": "OLYMPIA PD",
       "count": 333,
-      "pct": 17.3,
+      "pct": 17.2,
       "label": "OLYMPIA PD"
     },
     {
@@ -357,20 +357,20 @@
   "levels": [
     {
       "name": "GM",
-      "count": 985,
+      "count": 986,
       "pct": 37.2,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
-      "count": 896,
+      "count": 897,
       "pct": 33.9,
       "label": "Felony"
     },
     {
       "name": "M",
       "count": 737,
-      "pct": 27.9,
+      "pct": 27.8,
       "label": "Misdemeanor"
     },
     {
