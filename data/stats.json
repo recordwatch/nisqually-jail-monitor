@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:47:15",
+  "generatedAt": "2026-12-09T00:07:16",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1933,
@@ -9,11 +9,6 @@
     "uniquePeople": 1689
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-09",
-      "booked": 28,
-      "released": 59
-    },
     {
       "date": "2026-11-10",
       "booked": 44,
@@ -158,6 +153,11 @@
       "date": "2026-12-08",
       "booked": 34,
       "released": 26
+    },
+    {
+      "date": "2026-12-09",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -193,8 +193,8 @@
     },
     {
       "name": "CRIMINAL TRESPASS-2",
-      "count": 66,
-      "pct": 2.1
+      "count": 67,
+      "pct": 2.2
     },
     {
       "name": "ASSAULT-4",
@@ -369,8 +369,8 @@
     },
     {
       "name": "M",
-      "count": 732,
-      "pct": 27.9,
+      "count": 733,
+      "pct": 28,
       "label": "Misdemeanor"
     },
     {
@@ -521,7 +521,7 @@
     "noBond": 166,
     "medianBond": 2000,
     "maxBond": 50000,
-    "totalBond": 353400
+    "totalBond": 353900
   },
   "chargesPerBooking": 1.6
 }
