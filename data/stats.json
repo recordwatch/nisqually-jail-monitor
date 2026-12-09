@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T14:47:14",
+  "generatedAt": "2026-12-09T15:07:17",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1956,
-    "bookingsObserved": 1692,
+    "bookingsTracked": 1958,
+    "bookingsObserved": 1694,
     "releasesObserved": 1712,
-    "inCustody": 244,
-    "uniquePeople": 1703
+    "inCustody": 246,
+    "uniquePeople": 1704
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 23,
+      "booked": 24,
       "released": 21
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 904,
-      "pct": 29
+      "count": 905,
+      "pct": 29.1
     },
     {
       "name": "THEFT III",
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 859,
+      "count": 860,
       "pct": 44.4,
       "label": "WA DOC"
     },
@@ -277,7 +277,7 @@
     },
     {
       "name": "LACEY PD",
-      "count": 209,
+      "count": 210,
       "pct": 10.8,
       "label": "LACEY PD"
     },
@@ -363,8 +363,8 @@
     },
     {
       "name": "F",
-      "count": 900,
-      "pct": 33.9,
+      "count": 901,
+      "pct": 34,
       "label": "Felony"
     },
     {
@@ -407,13 +407,13 @@
   "race": [
     {
       "name": "White",
-      "count": 1235,
+      "count": 1237,
       "pct": 65.2
     },
     {
       "name": "Black",
       "count": 367,
-      "pct": 19.4
+      "pct": 19.3
     },
     {
       "name": "Unknown",
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1532,
+      "count": 1534,
       "pct": 79.4
     },
     {
@@ -466,11 +466,11 @@
       },
       {
         "label": "35–44",
-        "count": 666
+        "count": 667
       },
       {
         "label": "45–54",
-        "count": 343
+        "count": 344
       },
       {
         "label": "55+",
@@ -518,7 +518,7 @@
   },
   "bond": {
     "withBond": 75,
-    "noBond": 169,
+    "noBond": 171,
     "medianBond": 2000,
     "maxBond": 50000,
     "totalBond": 326400
