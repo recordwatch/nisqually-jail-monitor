@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T04:27:15",
+  "generatedAt": "2026-12-09T04:47:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1938,
@@ -183,7 +183,7 @@
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSESS",
-      "count": 117,
+      "count": 118,
       "pct": 3.8
     },
     {
@@ -513,7 +513,7 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 8.6,
+    "currentMedianDaysHeld": 8.7,
     "currentLongestDaysHeld": 251.2
   },
   "bond": {
