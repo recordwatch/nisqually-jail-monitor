@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:07:18",
+  "generatedAt": "2026-12-09T05:27:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1938,
@@ -183,8 +183,8 @@
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSESS",
-      "count": 118,
-      "pct": 3.8
+      "count": 119,
+      "pct": 3.9
     },
     {
       "name": "CRIMINAL TRESPASS",
