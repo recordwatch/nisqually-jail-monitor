@@ -85,6 +85,30 @@ export function parseResults(html) {
   }).filter(Boolean);
 }
 
+// Expected results-table headers. Columns are read by position, but these
+// exact labels have NOT been seen on Nisqually's live page yet (it is plain
+// http on port 81, which the cloud dev box can't reach). They are the labels
+// Wahkiakum's copy of the same software uses, without its DOB column. So a
+// mismatch is only logged, never fatal, until a run log confirms them.
+export const RESULT_HEADERS = ['', 'Booking #', 'First Name', 'Last Name', 'Middle Name', 'Race', 'Sex',
+  'Booking Date', 'Release Date', 'Sch Rel Date'];
+
+export function resultHeaders(html) {
+  const $ = cheerio.load(html);
+  const table = $('table.table').first();
+  const head = table.find('thead tr').first().length ? table.find('thead tr').first() : table.find('tr').first();
+  return head.children('th').toArray().map(th => clean($(th).text()));
+}
+
+// Logs the headers of the first page of each search, and a warning when they
+// differ from RESULT_HEADERS.
+function logHeaders(html, label) {
+  const found = resultHeaders(html);
+  console.log(`  ${label} headers: ${JSON.stringify(found)}`);
+  const same = found.length === RESULT_HEADERS.length && found.every((h, i) => h === RESULT_HEADERS[i]);
+  if (!same) console.log(`  WARNING: ${label} headers differ from expected ${JSON.stringify(RESULT_HEADERS)}`);
+}
+
 // Pages hold 40 rows. Asking for a page past the end returns the LAST page
 // again (not an empty one), so stop on a short page or a repeated page.
 async function fetchAllPages(params, fileEnvPrefix) {
@@ -95,6 +119,7 @@ async function fetchAllPages(params, fileEnvPrefix) {
       ? readSaved(process.env[`${fileEnvPrefix}_DIR`], page)
       : await getWithRetry(`${RESULTS_URL}?${new URLSearchParams({ ...params, page: String(page) })}`);
     if (html == null) break;
+    if (page === 1) logHeaders(html, fileEnvPrefix === 'CUSTODY' ? 'Roster' : 'Releases');
     const rows = parseResults(html);
     if (!rows.length || rows[0].id === previousFirst) break;
     previousFirst = rows[0].id;
