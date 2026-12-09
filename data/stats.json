@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T14:27:16",
+  "generatedAt": "2026-12-09T14:47:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1954,
-    "bookingsObserved": 1690,
+    "bookingsTracked": 1956,
+    "bookingsObserved": 1692,
     "releasesObserved": 1712,
-    "inCustody": 242,
-    "uniquePeople": 1702
+    "inCustody": 244,
+    "uniquePeople": 1703
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 21,
+      "booked": 23,
       "released": 21
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 901,
+      "count": 904,
       "pct": 29
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 856,
-      "pct": 44.3,
+      "count": 859,
+      "pct": 44.4,
       "label": "WA DOC"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "LAKEWOOD PD",
       "count": 169,
-      "pct": 8.8,
+      "pct": 8.7,
       "label": "LAKEWOOD PD"
     },
     {
@@ -296,7 +296,7 @@
     {
       "name": "TACOMA PD",
       "count": 86,
-      "pct": 4.5,
+      "pct": 4.4,
       "label": "TACOMA PD"
     },
     {
@@ -363,7 +363,7 @@
     },
     {
       "name": "F",
-      "count": 897,
+      "count": 900,
       "pct": 33.9,
       "label": "Felony"
     },
@@ -407,13 +407,13 @@
   "race": [
     {
       "name": "White",
-      "count": 1234,
+      "count": 1235,
       "pct": 65.2
     },
     {
       "name": "Black",
-      "count": 366,
-      "pct": 19.3
+      "count": 367,
+      "pct": 19.4
     },
     {
       "name": "Unknown",
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1530,
+      "count": 1532,
       "pct": 79.4
     },
     {
@@ -470,11 +470,11 @@
       },
       {
         "label": "45–54",
-        "count": 342
+        "count": 343
       },
       {
         "label": "55+",
-        "count": 209
+        "count": 210
       }
     ]
   },
@@ -513,12 +513,12 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 8.1,
+    "currentMedianDaysHeld": 8.2,
     "currentLongestDaysHeld": 251.6
   },
   "bond": {
     "withBond": 75,
-    "noBond": 167,
+    "noBond": 169,
     "medianBond": 2000,
     "maxBond": 50000,
     "totalBond": 326400
