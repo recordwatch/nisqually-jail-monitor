@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T15:07:17",
+  "generatedAt": "2026-12-09T15:27:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1958,
-    "bookingsObserved": 1694,
+    "bookingsTracked": 1960,
+    "bookingsObserved": 1696,
     "releasesObserved": 1712,
-    "inCustody": 246,
+    "inCustody": 248,
     "uniquePeople": 1704
   },
   "bookingsByDay": [
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 24,
+      "booked": 27,
       "released": 21
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 905,
-      "pct": 29.1
+      "count": 906,
+      "pct": 29
     },
     {
       "name": "THEFT III",
@@ -194,27 +194,27 @@
     {
       "name": "ASSAULT-4",
       "count": 67,
-      "pct": 2.2
+      "pct": 2.1
     },
     {
       "name": "CRIMINAL TRESPASS-2",
       "count": 67,
-      "pct": 2.2
+      "pct": 2.1
     },
     {
       "name": "DWLS/DWLR III",
       "count": 64,
-      "pct": 2.1
-    },
-    {
-      "name": "THEFT",
-      "count": 60,
-      "pct": 1.9
+      "pct": 2
     },
     {
       "name": "CRIMINAL TRESPASS-1",
-      "count": 60,
-      "pct": 1.9
+      "count": 61,
+      "pct": 2
+    },
+    {
+      "name": "THEFT",
+      "count": 61,
+      "pct": 2
     },
     {
       "name": "VIOLATION OF A PROTECTION ORDER (DV)",
@@ -229,7 +229,7 @@
     {
       "name": "HARASSMENT",
       "count": 39,
-      "pct": 1.3
+      "pct": 1.2
     },
     {
       "name": "ASSAULT 4TH DV",
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 860,
+      "count": 861,
       "pct": 44.4,
       "label": "WA DOC"
     },
@@ -277,20 +277,20 @@
     },
     {
       "name": "LACEY PD",
-      "count": 210,
-      "pct": 10.8,
+      "count": 211,
+      "pct": 10.9,
       "label": "LACEY PD"
     },
     {
       "name": "LAKEWOOD PD",
-      "count": 169,
-      "pct": 8.7,
+      "count": 170,
+      "pct": 8.8,
       "label": "LAKEWOOD PD"
     },
     {
       "name": "FEDERAL WAY",
       "count": 123,
-      "pct": 6.4,
+      "pct": 6.3,
       "label": "FEDERAL WAY"
     },
     {
@@ -357,19 +357,19 @@
   "levels": [
     {
       "name": "GM",
-      "count": 986,
+      "count": 988,
       "pct": 37.2,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
-      "count": 901,
-      "pct": 34,
+      "count": 902,
+      "pct": 33.9,
       "label": "Felony"
     },
     {
       "name": "M",
-      "count": 737,
+      "count": 739,
       "pct": 27.8,
       "label": "Misdemeanor"
     },
@@ -408,12 +408,12 @@
     {
       "name": "White",
       "count": 1237,
-      "pct": 65.2
+      "pct": 65.1
     },
     {
       "name": "Black",
-      "count": 367,
-      "pct": 19.3
+      "count": 368,
+      "pct": 19.4
     },
     {
       "name": "Unknown",
@@ -427,7 +427,7 @@
     },
     {
       "name": "Asian",
-      "count": 66,
+      "count": 67,
       "pct": 3.5
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1534,
+      "count": 1536,
       "pct": 79.4
     },
     {
@@ -462,11 +462,11 @@
       },
       {
         "label": "25–34",
-        "count": 576
+        "count": 577
       },
       {
         "label": "35–44",
-        "count": 667
+        "count": 668
       },
       {
         "label": "45–54",
@@ -513,15 +513,15 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 8.2,
+    "currentMedianDaysHeld": 8.1,
     "currentLongestDaysHeld": 251.6
   },
   "bond": {
-    "withBond": 75,
+    "withBond": 77,
     "noBond": 171,
     "medianBond": 2000,
     "maxBond": 50000,
-    "totalBond": 326400
+    "totalBond": 330900
   },
   "chargesPerBooking": 1.6
 }
