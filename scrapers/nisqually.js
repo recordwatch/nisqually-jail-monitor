@@ -85,12 +85,12 @@ export function parseResults(html) {
   }).filter(Boolean);
 }
 
-// Expected results-table headers. Columns are read by position, but these
-// exact labels have NOT been seen on Nisqually's live page yet (it is plain
-// http on port 81, which the cloud dev box can't reach). They are the labels
-// Wahkiakum's copy of the same software uses, without its DOB column. So a
-// mismatch is only logged, never fatal, until a run log confirms them.
-export const RESULT_HEADERS = ['', 'Booking #', 'First Name', 'Last Name', 'Middle Name', 'Race', 'Sex',
+// Expected results-table headers, as the live page prints them (confirmed
+// from run 48382011673, 2026-12-09; the same on the custody and release
+// searches). Columns are read by position, so any other header stops the
+// read: a changed roster header fails the run with nothing written, a changed
+// release-list header falls back to "when we noticed" (see fetchReleases).
+export const RESULT_HEADERS = ['View', 'Booking #', 'First Name', 'Last Name', 'Middle Name', 'Race', 'Sex',
   'Booking Date', 'Release Date', 'Sch Rel Date'];
 
 export function resultHeaders(html) {
@@ -100,13 +100,14 @@ export function resultHeaders(html) {
   return head.children('th').toArray().map(th => clean($(th).text()));
 }
 
-// Logs the headers of the first page of each search, and a warning when they
-// differ from RESULT_HEADERS.
-function logHeaders(html, label) {
+// Checks the headers on every page of a search (a later page could come back
+// as an error page) and throws when they differ from RESULT_HEADERS.
+function checkHeaders(html, label) {
   const found = resultHeaders(html);
-  console.log(`  ${label} headers: ${JSON.stringify(found)}`);
   const same = found.length === RESULT_HEADERS.length && found.every((h, i) => h === RESULT_HEADERS[i]);
-  if (!same) console.log(`  WARNING: ${label} headers differ from expected ${JSON.stringify(RESULT_HEADERS)}`);
+  if (!same) {
+    throw new Error(`${label}: column headers changed. Expected ${JSON.stringify(RESULT_HEADERS)}, got ${JSON.stringify(found)}`);
+  }
 }
 
 // Pages hold 40 rows. Asking for a page past the end returns the LAST page
@@ -119,7 +120,7 @@ async function fetchAllPages(params, fileEnvPrefix) {
       ? readSaved(process.env[`${fileEnvPrefix}_DIR`], page)
       : await getWithRetry(`${RESULTS_URL}?${new URLSearchParams({ ...params, page: String(page) })}`);
     if (html == null) break;
-    if (page === 1) logHeaders(html, fileEnvPrefix === 'CUSTODY' ? 'Roster' : 'Releases');
+    checkHeaders(html, fileEnvPrefix === 'CUSTODY' ? 'Roster' : 'Releases');
     const rows = parseResults(html);
     if (!rows.length || rows[0].id === previousFirst) break;
     previousFirst = rows[0].id;

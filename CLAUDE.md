@@ -60,15 +60,17 @@ proxy only supports https on 443), so all live testing happens in Actions.
   nothing, so it repeats every run until handled: for a real large drop, run
   the workflow by hand with `allow_large_drop` checked (`ALLOW_LARGE_DROP=1`).
   An empty roster is never accepted.
-- Results-table headers are logged on every run (`Roster headers:` /
-  `Releases headers:`), with a `WARNING` line when they differ from
-  `RESULT_HEADERS` in `scrapers/nisqually.js` (added 2026-12-09). Columns are
-  read by position, but those labels are Wahkiakum's (same software, minus
-  DOB), not yet seen on Nisqually's live page, so a mismatch is not fatal.
-  **Pending:** confirm the labels from the first run log, then make a
-  mismatch fail the run like the other counties.
-- Tests: `npm test` (header logging and the guard: end-to-end runs of
-  `scrape.js` against built pages in a throwaway `DATA_DIR`).
+- Results-table headers are checked on every page before it is read
+  (`RESULT_HEADERS` in `scrapers/nisqually.js`), because columns are read by
+  position. The labels were confirmed from run 48382011673 (2026-12-09): the
+  first column is "View" (Wahkiakum's copy of the same software leaves it
+  blank), the same on the custody and release searches. A changed roster
+  header fails the run with nothing written. A changed release-list header
+  logs the error and releases fall back to "when we noticed" (`observed`);
+  later runs fill in the official date once the list reads again.
+- Tests: `npm test` (header checks, the guard and the release-list fallback:
+  end-to-end runs of `scrape.js` against built pages in a throwaway
+  `DATA_DIR`).
 
 ## Scheduling (important)
 - GitHub's own `schedule:` cron is unreliable for small repos — Kitsap's

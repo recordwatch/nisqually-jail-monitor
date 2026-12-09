@@ -1,7 +1,6 @@
-// Header logging and the drop guard. Result pages are built in the same
-// software's shape (Wahkiakum's copy of the EIS viewer, minus DOB) with
-// made-up people, so these never touch ./data or the network. Nisqually's
-// own live headers have not been seen yet (see RESULT_HEADERS).
+// Header checks and the drop guard. Result pages are built in the live page's
+// shape (headers confirmed from a run log 2026-12-09) with made-up people, so
+// these never touch ./data or the network.
 
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -23,7 +22,7 @@ const people = (from, to) => Array.from({ length: to - from + 1 }, (_, i) => per
 
 function resultsPage(rows, headers = RESULT_HEADERS, extraCell = false) {
   const body = rows.map(p => `<tr>${td([...(extraCell ? ['x'] : []), '<a href="/Home/BookingSearchDetail?index=0">View</a>',
-    p.num, 'FIRST', `LAST${p.n}`, '', 'W', 'M', '12/03/2026', '', ''])}</tr>`).join('');
+    p.num, 'FIRST', `LAST${p.n}`, '', 'W', 'M', '12/03/2026', p.rel ?? '', ''])}</tr>`).join('');
   return `<html><body><table class="table"><thead><tr>${th(headers)}</tr></thead><tbody>${body}</tbody></table></body></html>`;
 }
 
@@ -52,7 +51,7 @@ test('a column added before Booking # leaves no readable booking numbers', () =>
 
 // ── End to end: the real scrape.js against built pages in a temp DATA_DIR ────
 
-function scrapeWith(n, rows, { env = {}, headers, extraCell } = {}) {
+function scrapeWith(n, rows, { env = {}, headers, extraCell, releaseRows = [], releaseHeaders, custodyPage2 } = {}) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'nisqually-test-'));
   const log = Array.from({ length: n }, (_, i) => ({
     id: String(26000001 + i), bookingNumber: String(26000001 + i), name: `LAST${i + 1}, FIRST`,
@@ -64,7 +63,8 @@ function scrapeWith(n, rows, { env = {}, headers, extraCell } = {}) {
   fs.writeFileSync(path.join(dir, 'data/change_log.json'), JSON.stringify(log));
   fs.writeFileSync(path.join(dir, 'data/status.json'), JSON.stringify({ inCustody: n, lastUpdated: '2026-12-09T10:00:00' }));
   writePages(path.join(dir, 'custody'), rows, { headers, extraCell });
-  writePages(path.join(dir, 'releases'), []);
+  if (custodyPage2 != null) fs.writeFileSync(path.join(dir, 'custody/page2.html'), custodyPage2);
+  writePages(path.join(dir, 'releases'), releaseRows, { headers: releaseHeaders });
   fs.mkdirSync(path.join(dir, 'details'));
   // stdout and stderr both kept: a run that succeeds can still log an error.
   const run = spawnSync('node', ['scrape.js'], { cwd: ROOT, encoding: 'utf8',
@@ -73,7 +73,7 @@ function scrapeWith(n, rows, { env = {}, headers, extraCell } = {}) {
       ALLOW_LARGE_DROP: '', ...env } });
   const after = JSON.parse(fs.readFileSync(path.join(dir, 'data/change_log.json'), 'utf8'));
   fs.rmSync(dir, { recursive: true, force: true });
-  return { code: run.status, out: `${run.stdout}${run.stderr}`, rows: after.length,
+  return { code: run.status, out: `${run.stdout}${run.stderr}`, rows: after.length, after,
     released: after.filter(e => e.status === 'released').length };
 }
 
@@ -113,14 +113,47 @@ test('a column added before Booking # on every row -> stops, nothing released', 
   assert.equal(r.released, 0);
 });
 
-test('headers: logged every run; a difference is a warning only, run goes through', () => {
-  const same = scrapeWith(5, people(1, 5));
-  assert.equal(same.code, 0, same.out);
-  assert.match(same.out, /Roster headers: \[""?,"Booking #"/);
-  assert.doesNotMatch(same.out, /WARNING: Roster headers differ/);
-  const diff = scrapeWith(5, people(1, 5), { headers: RESULT_HEADERS.map(h => (h === 'Booking #' ? 'Booking Number' : h)) });
-  assert.equal(diff.code, 0, diff.out);
-  assert.match(diff.out, /WARNING: Roster headers differ from expected/);
+const renamed = RESULT_HEADERS.map(h => (h === 'Booking #' ? 'Booking Number' : h));
+
+test('roster headers renamed, reordered, added, missing or absent -> stops, nothing written', () => {
+  for (const headers of [renamed, [RESULT_HEADERS[1], RESULT_HEADERS[0], ...RESULT_HEADERS.slice(2)],
+    [...RESULT_HEADERS, 'Extra'], RESULT_HEADERS.slice(0, -1), []]) {
+    const r = scrapeWith(5, people(1, 5), { headers });
+    assert.equal(r.code, 1, r.out);
+    assert.match(r.out, /Roster: column headers changed/);
+    assert.equal(r.released, 0);
+  }
+});
+
+test('the old expected first header (blank) no longer matches: "View" is required', () => {
+  const r = scrapeWith(5, people(1, 5), { headers: ['', ...RESULT_HEADERS.slice(1)] });
+  assert.equal(r.code, 1, r.out);
+});
+
+test('an error page in place of roster page 2 -> stops, nothing released', () => {
+  const r = scrapeWith(100, people(1, 100), { custodyPage2: '<html><body>Server Error in Application</body></html>' });
+  assert.equal(r.code, 1, r.out);
+  assert.equal(r.released, 0);
+});
+
+test('release list: good headers give the official date; changed headers fall back, run goes through', () => {
+  const leavers = people(9, 10).map(p => ({ ...p, rel: '12/08/2026' }));
+  const listOnly = [{ ...person(900), rel: '12/08/2026' }];
+  const ok = scrapeWith(10, people(1, 8), { releaseRows: [...leavers, ...listOnly] });
+  assert.equal(ok.code, 0, ok.out);
+  const e = ok.after.find(x => x.id === '26000009');
+  assert.equal(e.officialReleaseDate, '2026-12-08');
+  assert.equal(e.releaseSource, 'official-date');
+  assert.ok(ok.after.some(x => x.id === '26000900' && x.fromReleaseList));
+
+  const bad = scrapeWith(10, people(1, 8), { releaseRows: [...leavers, ...listOnly], releaseHeaders: renamed });
+  assert.equal(bad.code, 0, bad.out);
+  assert.match(bad.out, /Releases: column headers changed/);
+  const b = bad.after.find(x => x.id === '26000009');
+  assert.equal(b.status, 'released');
+  assert.equal(b.releaseSource, 'observed');
+  assert.equal(b.officialReleaseDate, null);
+  assert.ok(!bad.after.some(x => x.id === '26000900'));
 });
 
 test('guard: small roster, 5 of 8 leave -> goes through; 6 of 8 -> stops', () => {
