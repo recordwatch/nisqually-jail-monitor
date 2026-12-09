@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T07:07:16",
+  "generatedAt": "2026-12-09T07:27:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1938,
-    "bookingsObserved": 1674,
+    "bookingsTracked": 1939,
+    "bookingsObserved": 1675,
     "releasesObserved": 1693,
-    "inCustody": 245,
+    "inCustody": 246,
     "uniquePeople": 1694
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 5,
+      "booked": 6,
       "released": 2
     }
   ],
@@ -184,7 +184,7 @@
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSESS",
       "count": 119,
-      "pct": 3.9
+      "pct": 3.8
     },
     {
       "name": "CRIMINAL TRESPASS",
@@ -192,14 +192,14 @@
       "pct": 3.1
     },
     {
-      "name": "CRIMINAL TRESPASS-2",
+      "name": "ASSAULT-4",
       "count": 67,
       "pct": 2.2
     },
     {
-      "name": "ASSAULT-4",
-      "count": 66,
-      "pct": 2.1
+      "name": "CRIMINAL TRESPASS-2",
+      "count": 67,
+      "pct": 2.2
     },
     {
       "name": "DWLS/DWLR III",
@@ -271,7 +271,7 @@
     },
     {
       "name": "OLYMPIA PD",
-      "count": 331,
+      "count": 332,
       "pct": 17.3,
       "label": "OLYMPIA PD"
     },
@@ -357,20 +357,20 @@
   "levels": [
     {
       "name": "GM",
-      "count": 981,
+      "count": 983,
       "pct": 37.3,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
       "count": 886,
-      "pct": 33.7,
+      "pct": 33.6,
       "label": "Felony"
     },
     {
       "name": "M",
-      "count": 734,
-      "pct": 27.9,
+      "count": 736,
+      "pct": 28,
       "label": "Misdemeanor"
     },
     {
@@ -412,7 +412,7 @@
     },
     {
       "name": "Black",
-      "count": 364,
+      "count": 365,
       "pct": 19.4
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1516,
+      "count": 1517,
       "pct": 79.3
     },
     {
@@ -470,7 +470,7 @@
       },
       {
         "label": "45–54",
-        "count": 338
+        "count": 339
       },
       {
         "label": "55+",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 251.3
   },
   "bond": {
-    "withBond": 79,
+    "withBond": 80,
     "noBond": 166,
     "medianBond": 2000,
     "maxBond": 50000,
-    "totalBond": 364400
+    "totalBond": 368400
   },
   "chargesPerBooking": 1.6
 }
