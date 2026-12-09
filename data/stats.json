@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T19:07:15",
+  "generatedAt": "2026-12-08T19:27:17",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1931,
-    "bookingsObserved": 1667,
+    "bookingsTracked": 1932,
+    "bookingsObserved": 1668,
     "releasesObserved": 1674,
-    "inCustody": 257,
-    "uniquePeople": 1687
+    "inCustody": 258,
+    "uniquePeople": 1688
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 30,
+      "booked": 31,
       "released": 9
     }
   ],
@@ -174,7 +174,7 @@
     {
       "name": "ASSAULT IV -DV",
       "count": 152,
-      "pct": 5
+      "pct": 4.9
     },
     {
       "name": "DUI",
@@ -194,17 +194,17 @@
     {
       "name": "CRIMINAL TRESPASS-2",
       "count": 66,
-      "pct": 2.2
+      "pct": 2.1
     },
     {
       "name": "ASSAULT-4",
       "count": 66,
-      "pct": 2.2
+      "pct": 2.1
     },
     {
       "name": "DWLS/DWLR III",
-      "count": 62,
-      "pct": 2
+      "count": 63,
+      "pct": 2.1
     },
     {
       "name": "THEFT",
@@ -271,20 +271,20 @@
     },
     {
       "name": "OLYMPIA PD",
-      "count": 329,
-      "pct": 17.2,
+      "count": 330,
+      "pct": 17.3,
       "label": "OLYMPIA PD"
     },
     {
       "name": "LACEY PD",
       "count": 209,
-      "pct": 11,
+      "pct": 10.9,
       "label": "LACEY PD"
     },
     {
       "name": "LAKEWOOD PD",
       "count": 167,
-      "pct": 8.8,
+      "pct": 8.7,
       "label": "LAKEWOOD PD"
     },
     {
@@ -357,19 +357,19 @@
   "levels": [
     {
       "name": "GM",
-      "count": 971,
+      "count": 972,
       "pct": 37.2,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
       "count": 884,
-      "pct": 33.9,
+      "pct": 33.8,
       "label": "Felony"
     },
     {
       "name": "M",
-      "count": 728,
+      "count": 730,
       "pct": 27.9,
       "label": "Misdemeanor"
     },
@@ -407,8 +407,8 @@
   "race": [
     {
       "name": "White",
-      "count": 1218,
-      "pct": 65.1
+      "count": 1219,
+      "pct": 65.2
     },
     {
       "name": "Black",
@@ -449,7 +449,7 @@
     },
     {
       "name": "Female",
-      "count": 394,
+      "count": 395,
       "pct": 20.7
     }
   ],
@@ -470,7 +470,7 @@
       },
       {
         "label": "45–54",
-        "count": 335
+        "count": 336
       },
       {
         "label": "55+",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 250.8
   },
   "bond": {
-    "withBond": 86,
+    "withBond": 87,
     "noBond": 171,
     "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 434900
+    "totalBond": 437400
   },
   "chargesPerBooking": 1.6
 }
