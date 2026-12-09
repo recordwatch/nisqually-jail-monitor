@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:07:15",
+  "generatedAt": "2026-12-09T03:27:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1938,
@@ -164,7 +164,7 @@
     {
       "name": "DOC VIOLATION",
       "count": 890,
-      "pct": 28.9
+      "pct": 28.8
     },
     {
       "name": "THEFT III",
@@ -178,7 +178,7 @@
     },
     {
       "name": "DUI",
-      "count": 139,
+      "count": 140,
       "pct": 4.5
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "FEDERAL WAY",
-      "count": 121,
-      "pct": 6.3,
+      "count": 122,
+      "pct": 6.4,
       "label": "FEDERAL WAY"
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 979,
+      "count": 980,
       "pct": 37.3,
       "label": "Gross Misdemeanor"
     },
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 251.1
   },
   "bond": {
-    "withBond": 78,
-    "noBond": 168,
+    "withBond": 79,
+    "noBond": 167,
     "medianBond": 2000,
     "maxBond": 50000,
-    "totalBond": 355900
+    "totalBond": 356900
   },
   "chargesPerBooking": 1.6
 }
