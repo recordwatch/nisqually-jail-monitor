@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T00:27:18",
+  "generatedAt": "2026-12-09T00:47:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1934,
-    "bookingsObserved": 1670,
+    "bookingsTracked": 1935,
+    "bookingsObserved": 1671,
     "releasesObserved": 1691,
-    "inCustody": 243,
-    "uniquePeople": 1690
+    "inCustody": 244,
+    "uniquePeople": 1691
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 1,
+      "booked": 2,
       "released": 0
     }
   ],
@@ -164,11 +164,11 @@
     {
       "name": "DOC VIOLATION",
       "count": 889,
-      "pct": 28.9
+      "pct": 28.8
     },
     {
       "name": "THEFT III",
-      "count": 283,
+      "count": 284,
       "pct": 9.2
     },
     {
@@ -283,7 +283,7 @@
     },
     {
       "name": "LAKEWOOD PD",
-      "count": 168,
+      "count": 169,
       "pct": 8.8,
       "label": "LAKEWOOD PD"
     },
@@ -357,8 +357,8 @@
   "levels": [
     {
       "name": "GM",
-      "count": 977,
-      "pct": 37.2,
+      "count": 978,
+      "pct": 37.3,
       "label": "Gross Misdemeanor"
     },
     {
@@ -369,8 +369,8 @@
     },
     {
       "name": "M",
-      "count": 733,
-      "pct": 27.9,
+      "count": 734,
+      "pct": 28,
       "label": "Misdemeanor"
     },
     {
@@ -412,7 +412,7 @@
     },
     {
       "name": "Black",
-      "count": 363,
+      "count": 364,
       "pct": 19.4
     },
     {
@@ -449,7 +449,7 @@
     },
     {
       "name": "Female",
-      "count": 395,
+      "count": 396,
       "pct": 20.7
     }
   ],
@@ -474,7 +474,7 @@
       },
       {
         "label": "55+",
-        "count": 207
+        "count": 208
       }
     ]
   },
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 251
   },
   "bond": {
-    "withBond": 77,
+    "withBond": 78,
     "noBond": 166,
     "medianBond": 2000,
     "maxBond": 50000,
-    "totalBond": 354900
+    "totalBond": 355900
   },
   "chargesPerBooking": 1.6
 }
