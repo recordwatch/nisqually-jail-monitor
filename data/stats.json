@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T04:07:16",
+  "generatedAt": "2026-12-09T04:27:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1938,
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 980,
+      "count": 981,
       "pct": 37.3,
       "label": "Gross Misdemeanor"
     },
@@ -521,7 +521,7 @@
     "noBond": 167,
     "medianBond": 2000,
     "maxBond": 50000,
-    "totalBond": 356900
+    "totalBond": 364400
   },
   "chargesPerBooking": 1.6
 }
