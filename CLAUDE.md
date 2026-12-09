@@ -51,8 +51,24 @@ proxy only supports https on 443), so all live testing happens in Actions.
   documented, so they show as-is. Charge levels F/GM/M are named; others
   (e.g. T) show as-is.
 - The jail's own data can be odd (e.g. a booking date in the future).
-- Safety: if the roster comes back empty or < 50% of the previous in-custody
-  count, the run exits non-zero without marking anyone released.
+- Safety: if the roster comes back empty, or more than 10% **and** more than
+  5 of the people in custody last run are missing from it by booking
+  number, the run exits non-zero without marking anyone released (was a 50%
+  head count drop until 2026-12-09; backtest of 4,481 runs 2026-10..12-09:
+  at most 13 of 261 people, 5.0%, left between two runs). This also catches
+  a page lost mid-paging and junk new rows that hide losses. A trip writes
+  nothing, so it repeats every run until handled: for a real large drop, run
+  the workflow by hand with `allow_large_drop` checked (`ALLOW_LARGE_DROP=1`).
+  An empty roster is never accepted.
+- Results-table headers are logged on every run (`Roster headers:` /
+  `Releases headers:`), with a `WARNING` line when they differ from
+  `RESULT_HEADERS` in `scrapers/nisqually.js` (added 2026-12-09). Columns are
+  read by position, but those labels are Wahkiakum's (same software, minus
+  DOB), not yet seen on Nisqually's live page, so a mismatch is not fatal.
+  **Pending:** confirm the labels from the first run log, then make a
+  mismatch fail the run like the other counties.
+- Tests: `npm test` (header logging and the guard: end-to-end runs of
+  `scrape.js` against built pages in a throwaway `DATA_DIR`).
 
 ## Scheduling (important)
 - GitHub's own `schedule:` cron is unreliable for small repos — Kitsap's
