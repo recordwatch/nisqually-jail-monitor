@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T20:07:22",
+  "generatedAt": "2026-12-08T20:14:22",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1932,
-    "bookingsObserved": 1668,
+    "bookingsTracked": 1933,
+    "bookingsObserved": 1669,
     "releasesObserved": 1679,
-    "inCustody": 253,
-    "uniquePeople": 1688
+    "inCustody": 254,
+    "uniquePeople": 1689
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 32,
+      "booked": 33,
       "released": 14
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "name": "THEFT III",
-      "count": 282,
+      "count": 283,
       "pct": 9.2
     },
     {
@@ -204,7 +204,7 @@
     {
       "name": "DWLS/DWLR III",
       "count": 63,
-      "pct": 2.1
+      "pct": 2
     },
     {
       "name": "THEFT",
@@ -283,8 +283,8 @@
     },
     {
       "name": "LAKEWOOD PD",
-      "count": 167,
-      "pct": 8.7,
+      "count": 168,
+      "pct": 8.8,
       "label": "LAKEWOOD PD"
     },
     {
@@ -357,8 +357,8 @@
   "levels": [
     {
       "name": "GM",
-      "count": 974,
-      "pct": 37.2,
+      "count": 975,
+      "pct": 37.3,
       "label": "Gross Misdemeanor"
     },
     {
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1219,
+      "count": 1220,
       "pct": 65.2
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1511,
+      "count": 1512,
       "pct": 79.3
     },
     {
@@ -470,7 +470,7 @@
       },
       {
         "label": "45–54",
-        "count": 336
+        "count": 337
       },
       {
         "label": "55+",
@@ -513,15 +513,15 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 8.3,
+    "currentMedianDaysHeld": 8.4,
     "currentLongestDaysHeld": 250.8
   },
   "bond": {
-    "withBond": 84,
+    "withBond": 85,
     "noBond": 169,
     "medianBond": 2000,
     "maxBond": 60000,
-    "totalBond": 433400
+    "totalBond": 434400
   },
   "chargesPerBooking": 1.6
 }
