@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T18:27:14",
+  "generatedAt": "2026-12-08T18:47:17",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1930,
-    "bookingsObserved": 1666,
+    "bookingsTracked": 1931,
+    "bookingsObserved": 1667,
     "releasesObserved": 1674,
-    "inCustody": 256,
-    "uniquePeople": 1686
+    "inCustody": 257,
+    "uniquePeople": 1687
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 29,
+      "booked": 30,
       "released": 9
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "DOC VIOLATION",
       "count": 888,
-      "pct": 29
+      "pct": 28.9
     },
     {
       "name": "THEFT III",
@@ -238,7 +238,7 @@
     },
     {
       "name": "SIMPLE ASSAULT-DV",
-      "count": 34,
+      "count": 35,
       "pct": 1.1
     },
     {
@@ -272,13 +272,13 @@
     {
       "name": "OLYMPIA PD",
       "count": 329,
-      "pct": 17.3,
+      "pct": 17.2,
       "label": "OLYMPIA PD"
     },
     {
       "name": "LACEY PD",
-      "count": 208,
-      "pct": 10.9,
+      "count": 209,
+      "pct": 11,
       "label": "LACEY PD"
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 970,
+      "count": 971,
       "pct": 37.2,
       "label": "Gross Misdemeanor"
     },
@@ -408,7 +408,7 @@
     {
       "name": "White",
       "count": 1218,
-      "pct": 65.2
+      "pct": 65.1
     },
     {
       "name": "Black",
@@ -417,7 +417,7 @@
     },
     {
       "name": "Unknown",
-      "count": 112,
+      "count": 113,
       "pct": 6
     },
     {
@@ -445,12 +445,12 @@
     {
       "name": "Male",
       "count": 1511,
-      "pct": 79.4
+      "pct": 79.3
     },
     {
       "name": "Female",
-      "count": 393,
-      "pct": 20.6
+      "count": 394,
+      "pct": 20.7
     }
   ],
   "ages": {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 568
+        "count": 569
       },
       {
         "label": "35–44",
@@ -518,7 +518,7 @@
   },
   "bond": {
     "withBond": 86,
-    "noBond": 170,
+    "noBond": 171,
     "medianBond": 2000,
     "maxBond": 60000,
     "totalBond": 434900
