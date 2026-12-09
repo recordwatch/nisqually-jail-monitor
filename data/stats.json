@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T13:07:16",
+  "generatedAt": "2026-12-09T13:27:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1951,
-    "bookingsObserved": 1687,
+    "bookingsTracked": 1953,
+    "bookingsObserved": 1689,
     "releasesObserved": 1709,
-    "inCustody": 242,
-    "uniquePeople": 1700
+    "inCustody": 244,
+    "uniquePeople": 1701
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 17,
+      "booked": 19,
       "released": 18
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 899,
-      "pct": 28.9
+      "count": 900,
+      "pct": 29
     },
     {
       "name": "THEFT III",
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 854,
+      "count": 855,
       "pct": 44.3,
       "label": "WA DOC"
     },
@@ -363,8 +363,8 @@
     },
     {
       "name": "F",
-      "count": 895,
-      "pct": 33.8,
+      "count": 896,
+      "pct": 33.9,
       "label": "Felony"
     },
     {
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1232,
+      "count": 1234,
       "pct": 65.2
     },
     {
@@ -423,7 +423,7 @@
     {
       "name": "N",
       "count": 69,
-      "pct": 3.7
+      "pct": 3.6
     },
     {
       "name": "Asian",
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1527,
+      "count": 1529,
       "pct": 79.3
     },
     {
@@ -466,11 +466,11 @@
       },
       {
         "label": "35–44",
-        "count": 665
+        "count": 666
       },
       {
         "label": "45–54",
-        "count": 341
+        "count": 342
       },
       {
         "label": "55+",
@@ -513,12 +513,12 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 8.3,
-    "currentLongestDaysHeld": 251.5
+    "currentMedianDaysHeld": 8.2,
+    "currentLongestDaysHeld": 251.6
   },
   "bond": {
     "withBond": 76,
-    "noBond": 166,
+    "noBond": 168,
     "medianBond": 2000,
     "maxBond": 50000,
     "totalBond": 327650
