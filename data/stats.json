@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T01:27:15",
+  "generatedAt": "2026-12-09T01:47:17",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1935,
-    "bookingsObserved": 1671,
-    "releasesObserved": 1691,
+    "bookingsTracked": 1936,
+    "bookingsObserved": 1672,
+    "releasesObserved": 1692,
     "inCustody": 244,
-    "uniquePeople": 1691
+    "uniquePeople": 1692
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 2,
-      "released": 0
+      "booked": 3,
+      "released": 1
     }
   ],
   "topCharges": [
@@ -307,7 +307,7 @@
     },
     {
       "name": "YELM PD",
-      "count": 44,
+      "count": 45,
       "pct": 2.3,
       "label": "YELM PD"
     },
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 978,
+      "count": 979,
       "pct": 37.3,
       "label": "Gross Misdemeanor"
     },
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1221,
+      "count": 1222,
       "pct": 65.2
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1513,
+      "count": 1514,
       "pct": 79.3
     },
     {
@@ -466,7 +466,7 @@
       },
       {
         "label": "35–44",
-        "count": 661
+        "count": 662
       },
       {
         "label": "45–54",
@@ -479,18 +479,18 @@
     ]
   },
   "releaseSources": {
-    "observed": 1577,
+    "observed": 1578,
     "officialDate": 114,
     "releaseListOnly": 105
   },
   "stay": {
-    "releasedCount": 1584,
+    "releasedCount": 1585,
     "medianDays": 3.8,
     "meanDays": 10.6,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 272
+        "count": 273
       },
       {
         "label": "1–3 days",
