@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T18:27:14",
+  "generatedAt": "2026-12-09T18:47:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1963,
-    "bookingsObserved": 1699,
-    "releasesObserved": 1713,
-    "inCustody": 250,
-    "uniquePeople": 1707
+    "bookingsTracked": 1965,
+    "bookingsObserved": 1701,
+    "releasesObserved": 1714,
+    "inCustody": 251,
+    "uniquePeople": 1709
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 30,
-      "released": 22
+      "booked": 31,
+      "released": 23
     }
   ],
   "topCharges": [
@@ -168,7 +168,7 @@
     },
     {
       "name": "THEFT III",
-      "count": 284,
+      "count": 285,
       "pct": 9.1
     },
     {
@@ -209,12 +209,12 @@
     {
       "name": "CRIMINAL TRESPASS-1",
       "count": 61,
-      "pct": 2
+      "pct": 1.9
     },
     {
       "name": "THEFT",
       "count": 61,
-      "pct": 2
+      "pct": 1.9
     },
     {
       "name": "VIOLATION OF A PROTECTION ORDER (DV)",
@@ -284,13 +284,13 @@
     {
       "name": "LAKEWOOD PD",
       "count": 170,
-      "pct": 8.8,
+      "pct": 8.7,
       "label": "LAKEWOOD PD"
     },
     {
       "name": "FEDERAL WAY",
-      "count": 123,
-      "pct": 6.3,
+      "count": 124,
+      "pct": 6.4,
       "label": "FEDERAL WAY"
     },
     {
@@ -357,14 +357,14 @@
   "levels": [
     {
       "name": "GM",
-      "count": 989,
+      "count": 991,
       "pct": 37.2,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
       "count": 904,
-      "pct": 34,
+      "pct": 33.9,
       "label": "Felony"
     },
     {
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1238,
+      "count": 1239,
       "pct": 65.1
     },
     {
@@ -417,8 +417,8 @@
     },
     {
       "name": "Unknown",
-      "count": 115,
-      "pct": 6
+      "count": 116,
+      "pct": 6.1
     },
     {
       "name": "N",
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1539,
+      "count": 1541,
       "pct": 79.5
     },
     {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 578
+        "count": 579
       },
       {
         "label": "35–44",
@@ -470,7 +470,7 @@
       },
       {
         "label": "45–54",
-        "count": 346
+        "count": 347
       },
       {
         "label": "55+",
@@ -479,14 +479,14 @@
     ]
   },
   "releaseSources": {
-    "observed": 1599,
+    "observed": 1600,
     "officialDate": 114,
     "releaseListOnly": 105
   },
   "stay": {
-    "releasedCount": 1606,
+    "releasedCount": 1607,
     "medianDays": 3.9,
-    "meanDays": 10.7,
+    "meanDays": 10.6,
     "buckets": [
       {
         "label": "< 1 day",
@@ -494,7 +494,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 466
+        "count": 467
       },
       {
         "label": "3–7 days",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 251.8
   },
   "bond": {
-    "withBond": 77,
+    "withBond": 78,
     "noBond": 173,
     "medianBond": 2000,
     "maxBond": 50000,
-    "totalBond": 334900
+    "totalBond": 338100
   },
   "chargesPerBooking": 1.6
 }
