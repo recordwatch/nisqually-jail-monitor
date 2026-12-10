@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T11:27:14",
+  "generatedAt": "2026-12-10T11:47:18",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1976,
-    "bookingsObserved": 1712,
+    "bookingsTracked": 1978,
+    "bookingsObserved": 1714,
     "releasesObserved": 1733,
-    "inCustody": 243,
-    "uniquePeople": 1716
+    "inCustody": 245,
+    "uniquePeople": 1717
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-10",
-      "booked": 7,
+      "booked": 9,
       "released": 8
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 913,
+      "count": 915,
       "pct": 29.1
     },
     {
@@ -244,7 +244,7 @@
     {
       "name": "VIOLATION NO CONTACT ORDER",
       "count": 33,
-      "pct": 1.1
+      "pct": 1
     },
     {
       "name": "OPERATE VEHICLE W/OUT IGNITION INTERLOCK",
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 868,
+      "count": 870,
       "pct": 44.5,
       "label": "WA DOC"
     },
@@ -290,7 +290,7 @@
     {
       "name": "FEDERAL WAY",
       "count": 124,
-      "pct": 6.4,
+      "pct": 6.3,
       "label": "FEDERAL WAY"
     },
     {
@@ -363,7 +363,7 @@
     },
     {
       "name": "F",
-      "count": 909,
+      "count": 911,
       "pct": 34,
       "label": "Felony"
     },
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1243,
+      "count": 1245,
       "pct": 64.9
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1552,
+      "count": 1554,
       "pct": 79.6
     },
     {
@@ -462,11 +462,11 @@
       },
       {
         "label": "25–34",
-        "count": 583
+        "count": 584
       },
       {
         "label": "35–44",
-        "count": 671
+        "count": 672
       },
       {
         "label": "45–54",
@@ -518,7 +518,7 @@
   },
   "bond": {
     "withBond": 70,
-    "noBond": 173,
+    "noBond": 175,
     "medianBond": 2250,
     "maxBond": 50000,
     "totalBond": 329550
