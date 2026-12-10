@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T23:27:13",
+  "generatedAt": "2026-12-09T23:47:18",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1967,
-    "bookingsObserved": 1703,
+    "bookingsTracked": 1968,
+    "bookingsObserved": 1704,
     "releasesObserved": 1725,
-    "inCustody": 242,
-    "uniquePeople": 1711
+    "inCustody": 243,
+    "uniquePeople": 1712
   },
   "bookingsByDay": [
     {
@@ -174,7 +174,7 @@
     {
       "name": "ASSAULT IV -DV",
       "count": 152,
-      "pct": 4.9
+      "pct": 4.8
     },
     {
       "name": "DUI",
@@ -233,7 +233,7 @@
     },
     {
       "name": "ASSAULT 4TH DV",
-      "count": 37,
+      "count": 38,
       "pct": 1.2
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "WA DOC",
       "count": 865,
-      "pct": 44.5,
+      "pct": 44.4,
       "label": "WA DOC"
     },
     {
@@ -364,12 +364,12 @@
     {
       "name": "F",
       "count": 906,
-      "pct": 34,
+      "pct": 33.9,
       "label": "Felony"
     },
     {
       "name": "M",
-      "count": 741,
+      "count": 743,
       "pct": 27.8,
       "label": "Misdemeanor"
     },
@@ -408,12 +408,12 @@
     {
       "name": "White",
       "count": 1240,
-      "pct": 65.1
+      "pct": 65
     },
     {
       "name": "Black",
       "count": 369,
-      "pct": 19.4
+      "pct": 19.3
     },
     {
       "name": "Unknown",
@@ -422,7 +422,7 @@
     },
     {
       "name": "N",
-      "count": 70,
+      "count": 71,
       "pct": 3.7
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1543,
+      "count": 1544,
       "pct": 79.5
     },
     {
@@ -474,7 +474,7 @@
       },
       {
         "label": "55+",
-        "count": 210
+        "count": 211
       }
     ]
   },
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 252
   },
   "bond": {
-    "withBond": 70,
+    "withBond": 71,
     "noBond": 172,
     "medianBond": 2000,
     "maxBond": 50000,
-    "totalBond": 324550
+    "totalBond": 330050
   },
   "chargesPerBooking": 1.6
 }
