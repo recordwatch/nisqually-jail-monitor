@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T12:07:17",
+  "generatedAt": "2026-12-10T12:27:16",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1978,
-    "bookingsObserved": 1714,
+    "bookingsTracked": 1979,
+    "bookingsObserved": 1715,
     "releasesObserved": 1736,
-    "inCustody": 242,
+    "inCustody": 243,
     "uniquePeople": 1717
   },
   "bookingsByDay": [
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-10",
-      "booked": 10,
+      "booked": 11,
       "released": 11
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 915,
+      "count": 916,
       "pct": 29.1
     },
     {
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 870,
+      "count": 871,
       "pct": 44.5,
       "label": "WA DOC"
     },
@@ -296,7 +296,7 @@
     {
       "name": "TACOMA PD",
       "count": 87,
-      "pct": 4.5,
+      "pct": 4.4,
       "label": "TACOMA PD"
     },
     {
@@ -363,8 +363,8 @@
     },
     {
       "name": "F",
-      "count": 911,
-      "pct": 34,
+      "count": 912,
+      "pct": 34.1,
       "label": "Felony"
     },
     {
@@ -407,8 +407,8 @@
   "race": [
     {
       "name": "White",
-      "count": 1245,
-      "pct": 64.9
+      "count": 1246,
+      "pct": 65
     },
     {
       "name": "Black",
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1554,
+      "count": 1555,
       "pct": 79.6
     },
     {
@@ -466,7 +466,7 @@
       },
       {
         "label": "35–44",
-        "count": 672
+        "count": 673
       },
       {
         "label": "45–54",
@@ -518,7 +518,7 @@
   },
   "bond": {
     "withBond": 71,
-    "noBond": 171,
+    "noBond": 172,
     "medianBond": 2500,
     "maxBond": 50000,
     "totalBond": 334550
