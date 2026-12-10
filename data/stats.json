@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T13:47:13",
+  "generatedAt": "2026-12-10T14:07:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1979,
-    "bookingsObserved": 1715,
+    "bookingsTracked": 1981,
+    "bookingsObserved": 1717,
     "releasesObserved": 1736,
-    "inCustody": 243,
-    "uniquePeople": 1717
+    "inCustody": 245,
+    "uniquePeople": 1719
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-10",
-      "booked": 11,
+      "booked": 13,
       "released": 11
     }
   ],
@@ -164,16 +164,16 @@
     {
       "name": "DOC VIOLATION",
       "count": 918,
-      "pct": 29.2
+      "pct": 29.1
     },
     {
       "name": "THEFT III",
       "count": 285,
-      "pct": 9.1
+      "pct": 9
     },
     {
       "name": "ASSAULT IV -DV",
-      "count": 153,
+      "count": 154,
       "pct": 4.9
     },
     {
@@ -266,12 +266,12 @@
     {
       "name": "WA DOC",
       "count": 873,
-      "pct": 44.6,
+      "pct": 44.5,
       "label": "WA DOC"
     },
     {
       "name": "OLYMPIA PD",
-      "count": 334,
+      "count": 335,
       "pct": 17.1,
       "label": "OLYMPIA PD"
     },
@@ -283,8 +283,8 @@
     },
     {
       "name": "LAKEWOOD PD",
-      "count": 171,
-      "pct": 8.7,
+      "count": 172,
+      "pct": 8.8,
       "label": "LAKEWOOD PD"
     },
     {
@@ -357,8 +357,8 @@
   "levels": [
     {
       "name": "GM",
-      "count": 994,
-      "pct": 37.1,
+      "count": 997,
+      "pct": 37.2,
       "label": "Gross Misdemeanor"
     },
     {
@@ -370,7 +370,7 @@
     {
       "name": "M",
       "count": 744,
-      "pct": 27.8,
+      "pct": 27.7,
       "label": "Misdemeanor"
     },
     {
@@ -408,11 +408,11 @@
     {
       "name": "White",
       "count": 1246,
-      "pct": 65
+      "pct": 64.9
     },
     {
       "name": "Black",
-      "count": 372,
+      "count": 373,
       "pct": 19.4
     },
     {
@@ -427,7 +427,7 @@
     },
     {
       "name": "Asian",
-      "count": 69,
+      "count": 70,
       "pct": 3.6
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1555,
+      "count": 1557,
       "pct": 79.6
     },
     {
@@ -458,7 +458,7 @@
     "groups": [
       {
         "label": "18–24",
-        "count": 161
+        "count": 162
       },
       {
         "label": "25–34",
@@ -466,7 +466,7 @@
       },
       {
         "label": "35–44",
-        "count": 673
+        "count": 674
       },
       {
         "label": "45–54",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 252.6
   },
   "bond": {
-    "withBond": 71,
-    "noBond": 172,
-    "medianBond": 2500,
+    "withBond": 72,
+    "noBond": 173,
+    "medianBond": 2250,
     "maxBond": 50000,
-    "totalBond": 339550
+    "totalBond": 341550
   },
   "chargesPerBooking": 1.6
 }
