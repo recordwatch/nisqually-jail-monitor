@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T17:07:19",
+  "generatedAt": "2026-12-09T17:27:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1961,
-    "bookingsObserved": 1697,
+    "bookingsTracked": 1962,
+    "bookingsObserved": 1698,
     "releasesObserved": 1712,
-    "inCustody": 249,
-    "uniquePeople": 1705
+    "inCustody": 250,
+    "uniquePeople": 1706
   },
   "bookingsByDay": [
     {
@@ -349,7 +349,7 @@
     },
     {
       "name": "NEZ PERCE TRIBE",
-      "count": 3,
+      "count": 4,
       "pct": 0.2,
       "label": "NEZ PERCE TRIBE"
     }
@@ -357,19 +357,19 @@
   "levels": [
     {
       "name": "GM",
-      "count": 988,
+      "count": 989,
       "pct": 37.2,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
       "count": 903,
-      "pct": 34,
+      "pct": 33.9,
       "label": "Felony"
     },
     {
       "name": "M",
-      "count": 739,
+      "count": 740,
       "pct": 27.8,
       "label": "Misdemeanor"
     },
@@ -408,7 +408,7 @@
     {
       "name": "White",
       "count": 1238,
-      "pct": 65.2
+      "pct": 65.1
     },
     {
       "name": "Black",
@@ -418,12 +418,12 @@
     {
       "name": "Unknown",
       "count": 115,
-      "pct": 6.1
+      "pct": 6
     },
     {
       "name": "N",
-      "count": 69,
-      "pct": 3.6
+      "count": 70,
+      "pct": 3.7
     },
     {
       "name": "Asian",
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1537,
+      "count": 1538,
       "pct": 79.4
     },
     {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 577
+        "count": 578
       },
       {
         "label": "35–44",
@@ -513,12 +513,12 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 8.1,
+    "currentMedianDaysHeld": 8.2,
     "currentLongestDaysHeld": 251.7
   },
   "bond": {
     "withBond": 77,
-    "noBond": 172,
+    "noBond": 173,
     "medianBond": 2000,
     "maxBond": 50000,
     "totalBond": 334900
