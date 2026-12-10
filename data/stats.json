@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T02:47:15",
+  "generatedAt": "2026-12-10T03:07:20",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1969,
-    "bookingsObserved": 1705,
+    "bookingsTracked": 1970,
+    "bookingsObserved": 1706,
     "releasesObserved": 1725,
-    "inCustody": 244,
-    "uniquePeople": 1713
+    "inCustody": 245,
+    "uniquePeople": 1714
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-10",
-      "booked": 1,
+      "booked": 2,
       "released": 0
     }
   ],
@@ -243,8 +243,8 @@
     },
     {
       "name": "VIOLATION NO CONTACT ORDER",
-      "count": 32,
-      "pct": 1
+      "count": 33,
+      "pct": 1.1
     },
     {
       "name": "OPERATE VEHICLE W/OUT IGNITION INTERLOCK",
@@ -271,7 +271,7 @@
     },
     {
       "name": "OLYMPIA PD",
-      "count": 333,
+      "count": 334,
       "pct": 17.1,
       "label": "OLYMPIA PD"
     },
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 993,
+      "count": 994,
       "pct": 37.2,
       "label": "Gross Misdemeanor"
     },
@@ -427,7 +427,7 @@
     },
     {
       "name": "Asian",
-      "count": 68,
+      "count": 69,
       "pct": 3.6
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1545,
+      "count": 1546,
       "pct": 79.5
     },
     {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 581
+        "count": 582
       },
       {
         "label": "35–44",
@@ -513,12 +513,12 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 8.5,
+    "currentMedianDaysHeld": 8.6,
     "currentLongestDaysHeld": 252.1
   },
   "bond": {
     "withBond": 71,
-    "noBond": 173,
+    "noBond": 174,
     "medianBond": 2000,
     "maxBond": 50000,
     "totalBond": 330050
