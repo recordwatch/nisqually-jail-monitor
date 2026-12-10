@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T17:27:15",
+  "generatedAt": "2026-12-09T17:47:14",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1962,
-    "bookingsObserved": 1698,
+    "bookingsTracked": 1963,
+    "bookingsObserved": 1699,
     "releasesObserved": 1712,
-    "inCustody": 250,
-    "uniquePeople": 1706
+    "inCustody": 251,
+    "uniquePeople": 1707
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 28,
+      "booked": 30,
       "released": 21
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 907,
+      "count": 908,
       "pct": 29
     },
     {
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 862,
+      "count": 863,
       "pct": 44.4,
       "label": "WA DOC"
     },
     {
       "name": "OLYMPIA PD",
       "count": 333,
-      "pct": 17.2,
+      "pct": 17.1,
       "label": "OLYMPIA PD"
     },
     {
@@ -336,6 +336,12 @@
       "label": "DUPONT PD"
     },
     {
+      "name": "NEZ PERCE TRIBE",
+      "count": 4,
+      "pct": 0.2,
+      "label": "NEZ PERCE TRIBE"
+    },
+    {
       "name": "NISQUALLY PD",
       "count": 4,
       "pct": 0.2,
@@ -346,12 +352,6 @@
       "count": 4,
       "pct": 0.2,
       "label": "STEILACOOM PD"
-    },
-    {
-      "name": "NEZ PERCE TRIBE",
-      "count": 4,
-      "pct": 0.2,
-      "label": "NEZ PERCE TRIBE"
     }
   ],
   "levels": [
@@ -363,8 +363,8 @@
     },
     {
       "name": "F",
-      "count": 903,
-      "pct": 33.9,
+      "count": 904,
+      "pct": 34,
       "label": "Felony"
     },
     {
@@ -412,7 +412,7 @@
     },
     {
       "name": "Black",
-      "count": 368,
+      "count": 369,
       "pct": 19.4
     },
     {
@@ -444,13 +444,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1538,
-      "pct": 79.4
+      "count": 1539,
+      "pct": 79.5
     },
     {
       "name": "Female",
       "count": 398,
-      "pct": 20.6
+      "pct": 20.5
     }
   ],
   "ages": {
@@ -470,7 +470,7 @@
       },
       {
         "label": "45–54",
-        "count": 345
+        "count": 346
       },
       {
         "label": "55+",
@@ -518,7 +518,7 @@
   },
   "bond": {
     "withBond": 77,
-    "noBond": 173,
+    "noBond": 174,
     "medianBond": 2000,
     "maxBond": 50000,
     "totalBond": 334900
