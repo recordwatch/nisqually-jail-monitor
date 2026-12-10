@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T12:27:16",
+  "generatedAt": "2026-12-10T12:47:16",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1979,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 916,
+      "count": 917,
       "pct": 29.1
     },
     {
@@ -179,7 +179,7 @@
     {
       "name": "DUI",
       "count": 140,
-      "pct": 4.5
+      "pct": 4.4
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSESS",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 871,
-      "pct": 44.5,
+      "count": 872,
+      "pct": 44.6,
       "label": "WA DOC"
     },
     {
@@ -363,7 +363,7 @@
     },
     {
       "name": "F",
-      "count": 912,
+      "count": 913,
       "pct": 34.1,
       "label": "Felony"
     },
