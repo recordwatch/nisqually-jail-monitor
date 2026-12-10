@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:27:12",
+  "generatedAt": "2026-12-09T20:47:16",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1967,
@@ -164,7 +164,7 @@
     {
       "name": "DOC VIOLATION",
       "count": 910,
-      "pct": 29.1
+      "pct": 29
     },
     {
       "name": "THEFT III",
@@ -369,7 +369,7 @@
     },
     {
       "name": "M",
-      "count": 740,
+      "count": 741,
       "pct": 27.8,
       "label": "Misdemeanor"
     },
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 251.9
   },
   "bond": {
-    "withBond": 69,
-    "noBond": 174,
+    "withBond": 70,
+    "noBond": 173,
     "medianBond": 2000,
     "maxBond": 50000,
-    "totalBond": 322050
+    "totalBond": 324550
   },
   "chargesPerBooking": 1.6
 }
