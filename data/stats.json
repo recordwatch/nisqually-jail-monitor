@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T05:07:13",
+  "generatedAt": "2026-12-11T05:27:13",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1992,
-    "bookingsObserved": 1728,
+    "bookingsTracked": 1993,
+    "bookingsObserved": 1729,
     "releasesObserved": 1748,
-    "inCustody": 244,
-    "uniquePeople": 1727
+    "inCustody": 245,
+    "uniquePeople": 1728
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-11",
-      "booked": 2,
+      "booked": 3,
       "released": 0
     }
   ],
@@ -178,8 +178,8 @@
     },
     {
       "name": "DUI",
-      "count": 141,
-      "pct": 4.4
+      "count": 142,
+      "pct": 4.5
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSESS",
@@ -266,19 +266,19 @@
     {
       "name": "WA DOC",
       "count": 876,
-      "pct": 44.5,
+      "pct": 44.4,
       "label": "WA DOC"
     },
     {
       "name": "OLYMPIA PD",
       "count": 336,
-      "pct": 17.1,
+      "pct": 17,
       "label": "OLYMPIA PD"
     },
     {
       "name": "LACEY PD",
-      "count": 213,
-      "pct": 10.8,
+      "count": 214,
+      "pct": 10.9,
       "label": "LACEY PD"
     },
     {
@@ -357,7 +357,7 @@
   "levels": [
     {
       "name": "GM",
-      "count": 1002,
+      "count": 1003,
       "pct": 37.1,
       "label": "Gross Misdemeanor"
     },
@@ -370,7 +370,7 @@
     {
       "name": "M",
       "count": 749,
-      "pct": 27.8,
+      "pct": 27.7,
       "label": "Misdemeanor"
     },
     {
@@ -417,7 +417,7 @@
     },
     {
       "name": "Unknown",
-      "count": 119,
+      "count": 120,
       "pct": 6.2
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1566,
+      "count": 1567,
       "pct": 79.7
     },
     {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 586
+        "count": 587
       },
       {
         "label": "35–44",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 253.2
   },
   "bond": {
-    "withBond": 73,
+    "withBond": 74,
     "noBond": 171,
     "medianBond": 2000,
     "maxBond": 50000,
-    "totalBond": 348900
+    "totalBond": 349900
   },
   "chargesPerBooking": 1.6
 }
