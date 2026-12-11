@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T20:27:16",
+  "generatedAt": "2026-12-10T20:47:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1987,
-    "bookingsObserved": 1723,
+    "bookingsTracked": 1988,
+    "bookingsObserved": 1724,
     "releasesObserved": 1747,
-    "inCustody": 240,
-    "uniquePeople": 1725
+    "inCustody": 241,
+    "uniquePeople": 1726
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-10",
-      "booked": 19,
+      "booked": 20,
       "released": 22
     }
   ],
@@ -164,12 +164,12 @@
     {
       "name": "DOC VIOLATION",
       "count": 923,
-      "pct": 29.2
+      "pct": 29.1
     },
     {
       "name": "THEFT III",
-      "count": 285,
-      "pct": 9
+      "count": 288,
+      "pct": 9.1
     },
     {
       "name": "ASSAULT IV -DV",
@@ -183,7 +183,7 @@
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSESS",
-      "count": 120,
+      "count": 121,
       "pct": 3.8
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "WA DOC",
       "count": 876,
-      "pct": 44.6,
+      "pct": 44.5,
       "label": "WA DOC"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "LAKEWOOD PD",
-      "count": 172,
-      "pct": 8.7,
+      "count": 173,
+      "pct": 8.8,
       "label": "LAKEWOOD PD"
     },
     {
@@ -357,8 +357,8 @@
   "levels": [
     {
       "name": "GM",
-      "count": 999,
-      "pct": 37.1,
+      "count": 1002,
+      "pct": 37.2,
       "label": "Gross Misdemeanor"
     },
     {
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1250,
+      "count": 1251,
       "pct": 64.9
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1561,
+      "count": 1562,
       "pct": 79.6
     },
     {
@@ -466,7 +466,7 @@
       },
       {
         "label": "35–44",
-        "count": 674
+        "count": 675
       },
       {
         "label": "45–54",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 252.9
   },
   "bond": {
-    "withBond": 71,
+    "withBond": 72,
     "noBond": 169,
     "medianBond": 2500,
     "maxBond": 50000,
-    "totalBond": 343150
+    "totalBond": 351150
   },
   "chargesPerBooking": 1.6
 }
