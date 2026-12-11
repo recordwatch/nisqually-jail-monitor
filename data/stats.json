@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T14:07:16",
+  "generatedAt": "2026-12-11T14:27:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 2003,
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-11",
-      "booked": 12,
+      "booked": 13,
       "released": 24
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "DOC VIOLATION",
       "count": 933,
-      "pct": 29.3
+      "pct": 29.2
     },
     {
       "name": "THEFT III",
@@ -358,7 +358,7 @@
     {
       "name": "GM",
       "count": 1006,
-      "pct": 37.1,
+      "pct": 37,
       "label": "Gross Misdemeanor"
     },
     {
@@ -369,7 +369,7 @@
     },
     {
       "name": "M",
-      "count": 751,
+      "count": 752,
       "pct": 27.7,
       "label": "Misdemeanor"
     },
