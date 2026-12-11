@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:27:15",
+  "generatedAt": "2026-12-10T23:47:12",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 1990,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 923,
+      "count": 924,
       "pct": 29.1
     },
     {
@@ -179,11 +179,11 @@
     {
       "name": "DUI",
       "count": 141,
-      "pct": 4.5
+      "pct": 4.4
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSESS",
-      "count": 121,
+      "count": 122,
       "pct": 3.8
     },
     {
@@ -218,8 +218,8 @@
     },
     {
       "name": "VIOLATION OF A PROTECTION ORDER (DV)",
-      "count": 49,
-      "pct": 1.5
+      "count": 50,
+      "pct": 1.6
     },
     {
       "name": "RESISTING ARREST",
@@ -283,20 +283,20 @@
     },
     {
       "name": "LAKEWOOD PD",
-      "count": 173,
+      "count": 174,
       "pct": 8.8,
       "label": "LAKEWOOD PD"
     },
     {
       "name": "FEDERAL WAY",
       "count": 125,
-      "pct": 6.4,
+      "pct": 6.3,
       "label": "FEDERAL WAY"
     },
     {
       "name": "TACOMA PD",
-      "count": 87,
-      "pct": 4.4,
+      "count": 88,
+      "pct": 4.5,
       "label": "TACOMA PD"
     },
     {
@@ -358,18 +358,18 @@
     {
       "name": "GM",
       "count": 1002,
-      "pct": 37.2,
+      "pct": 37.1,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
-      "count": 919,
+      "count": 920,
       "pct": 34.1,
       "label": "Felony"
     },
     {
       "name": "M",
-      "count": 747,
+      "count": 748,
       "pct": 27.7,
       "label": "Misdemeanor"
     },
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 253
   },
   "bond": {
-    "withBond": 71,
-    "noBond": 171,
-    "medianBond": 2500,
+    "withBond": 73,
+    "noBond": 169,
+    "medianBond": 2000,
     "maxBond": 50000,
-    "totalBond": 347650
+    "totalBond": 348900
   },
   "chargesPerBooking": 1.6
 }
