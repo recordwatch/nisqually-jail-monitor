@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T13:07:13",
+  "generatedAt": "2026-12-11T13:27:13",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 2002,
@@ -163,8 +163,8 @@
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 932,
-      "pct": 29.2
+      "count": 933,
+      "pct": 29.3
     },
     {
       "name": "THEFT III",
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 883,
+      "count": 884,
       "pct": 44.6,
       "label": "WA DOC"
     },
@@ -363,7 +363,7 @@
     },
     {
       "name": "F",
-      "count": 928,
+      "count": 929,
       "pct": 34.2,
       "label": "Felony"
     },
@@ -514,7 +514,7 @@
       }
     ],
     "currentMedianDaysHeld": 9.1,
-    "currentLongestDaysHeld": 253.5
+    "currentLongestDaysHeld": 253.6
   },
   "bond": {
     "withBond": 70,
