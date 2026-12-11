@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T13:27:13",
+  "generatedAt": "2026-12-11T13:47:19",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
     "bookingsTracked": 2002,
@@ -178,7 +178,7 @@
     },
     {
       "name": "DUI",
-      "count": 142,
+      "count": 144,
       "pct": 4.5
     },
     {
@@ -357,8 +357,8 @@
   "levels": [
     {
       "name": "GM",
-      "count": 1004,
-      "pct": 37,
+      "count": 1006,
+      "pct": 37.1,
       "label": "Gross Misdemeanor"
     },
     {
