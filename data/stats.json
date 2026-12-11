@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T16:07:15",
+  "generatedAt": "2026-12-10T16:27:13",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1981,
-    "bookingsObserved": 1717,
+    "bookingsTracked": 1982,
+    "bookingsObserved": 1718,
     "releasesObserved": 1736,
-    "inCustody": 245,
-    "uniquePeople": 1719
+    "inCustody": 246,
+    "uniquePeople": 1720
   },
   "bookingsByDay": [
     {
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1246,
+      "count": 1247,
       "pct": 64.9
     },
     {
@@ -444,13 +444,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1557,
-      "pct": 79.6
+      "count": 1558,
+      "pct": 79.7
     },
     {
       "name": "Female",
       "count": 398,
-      "pct": 20.4
+      "pct": 20.3
     }
   ],
   "ages": {
@@ -470,7 +470,7 @@
       },
       {
         "label": "45–54",
-        "count": 348
+        "count": 349
       },
       {
         "label": "55+",
@@ -518,7 +518,7 @@
   },
   "bond": {
     "withBond": 72,
-    "noBond": 173,
+    "noBond": 174,
     "medianBond": 2500,
     "maxBond": 50000,
     "totalBond": 338050
