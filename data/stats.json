@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T10:47:15",
+  "generatedAt": "2026-12-11T11:07:19",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1994,
-    "bookingsObserved": 1730,
+    "bookingsTracked": 1996,
+    "bookingsObserved": 1732,
     "releasesObserved": 1768,
-    "inCustody": 226,
-    "uniquePeople": 1728
+    "inCustody": 228,
+    "uniquePeople": 1730
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-11",
-      "booked": 4,
+      "booked": 5,
       "released": 20
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 926,
-      "pct": 29.1
+      "count": 927,
+      "pct": 29.2
     },
     {
       "name": "THEFT III",
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 877,
+      "count": 878,
       "pct": 44.5,
       "label": "WA DOC"
     },
@@ -363,7 +363,7 @@
     },
     {
       "name": "F",
-      "count": 922,
+      "count": 923,
       "pct": 34.1,
       "label": "Felony"
     },
@@ -407,12 +407,12 @@
   "race": [
     {
       "name": "White",
-      "count": 1254,
+      "count": 1255,
       "pct": 64.9
     },
     {
       "name": "Black",
-      "count": 375,
+      "count": 376,
       "pct": 19.4
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1568,
+      "count": 1570,
       "pct": 79.7
     },
     {
@@ -462,11 +462,11 @@
       },
       {
         "label": "25–34",
-        "count": 587
+        "count": 588
       },
       {
         "label": "35–44",
-        "count": 677
+        "count": 678
       },
       {
         "label": "45–54",
@@ -514,11 +514,11 @@
       }
     ],
     "currentMedianDaysHeld": 9.6,
-    "currentLongestDaysHeld": 253.4
+    "currentLongestDaysHeld": 253.5
   },
   "bond": {
     "withBond": 70,
-    "noBond": 156,
+    "noBond": 158,
     "medianBond": 2000,
     "maxBond": 50000,
     "totalBond": 328400
