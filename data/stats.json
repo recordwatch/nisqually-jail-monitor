@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T16:27:13",
+  "generatedAt": "2026-12-10T16:47:13",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1982,
-    "bookingsObserved": 1718,
+    "bookingsTracked": 1983,
+    "bookingsObserved": 1719,
     "releasesObserved": 1736,
-    "inCustody": 246,
-    "uniquePeople": 1720
+    "inCustody": 247,
+    "uniquePeople": 1721
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-10",
-      "booked": 13,
+      "booked": 14,
       "released": 11
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 919,
-      "pct": 29.1
+      "count": 920,
+      "pct": 29.2
     },
     {
       "name": "THEFT III",
@@ -247,13 +247,13 @@
       "pct": 1
     },
     {
-      "name": "OPERATE VEHICLE W/OUT IGNITION INTERLOCK",
+      "name": "DISORDERLY CONDUCT",
       "count": 32,
       "pct": 1
     },
     {
-      "name": "DISORDERLY CONDUCT",
-      "count": 31,
+      "name": "OPERATE VEHICLE W/OUT IGNITION INTERLOCK",
+      "count": 32,
       "pct": 1
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 873,
-      "pct": 44.5,
+      "count": 874,
+      "pct": 44.6,
       "label": "WA DOC"
     },
     {
@@ -363,7 +363,7 @@
     },
     {
       "name": "F",
-      "count": 915,
+      "count": 916,
       "pct": 34.1,
       "label": "Felony"
     },
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1247,
+      "count": 1248,
       "pct": 64.9
     },
     {
@@ -445,12 +445,12 @@
     {
       "name": "Male",
       "count": 1558,
-      "pct": 79.7
+      "pct": 79.6
     },
     {
       "name": "Female",
-      "count": 398,
-      "pct": 20.3
+      "count": 399,
+      "pct": 20.4
     }
   ],
   "ages": {
@@ -470,7 +470,7 @@
       },
       {
         "label": "45–54",
-        "count": 349
+        "count": 350
       },
       {
         "label": "55+",
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 252.7
   },
   "bond": {
-    "withBond": 72,
+    "withBond": 73,
     "noBond": 174,
     "medianBond": 2500,
     "maxBond": 50000,
-    "totalBond": 338050
+    "totalBond": 345050
   },
   "chargesPerBooking": 1.6
 }
