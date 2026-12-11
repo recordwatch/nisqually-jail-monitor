@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T11:47:15",
+  "generatedAt": "2026-12-11T12:07:17",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1997,
-    "bookingsObserved": 1733,
+    "bookingsTracked": 1998,
+    "bookingsObserved": 1734,
     "releasesObserved": 1771,
-    "inCustody": 226,
-    "uniquePeople": 1731
+    "inCustody": 227,
+    "uniquePeople": 1732
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-11",
-      "booked": 7,
+      "booked": 8,
       "released": 23
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 928,
+      "count": 930,
       "pct": 29.2
     },
     {
@@ -189,7 +189,7 @@
     {
       "name": "CRIMINAL TRESPASS",
       "count": 97,
-      "pct": 3.1
+      "pct": 3
     },
     {
       "name": "CRIMINAL TRESPASS-2",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 879,
-      "pct": 44.5,
+      "count": 881,
+      "pct": 44.6,
       "label": "WA DOC"
     },
     {
@@ -363,8 +363,8 @@
     },
     {
       "name": "F",
-      "count": 924,
-      "pct": 34.1,
+      "count": 926,
+      "pct": 34.2,
       "label": "Felony"
     },
     {
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1256,
+      "count": 1257,
       "pct": 64.9
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1571,
+      "count": 1572,
       "pct": 79.7
     },
     {
@@ -470,7 +470,7 @@
       },
       {
         "label": "45–54",
-        "count": 352
+        "count": 353
       },
       {
         "label": "55+",
@@ -513,15 +513,15 @@
         "count": 9
       }
     ],
-    "currentMedianDaysHeld": 9.5,
+    "currentMedianDaysHeld": 9.6,
     "currentLongestDaysHeld": 253.5
   },
   "bond": {
     "withBond": 70,
-    "noBond": 156,
+    "noBond": 157,
     "medianBond": 2000,
     "maxBond": 50000,
-    "totalBond": 328400
+    "totalBond": 319400
   },
   "chargesPerBooking": 1.6
 }
