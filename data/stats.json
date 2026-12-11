@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T19:47:19",
+  "generatedAt": "2026-12-10T20:07:15",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1985,
-    "bookingsObserved": 1721,
+    "bookingsTracked": 1987,
+    "bookingsObserved": 1723,
     "releasesObserved": 1747,
-    "inCustody": 238,
-    "uniquePeople": 1723
+    "inCustody": 240,
+    "uniquePeople": 1725
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-10",
-      "booked": 17,
+      "booked": 19,
       "released": 22
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 922,
+      "count": 923,
       "pct": 29.2
     },
     {
@@ -178,8 +178,8 @@
     },
     {
       "name": "DUI",
-      "count": 140,
-      "pct": 4.4
+      "count": 141,
+      "pct": 4.5
     },
     {
       "name": "CONTROLLED SUBSTANCE KNOW POSSESS",
@@ -194,7 +194,7 @@
     {
       "name": "CRIMINAL TRESPASS-2",
       "count": 68,
-      "pct": 2.2
+      "pct": 2.1
     },
     {
       "name": "ASSAULT-4",
@@ -219,7 +219,7 @@
     {
       "name": "VIOLATION OF A PROTECTION ORDER (DV)",
       "count": 49,
-      "pct": 1.6
+      "pct": 1.5
     },
     {
       "name": "RESISTING ARREST",
@@ -242,17 +242,17 @@
       "pct": 1.1
     },
     {
+      "name": "OPERATE VEHICLE W/OUT IGNITION INTERLOCK",
+      "count": 33,
+      "pct": 1
+    },
+    {
       "name": "VIOLATION NO CONTACT ORDER",
       "count": 33,
       "pct": 1
     },
     {
       "name": "DISORDERLY CONDUCT",
-      "count": 32,
-      "pct": 1
-    },
-    {
-      "name": "OPERATE VEHICLE W/OUT IGNITION INTERLOCK",
       "count": 32,
       "pct": 1
     },
@@ -272,19 +272,19 @@
     {
       "name": "OLYMPIA PD",
       "count": 335,
-      "pct": 17.1,
+      "pct": 17,
       "label": "OLYMPIA PD"
     },
     {
       "name": "LACEY PD",
-      "count": 212,
+      "count": 213,
       "pct": 10.8,
       "label": "LACEY PD"
     },
     {
       "name": "LAKEWOOD PD",
       "count": 172,
-      "pct": 8.8,
+      "pct": 8.7,
       "label": "LAKEWOOD PD"
     },
     {
@@ -307,7 +307,7 @@
     },
     {
       "name": "YELM PD",
-      "count": 45,
+      "count": 46,
       "pct": 2.3,
       "label": "YELM PD"
     },
@@ -357,19 +357,19 @@
   "levels": [
     {
       "name": "GM",
-      "count": 997,
+      "count": 999,
       "pct": 37.1,
       "label": "Gross Misdemeanor"
     },
     {
       "name": "F",
-      "count": 918,
+      "count": 919,
       "pct": 34.1,
       "label": "Felony"
     },
     {
       "name": "M",
-      "count": 746,
+      "count": 747,
       "pct": 27.7,
       "label": "Misdemeanor"
     },
@@ -407,7 +407,7 @@
   "race": [
     {
       "name": "White",
-      "count": 1248,
+      "count": 1250,
       "pct": 64.9
     },
     {
@@ -444,12 +444,12 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1560,
+      "count": 1561,
       "pct": 79.6
     },
     {
       "name": "Female",
-      "count": 399,
+      "count": 400,
       "pct": 20.4
     }
   ],
@@ -458,7 +458,7 @@
     "groups": [
       {
         "label": "18–24",
-        "count": 162
+        "count": 163
       },
       {
         "label": "25–34",
@@ -474,7 +474,7 @@
       },
       {
         "label": "55+",
-        "count": 213
+        "count": 214
       }
     ]
   },
@@ -517,11 +517,11 @@
     "currentLongestDaysHeld": 252.8
   },
   "bond": {
-    "withBond": 69,
+    "withBond": 71,
     "noBond": 169,
     "medianBond": 2500,
     "maxBond": 50000,
-    "totalBond": 340150
+    "totalBond": 343150
   },
   "chargesPerBooking": 1.6
 }
