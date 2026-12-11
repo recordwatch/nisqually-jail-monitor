@@ -54,10 +54,14 @@ export function timeHeld(start, end) {
   return `${mins}m`
 }
 
-// Agencies are spelled out ("OLYMPIA PD"); just tidy the capitals.
+// Agencies are spelled out ("OLYMPIA PD"); just tidy the capitals, keeping
+// abbreviations in capitals ("WA DOC", not "Wa Doc") and DuPont's spelling.
+const KEEP_CAPS = new Set(['PD', 'SO', 'WA', 'DOC'])
 export function agencyName(name) {
   if (!name) return 'N/A'
-  return name.toLowerCase().replace(/\b([a-z])/g, c => c.toUpperCase()).replace(/\bPd\b/g, 'PD').replace(/\bSo\b/g, 'SO')
+  return name.toLowerCase()
+    .replace(/[a-z]+/g, w => KEEP_CAPS.has(w.toUpperCase()) ? w.toUpperCase() : w[0].toUpperCase() + w.slice(1))
+    .replace(/\bDupont\b/g, 'DuPont')
 }
 
 export const LEVEL_NAMES = { F: 'Felony', GM: 'Gross Misdemeanor', M: 'Misdemeanor' }
