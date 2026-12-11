@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T19:27:14",
+  "generatedAt": "2026-12-10T19:47:19",
   "monitoringSince": "2026-10-10T23:29:05",
   "totals": {
-    "bookingsTracked": 1984,
-    "bookingsObserved": 1720,
+    "bookingsTracked": 1985,
+    "bookingsObserved": 1721,
     "releasesObserved": 1747,
-    "inCustody": 237,
-    "uniquePeople": 1722
+    "inCustody": 238,
+    "uniquePeople": 1723
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-10",
-      "booked": 15,
+      "booked": 17,
       "released": 22
     }
   ],
   "topCharges": [
     {
       "name": "DOC VIOLATION",
-      "count": 920,
-      "pct": 29.1
+      "count": 922,
+      "pct": 29.2
     },
     {
       "name": "THEFT III",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "WA DOC",
-      "count": 874,
-      "pct": 44.5,
+      "count": 876,
+      "pct": 44.6,
       "label": "WA DOC"
     },
     {
@@ -302,7 +302,7 @@
     {
       "name": "TUMWATER PD",
       "count": 52,
-      "pct": 2.7,
+      "pct": 2.6,
       "label": "TUMWATER PD"
     },
     {
@@ -363,14 +363,14 @@
     },
     {
       "name": "F",
-      "count": 916,
+      "count": 918,
       "pct": 34.1,
       "label": "Felony"
     },
     {
       "name": "M",
       "count": 746,
-      "pct": 27.8,
+      "pct": 27.7,
       "label": "Misdemeanor"
     },
     {
@@ -417,7 +417,7 @@
     },
     {
       "name": "Unknown",
-      "count": 117,
+      "count": 118,
       "pct": 6.1
     },
     {
@@ -444,7 +444,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 1559,
+      "count": 1560,
       "pct": 79.6
     },
     {
@@ -462,7 +462,7 @@
       },
       {
         "label": "25–34",
-        "count": 584
+        "count": 585
       },
       {
         "label": "35–44",
@@ -518,7 +518,7 @@
   },
   "bond": {
     "withBond": 69,
-    "noBond": 168,
+    "noBond": 169,
     "medianBond": 2500,
     "maxBond": 50000,
     "totalBond": 340150
