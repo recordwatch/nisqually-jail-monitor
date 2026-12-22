@@ -46,7 +46,8 @@ proxy only supports https on 443), so all live testing happens in Actions.
   they're added with `fromReleaseList: true`.
 - Details are fetched for new bookings, new releases, release-list-only
   bookings, plus `REFRESH_PER_RUN` (60) least-recently-checked people —
-  everyone refreshes about every 2 hours.
+  with about 240 people and runs every 20 minutes, everyone refreshes about
+  every 80 minutes.
 - Race codes: only W/B/H/A/U are named. N, I and P appear but aren't
   documented, so they show as-is. Charge levels F/GM/M are named; others
   (e.g. T) show as-is.
@@ -75,8 +76,8 @@ proxy only supports https on 443), so all live testing happens in Actions.
 ## Scheduling (important)
 - GitHub's own `schedule:` cron is unreliable for small repos — Kitsap's
   measured gaps were 3–9 hours (median ~5.5 h), not 30 minutes.
-- The real trigger should be an external **cron-job.org** job that POSTs
-  every 30 minutes to
+- The real trigger is an external **cron-job.org** job that POSTs about
+  every 20 minutes (measured 2026-12-21: median gap 20 min over the last 100 runs) to
   `https://api.github.com/repos/recordwatch/nisqually-jail-monitor/actions/workflows/scrape.yml/dispatches`
   with body `{"ref":"main"}`, using the same fine-grained token as the county
   repos (Actions: read & write). That token must include this repo, and it
