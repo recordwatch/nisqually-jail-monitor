@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { fetchRoster, fetchReleases, fetchDetail, delay } from './scrapers/nisqually.js';
+import { fetchRoster, fetchReleases, fetchDetail, delay, describeError } from './scrapers/nisqually.js';
 import { nowLocalIso } from './utils.js';
 import { buildStats } from './stats.js';
 
@@ -92,7 +92,7 @@ async function run() {
   try {
     inmates = await fetchRoster();
   } catch (err) {
-    console.error('Roster fetch failed:', err.message);
+    console.error('Roster fetch failed:', describeError(err));
     process.exit(1);
   }
   console.log(`  Roster: ${inmates.length} in custody`);
