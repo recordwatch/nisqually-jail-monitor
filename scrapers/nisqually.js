@@ -25,6 +25,15 @@ export async function delay(ms) {
   return new Promise(resolve => setTimeout(resolve, ms));
 }
 
+// Node's fetch reports every network failure as "fetch failed" and puts the
+// real reason (ETIMEDOUT, ECONNREFUSED, ECONNRESET, ENOTFOUND...) in err.cause.
+export function describeError(err) {
+  const c = err && err.cause;
+  if (!c) return err.message;
+  const detail = [c.code, c.message].filter(Boolean).join(' ');
+  return detail ? `${err.message} (${detail})` : err.message;
+}
+
 // Retry wrapper. Backoff: 2s, 5s, 10s.
 async function getWithRetry(url, attempts = 3) {
   const backoff = [2000, 5000, 10000];
@@ -37,7 +46,7 @@ async function getWithRetry(url, attempts = 3) {
     } catch (err) {
       lastErr = err;
       if (i < attempts - 1) {
-        console.error(`  Request failed (attempt ${i + 1}/${attempts}): ${err.message} — retrying in ${backoff[i] / 1000}s`);
+        console.error(`  Request failed (attempt ${i + 1}/${attempts}): ${describeError(err)} — retrying in ${backoff[i] / 1000}s`);
         await delay(backoff[i]);
       }
     }
