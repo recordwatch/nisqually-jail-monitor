@@ -7,6 +7,20 @@ Lacey, Tumwater, Tacoma, Federal Way…). Built from the same template as the
 `recordwatch/*-county-monitor` repos; the detail parser follows the Kitsap
 monitor (`recordwatch/ksco-scraper`), which uses the same jail software.
 
+## Pending verification
+Built or noticed but not yet seen resolved. Remove an item once it is
+confirmed, noting the date and evidence.
+1. **County-side outage (noted 2026-12-27, user-confirmed):** no scrape has
+   succeeded since 2026-12-11 23:27 UTC. Every run fails at the first request
+   with `UND_ERR_CONNECT_TIMEOUT` to `nit-pscapp.nisqually-nsn.gov:81`, and the
+   user confirmed the jail's site is in an outage on its side. An earlier guess
+   that GitHub's runners were blocked was wrong; no change of host is needed.
+   Runs show green by design (the 24-hour health rule alerts once, then
+   reminds daily). When it returns: check the first run writes data, then fill
+   the gap from the release search (`Status=OUT+OF+CUSTODY&ReleaseFrom=2026-12-11
+   &ReleaseTo=<today>`), marking those rows as filled in later (date only, no
+   time), and confirm the counts survived the next run.
+
 ## Source
 "Web Jail Viewer" by Executive Information Services, at
 `http://nit-pscapp.nisqually-nsn.gov:81` — **plain http on port 81**.
