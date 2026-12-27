@@ -144,6 +144,18 @@ async function run() {
       continue;
     }
 
+    // Listed again after we marked it released: undo the release, but keep
+    // it in releaseReversals (oldest first) so the history shows it.
+    // Before 2026-12-27 the release was silently erased.
+    if (existing.status === 'released') {
+      console.log(`  REAPPEARED: ${inmate.name} (${inmate.id}), released ${existing.releasedAt} (${existing.releaseSource})`);
+      existing.releaseReversals = [
+        ...(existing.releaseReversals || []),
+        { releasedAt: existing.releasedAt, officialReleaseDate: existing.officialReleaseDate ?? null,
+          releaseSource: existing.releaseSource, reversedAt: now },
+      ];
+    }
+
     existing.status = 'in_custody';
     existing.releasedAt = null;
     existing.officialReleaseDate = null;

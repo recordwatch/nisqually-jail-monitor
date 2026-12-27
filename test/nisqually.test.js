@@ -51,7 +51,7 @@ test('a column added before Booking # leaves no readable booking numbers', () =>
 
 // ── End to end: the real scrape.js against built pages in a temp DATA_DIR ────
 
-function scrapeWith(n, rows, { env = {}, headers, extraCell, releaseRows = [], releaseHeaders, custodyPage2 } = {}) {
+function scrapeWith(n, rows, { env = {}, headers, extraCell, releaseRows = [], releaseHeaders, custodyPage2, edit = l => l } = {}) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'nisqually-test-'));
   const log = Array.from({ length: n }, (_, i) => ({
     id: String(26000001 + i), bookingNumber: String(26000001 + i), name: `LAST${i + 1}, FIRST`,
@@ -60,7 +60,7 @@ function scrapeWith(n, rows, { env = {}, headers, extraCell, releaseRows = [], r
     releaseSource: null, baseline: false,
   }));
   fs.mkdirSync(path.join(dir, 'data'));
-  fs.writeFileSync(path.join(dir, 'data/change_log.json'), JSON.stringify(log));
+  fs.writeFileSync(path.join(dir, 'data/change_log.json'), JSON.stringify(edit(log)));
   fs.writeFileSync(path.join(dir, 'data/status.json'), JSON.stringify({ inCustody: n, lastUpdated: '2026-12-09T10:00:00' }));
   writePages(path.join(dir, 'custody'), rows, { headers, extraCell });
   if (custodyPage2 != null) fs.writeFileSync(path.join(dir, 'custody/page2.html'), custodyPage2);
@@ -163,4 +163,51 @@ test('guard: small roster, 5 of 8 leave -> goes through; 6 of 8 -> stops', () =>
 
 test('empty roster -> stops', () => {
   assert.equal(scrapeWith(8, []).code, 1);
+});
+
+// ── Reappearance: a released booking listed again keeps its release ─────────
+
+const ISO = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}$/;
+const releasedFirst = (extra = {}) => log => log.map((e, i) => i === 0 ? {
+  ...e, status: 'released', releasedAt: '2026-12-08', officialReleaseDate: '2026-12-08', releaseSource: 'official-date', ...extra,
+} : e);
+
+test('reappearance: release undone, kept in releaseReversals, REAPPEARED logged, no duplicate', () => {
+  const r = scrapeWith(3, people(1, 3), { edit: releasedFirst() });
+  assert.equal(r.code, 0, r.out);
+  assert.equal(r.rows, 3);
+  const e = r.after.find(x => x.id === person(1).num);
+  assert.equal(e.status, 'in_custody');
+  assert.equal(e.releasedAt, null);
+  assert.equal(e.officialReleaseDate, null);
+  assert.equal(e.releaseSource, null);
+  assert.match(r.out, /REAPPEARED/);
+  assert.equal(e.releaseReversals?.length, 1, 'no releaseReversals kept');
+  assert.equal(e.releaseReversals[0].releasedAt, '2026-12-08');
+  assert.equal(e.releaseReversals[0].officialReleaseDate, '2026-12-08');
+  assert.equal(e.releaseReversals[0].releaseSource, 'official-date');
+  assert.match(e.releaseReversals[0].reversedAt, ISO);
+});
+
+test('reappearance of an observed release (no official date yet): kept too', () => {
+  const r = scrapeWith(3, people(1, 3), { edit: releasedFirst({ releasedAt: '2026-12-08T14:07:00', officialReleaseDate: null, releaseSource: 'observed' }) });
+  const e = r.after.find(x => x.id === person(1).num);
+  assert.equal(e.releaseReversals?.length, 1);
+  assert.equal(e.releaseReversals[0].releasedAt, '2026-12-08T14:07:00');
+  assert.equal(e.releaseReversals[0].releaseSource, 'observed');
+});
+
+test('reappearance a second time: earlier reversal kept, new one added after it', () => {
+  const earlier = { releasedAt: '2026-12-05T10:00:00', officialReleaseDate: null, releaseSource: 'observed', reversedAt: '2026-12-05T11:00:00' };
+  const r = scrapeWith(3, people(1, 3), { edit: releasedFirst({ releaseReversals: [earlier] }) });
+  const e = r.after.find(x => x.id === person(1).num);
+  assert.equal(e.releaseReversals?.length, 2);
+  assert.deepEqual(e.releaseReversals[0], earlier);
+  assert.equal(e.releaseReversals[1].releasedAt, '2026-12-08');
+});
+
+test('someone simply still in custody: no REAPPEARED line, no releaseReversals', () => {
+  const r = scrapeWith(3, people(1, 3));
+  assert.doesNotMatch(r.out, /REAPPEARED/);
+  assert.ok(r.after.every(e => !e.releaseReversals));
 });
