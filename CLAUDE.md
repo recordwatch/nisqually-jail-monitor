@@ -21,6 +21,10 @@ confirmed, noting the date and evidence.
    &ReleaseTo=<today>`), marking those rows as filled in later (date only, no
    time), and confirm the counts survived the next run.
 
+2. **Reappearance** (added 2026-12-27): the first real `REAPPEARED` line in a
+   run log. Check that booking keeps its earlier release in
+   `releaseReversals` and has no duplicate record.
+
 ## Source
 "Web Jail Viewer" by Executive Information Services, at
 `http://nit-pscapp.nisqually-nsn.gov:81` — **plain http on port 81**.
@@ -58,6 +62,12 @@ proxy only supports https on 443), so all live testing happens in Actions.
   replaces the time (`releaseSource: 'official-date'`).
 - Bookings that start and end between runs only appear in the release list;
   they're added with `fromReleaseList: true`.
+- Reappearance: if a booking marked released is listed again, it goes back
+  to `in_custody`, the run logs `REAPPEARED`, and the undone release is kept
+  in `releaseReversals` (`{ releasedAt, officialReleaseDate, releaseSource,
+  reversedAt }`, oldest first; added 2026-12-27, same as Clark). Before that
+  the release was silently erased, so "0 reversals" in older data proves
+  nothing.
 - Details are fetched for new bookings, new releases, release-list-only
   bookings, plus `REFRESH_PER_RUN` (60) least-recently-checked people —
   with about 240 people and runs every 20 minutes, everyone refreshes about
@@ -83,7 +93,8 @@ proxy only supports https on 443), so all live testing happens in Actions.
   header fails the run with nothing written. A changed release-list header
   logs the error and releases fall back to "when we noticed" (`observed`);
   later runs fill in the official date once the list reads again.
-- Tests: `npm test` (header checks, the guard and the release-list fallback:
+- Tests: `npm test` (header checks, the guard, the release-list fallback and
+  reappearance:
   end-to-end runs of `scrape.js` against built pages in a throwaway
   `DATA_DIR`).
 
