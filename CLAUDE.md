@@ -113,6 +113,12 @@ proxy only supports https on 443), so all live testing happens in Actions.
 - `data/stats.json` — precomputed stats (`stats.js`)
 - `data/status.json` — `{ inCustody, lastUpdated }`
 
+## Look
+- Gray look since 2026-12-30, shared with wajaildata.org: palette in `frontend/src/theme.css` (from `mason-jail-roster` `GRAY_COLORS`), Barlow Condensed headings, Lato body, Cardo italic names in a lighter card, charcoal top bar, double line kept under the header
+- Light only: dark mode and its toggle were removed (user's call); page is cream `#F2EFE6`, name cards `#FBF9F4`
+- Red, yellow and green are only for data, never decoration; no blue
+- Dates read like the dateline at the top (`prettyDateTime` and `longDateTime` in `frontend/src/format.js`)
+
 ## Local dev
 - Saved pages: `CUSTODY_DIR=<dir with page1.html…> RELEASES_DIR=<dir> DETAIL_DIR=<dir with detail_<booking>.html> node scrape.js`
 - When copying this template elsewhere, **don't copy `data/*.json`** — the
