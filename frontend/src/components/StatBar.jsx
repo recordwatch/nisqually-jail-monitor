@@ -1,4 +1,4 @@
-import { formatDateTime } from '../format'
+import { longDateTime } from '../format'
 
 // If the last scrape is older than this, say so. Generous on purpose:
 // status.lastUpdated has no timezone (it is Pacific time as the scraper saw
@@ -17,7 +17,7 @@ export default function StatBar({ status }) {
   return (
     <p className="serif">
       {status.inCustody} people in custody now.
-      <span className="lede-sub">Last updated {formatDateTime(status.lastUpdated)}</span>
+      <span className="lede-sub">Last updated {longDateTime(status.lastUpdated)}</span>
       {stale && (
         <span className="lede-sub stale-warning" role="alert">
           This data may be out of date. The jail&apos;s roster could not be
